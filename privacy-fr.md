@@ -8,7 +8,7 @@ lang: fr
 # Politique de confidentialité
 
 **Date d'entrée en vigueur :** 3 mai 2026<br>
-**Dernière mise à jour :** 17 octobre 2026
+**Dernière mise à jour :** 18 octobre 2026
 
 Manevi Halka (« l'Application », « nous ») accorde une grande importance à ta vie privée. La présente politique explique quelles informations nous collectons lorsque tu utilises l'Application, comment nous les utilisons et quels droits tu as.
 
@@ -100,7 +100,13 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   serveurs ; aucun texte libre ne peut être écrit. Seuls l'expéditeur et le
   destinataire voient un geste. **Aucune notification push n'est envoyée** au
   destinataire ; le geste apparaît dans la liste des notifications de l'app, au
-  plus une fois par jour, avec le nom de l'expéditeur
+  plus une fois par jour, avec le nom de l'expéditeur. Lorsque ta part est
+  terminée avec l'aide d'autres participants, tu peux dire « Qu'Allah soit
+  satisfait de toi » à ceux qui t'ont aidé ; pour cela, qui a remercié pour quelle
+  part est conservé sur nos serveurs (l'enregistrement est supprimé avec la part),
+  aucune notification push n'est envoyée, et le remerciement n'apparaît que dans
+  la liste de notifications de l'application de ceux qui ont réellement aidé pour
+  cette part, avec le nom de l'expéditeur
 - **Compteur commun des tâches « Tout le monde lit » :** quand
   l'administrateur ouvre une sourate en tâche « tout le monde lit » (par exemple
   « 41 × Yā-Sīn » ou « Al-Kahf chaque vendredi »), le jour que tu coches comme
@@ -150,6 +156,27 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   plan est conservé (tour, numéro de la partie à lire et date). Si tu ajoutes un
   proche comme invité, fais-le avec son accord ; tu es responsable des
   informations que tu saisis à son sujet
+- **Grand Cercle :** si tu rejoins le cercle hebdomadaire ouvert de lecture du
+  Coran, nous conservons ton adhésion (date d'adhésion, de pause et de départ), le
+  nombre de pages par semaine que tu as choisi, ton fuseau horaire (pour que la
+  semaine change le vendredi à minuit à ton heure), les pages qui te sont
+  attribuées chaque semaine et celles que tu as marquées comme lues, ainsi que le
+  nombre que tu ajoutes au dhikr de la semaine. Ce cercle n'a pas de liste de
+  membres ; l'application n'affiche que les totaux du cercle (pages lues, khatmas
+  et nombre de dhikr). Les pages qui te sont attribuées apparaissent « en
+  lecture » dans la khatma de la Lecture commune, sans ton nom. Le dhikr de la
+  semaine est l'un des dhikrs mondiaux : si tu le comptes sur l'écran mondial, ton
+  nombre s'ajoute aussi au total hebdomadaire du cercle, et si tu le comptes dans
+  le cercle, il s'ajoute aussi au compteur mondial
+- **Lorsque tu nous écris :** l'option « Donner ton avis » de l'application ouvre
+  un brouillon adressé à support@manevihalka.app dans ta propre application de
+  messagerie ; l'application n'envoie rien en ton nom. Si tu envoies l'e-mail,
+  nous utilisons ton adresse e-mail, ton message ainsi que la version de
+  l'application, le système d'exploitation, le modèle de l'appareil et la langue
+  ajoutés sous le brouillon (tu peux les supprimer avant l'envoi) uniquement pour
+  te répondre et résoudre le problème signalé. Ces échanges ne sont utilisés à
+  aucune autre fin, ne sont pas partagés avec des tiers et ne sont pas conservés
+  plus longtemps que nécessaire à la conversation
 
 ### 2.2. Informations collectées automatiquement
 
@@ -275,6 +302,7 @@ Nous utilisons les services tiers suivants pour fournir notre service :
 |---------|----------|---------|
 | **Supabase** ([confidentialité](https://supabase.com/privacy)) | Base de données, authentification, fonctions serveur | Compte, progression, toutes les données de l'application |
 | **Resend** ([confidentialité](https://resend.com/legal/privacy-policy)) | E-mails liés au compte (vérification, réinitialisation du mot de passe) | Adresse e-mail et contenu de l'e-mail ; envoi depuis des serveurs UE |
+| **Apple iCloud+ Mail** ([confidentialité](https://www.apple.com/legal/privacy/)) | Boîtes e-mail du support et de la confidentialité (support@manevihalka.app, privacy@manevihalka.app ; domaine e-mail personnalisé) : réception des e-mails que tu nous envoies et réponse à ces e-mails | Ton adresse e-mail et le contenu de ton e-mail |
 | **RevenueCat** ([confidentialité](https://www.revenuecat.com/privacy)) | Gestion des abonnements | Identifiant utilisateur, statut d'abonnement |
 | **Apple Push Notification Service** | Notifications push iOS | Jeton d'appareil |
 | **Google Firebase Cloud Messaging** | Notifications push Android | Jeton d'appareil |
@@ -335,6 +363,12 @@ Nous utilisons les services tiers suivants pour fournir notre service :
   des tâches qu'il a lues est supprimé définitivement selon la règle des comptes
   invités inutilisés ci-dessus. S'il ne reste dans un cercle que des invités, ils
   en sont retirés eux aussi
+- **Grand Cercle :** les pages non lues pendant la semaine retournent au cercle à
+  la fin de la semaine ; lorsque tu pars, tes pages non lues sont libérées
+  immédiatement. Tes parts hebdomadaires closes et le nombre que tu as ajouté au
+  dhikr de la semaine sont supprimés automatiquement après **180 jours** ; le
+  total hebdomadaire de dhikr du cercle est conservé, car il ne contient aucune
+  donnée personnelle. Ton adhésion est supprimée avec ton compte
 - **Blocages :** lorsque tu retires un blocage, l'enregistrement est supprimé
   immédiatement. Il est aussi supprimé lorsque ton compte ou celui de la personne
   bloquée est supprimé

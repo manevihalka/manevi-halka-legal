@@ -8,7 +8,7 @@ lang: en
 # Privacy Policy
 
 **Effective date:** May 3, 2026<br>
-**Last updated:** October 17, 2026
+**Last updated:** October 18, 2026
 
 Manevi Halka ("the App", "we", "us") values your privacy. This policy explains
 what information we collect when you use the App, how we use it, and what
@@ -103,7 +103,12 @@ rights you have.
   gesture and the day concerned are stored on our servers; no free text can be
   written. Only the sender and the recipient see a gesture. **No push
   notification is sent** to the recipient; it appears in the in-app notification
-  list, at most once a day, with the sender's name
+  list, at most once a day, with the sender's name. When your share is completed
+  with others' help, you can say "May Allah be pleased with you" to those who
+  helped; for this, who thanked for which share is stored on our servers (the
+  record is deleted together with the share), no push notification is sent, and
+  the thanks appears only in the in-app notification list of those who actually
+  helped with that share, with the sender's name
 - **Shared counter in "Everyone reads" tasks:** When an admin opens a surah as
   an "everyone reads" task (for example "41 × Yā-Sīn" or "Al-Kahf every
   Friday"), the day you mark as read and how many times you read it that day are
@@ -148,6 +153,24 @@ rights you have.
   section to read and date) is stored. When you add someone close to you as a
   guest, do so with their knowledge; you are responsible for the information you
   enter about them
+- **Big Circle:** If you join the open weekly Quran circle, we store your
+  membership (when you joined, paused or left), the number of pages you chose per
+  week, your time zone (so the week turns over at midnight on Friday in your own
+  time), the pages assigned to you each week and which of them you marked as read,
+  and the count you add to the dhikr of the week. This circle has no member list;
+  the app only shows the circle's totals (pages read, khatms and dhikr count). The
+  pages assigned to you appear as "being read" in the Shared Reading khatm,
+  without your name. The dhikr of the week is one of the global dhikrs: when you
+  count it on the global screen, your count is also added to the circle's weekly
+  total, and when you count it in the circle, it is also added to the global
+  counter
+- **When you write to us:** The "Send feedback" option in the app opens a draft to
+  support@manevihalka.app in your own email app; the app sends nothing on your
+  behalf. If you send the email, we use your email address, your message and the
+  app version, operating system, device model and language added below the draft
+  (you can delete them before sending) only to reply to you and to fix the issue
+  you reported. This correspondence is not used for any other purpose, is not
+  shared with third parties and is not kept longer than the conversation requires
 
 ### 2.2. Automatically collected information
 
@@ -288,6 +311,7 @@ We use the following third-party services to provide our service:
 |---------|---------|------|
 | **Supabase** ([privacy](https://supabase.com/privacy)) | Database, auth, server functions | Account, progress, all app data |
 | **Resend** ([privacy](https://resend.com/legal/privacy-policy)) | Account emails (verification, password reset) | Email address and email content; sent from EU servers |
+| **Apple iCloud+ Mail** ([privacy](https://www.apple.com/legal/privacy/)) | Support and privacy mailboxes (support@manevihalka.app, privacy@manevihalka.app; custom email domain): receiving and answering the emails you send us | Your email address and the content of your email |
 | **RevenueCat** ([privacy](https://www.revenuecat.com/privacy)) | Subscription management | User ID, subscription status |
 | **Apple Push Notification Service** | iOS push notifications | Device token |
 | **Google Firebase Cloud Messaging** | Android push notifications | Device token |
@@ -346,6 +370,12 @@ We use the following third-party services to provide our service:
   shared plan summaries are deleted immediately. The anonymous record of the tasks
   they read is permanently deleted under the "Unused guest accounts" rule above.
   If no members other than guests remain in a circle, the guests are removed too
+- **Big Circle:** Pages not read during the week return to the circle when the
+  week ends; when you leave, your unread pages are released immediately. Your
+  closed weekly shares and the count you added to the dhikr of the week are
+  deleted automatically after **180 days**; the circle's weekly dhikr total stays,
+  as it contains no personal information. Your membership record is deleted
+  together with your account
 - **Blocks:** When you remove a block, the record is deleted immediately. It is also
   deleted when you or the person you blocked delete the account
 - **Removal record:** If a circle admin or moderator removes you from a circle or a

@@ -8,7 +8,7 @@ lang: de
 # Datenschutzerklärung
 
 **Gültig ab:** 3. Mai 2026<br>
-**Zuletzt aktualisiert:** 17. Oktober 2026
+**Zuletzt aktualisiert:** 18. Oktober 2026
 
 Manevi Halka („die App", „wir", „uns") schätzt deine Privatsphäre. Diese
 Erklärung beschreibt, welche Informationen wir bei der Nutzung der App
@@ -115,7 +115,13 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   unseren Servern gespeichert; freier Text ist nicht möglich. Eine Geste sehen
   nur Absender und Empfänger. An den Empfänger wird **keine
   Push-Benachrichtigung gesendet**; sie erscheint in der Benachrichtigungsliste
-  der App, höchstens einmal am Tag, mit dem Namen des Absenders
+  der App, höchstens einmal am Tag, mit dem Namen des Absenders. Wenn dein Anteil
+  mit Hilfe anderer abgeschlossen wurde, kannst du denen, die geholfen haben,
+  „Möge Allah mit dir zufrieden sein“ sagen; dafür wird auf unseren Servern
+  gespeichert, wer sich für welchen Anteil bedankt hat (der Eintrag wird mit dem
+  Anteil gelöscht), es wird keine Push-Benachrichtigung gesendet, und der Dank
+  erscheint nur in der App-internen Benachrichtigungsliste derjenigen, die bei
+  diesem Anteil tatsächlich geholfen haben, mit dem Namen des Absenders
 - **Gemeinsamer Zähler bei „Alle lesen“-Aufgaben:** Wenn die Kreisleitung eine
   Sure als „Alle lesen“-Aufgabe anlegt (zum Beispiel „41 × Yā-Sīn“ oder „Al-Kahf
   jeden Freitag“), werden der Tag, den du als gelesen markierst, und wie oft du
@@ -164,6 +170,27 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   gespeichert (Runde, Nummer des zu lesenden Abschnitts und Datum). Wenn du
   jemanden als Gast hinzufügst, tu das mit dessen Wissen; für die Angaben, die du
   über die Person machst, bist du verantwortlich
+- **Großer Kreis:** Wenn du dem offenen wöchentlichen Koran-Kreis beitrittst,
+  speichern wir deine Mitgliedschaft (Zeitpunkt des Beitritts, der Pause und des
+  Austritts), die von dir gewählte Seitenzahl pro Woche, deine Zeitzone (damit die
+  Woche in deiner Ortszeit am Freitag um Mitternacht wechselt), die dir jede Woche
+  zugeteilten Seiten und welche davon du als gelesen markiert hast, sowie die
+  Anzahl, die du zum Dhikr der Woche beiträgst. Dieser Kreis hat keine
+  Mitgliederliste; die App zeigt nur die Gesamtzahlen des Kreises (gelesene
+  Seiten, Chatmas und Dhikr-Zahl). Die dir zugeteilten Seiten erscheinen in der
+  Chatma des gemeinsamen Lesens ohne deinen Namen als „wird gelesen“. Der Dhikr
+  der Woche ist einer der globalen Dhikrs: Zählst du ihn auf der globalen Seite,
+  wird deine Zahl auch zur Wochensumme des Kreises addiert; zählst du ihn im
+  Kreis, auch zum globalen Zähler
+- **Wenn du uns schreibst:** Die Option „Feedback senden“ in der App öffnet in
+  deiner eigenen E-Mail-App einen Entwurf an support@manevihalka.app; die App
+  sendet nichts in deinem Namen. Wenn du die E-Mail abschickst, verwenden wir
+  deine E-Mail-Adresse, deine Nachricht sowie die unter dem Entwurf angefügte
+  App-Version, das Betriebssystem, das Gerätemodell und die Sprache (du kannst sie
+  vor dem Senden löschen) ausschließlich, um dir zu antworten und das gemeldete
+  Problem zu beheben. Dieser Schriftverkehr wird für keinen anderen Zweck
+  verwendet, nicht an Dritte weitergegeben und nicht länger aufbewahrt, als die
+  Unterhaltung es erfordert
 
 ### 2.2. Automatisch erhobene Informationen
 
@@ -322,6 +349,7 @@ Dienstes:
 |--------|-------|-------|
 | **Supabase** ([Datenschutz](https://supabase.com/privacy)) | Datenbank, Authentifizierung, Server-Funktionen | Konto, Fortschritt, sämtliche App-Daten |
 | **Resend** ([Datenschutz](https://resend.com/legal/privacy-policy)) | Konto-E-Mails (Bestätigung, Passwort zurücksetzen) | E-Mail-Adresse und E-Mail-Inhalt; Versand über EU-Server |
+| **Apple iCloud+ Mail** ([Datenschutz](https://www.apple.com/legal/privacy/)) | Support- und Datenschutz-Postfächer (support@manevihalka.app, privacy@manevihalka.app; eigene E-Mail-Domain): Empfang und Beantwortung der E-Mails, die du uns schickst | Deine E-Mail-Adresse und der Inhalt deiner E-Mail |
 | **RevenueCat** ([Datenschutz](https://www.revenuecat.com/privacy)) | Abonnementverwaltung | Nutzer-ID, Abonnementstatus |
 | **Apple Push Notification Service** | iOS Push-Benachrichtigungen | Geräte-Token |
 | **Google Firebase Cloud Messaging** | Android Push-Benachrichtigungen | Geräte-Token |
@@ -390,6 +418,13 @@ Dienstes:
   ihm gelesenen Aufgaben wird nach der obigen Regel für ungenutzte Gastkonten
   endgültig gelöscht. Bleiben in einem Kreis außer Gästen keine Mitglieder, werden
   auch die Gäste entfernt
+- **Großer Kreis:** Seiten, die in der Woche nicht gelesen wurden, gehen am Ende
+  der Woche an den Kreis zurück; wenn du austrittst, werden deine ungelesenen
+  Seiten sofort freigegeben. Deine abgeschlossenen Wochenanteile und die Anzahl,
+  die du zum Dhikr der Woche beigetragen hast, werden nach **180 Tagen**
+  automatisch gelöscht; die wöchentliche Dhikr-Gesamtzahl des Kreises bleibt, da
+  sie keine personenbezogenen Daten enthält. Dein Mitgliedseintrag wird mit deinem
+  Konto gelöscht
 - **Blockierungen:** Wenn du eine Blockierung aufhebst, wird der Eintrag sofort
   gelöscht. Er wird auch gelöscht, wenn du oder die blockierte Person das Konto löscht
 - **Eintrag bei Entfernung:** Wenn dich eine Kreisleitung oder Moderation aus einem

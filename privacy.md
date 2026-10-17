@@ -8,7 +8,7 @@ lang: tr
 # Gizlilik Politikası
 
 **Yürürlük tarihi:** 3 Mayıs 2026<br>
-**Son güncelleme:** 17 Ekim 2026
+**Son güncelleme:** 18 Ekim 2026
 
 Manevi Halka ("Uygulama", "biz", "bize") gizliliğine önem verir. Bu politika,
 Uygulamayı kullanırken hangi bilgileri topladığımızı, nasıl kullandığımızı ve
@@ -101,7 +101,11 @@ haklarının neler olduğunu açıklar.
   gün sunucularımızda saklanır; serbest metin yazılamaz. Jesti yalnız gönderen
   ve alıcı görür. Alıcıya **push bildirimi gönderilmez**; uygulama içindeki
   bildirim listesinde, günde en fazla bir kayıt olarak, gönderenin adıyla
-  görünür
+  görünür. Payın kardeşlerinin yardımıyla tamamlandığında, sana yardım edenlere
+  "Allah razı olsun" diyebilirsin; bunun için hangi paya kimin teşekkür ettiği
+  sunucularımızda saklanır (pay silinince bu kayıt da silinir), alıcıya push
+  bildirimi gönderilmez ve teşekkür yalnız o paya gerçekten yardım eden
+  kardeşlerin uygulama içindeki bildirim listesinde, gönderenin adıyla görünür
 - **"Herkes okusun" görevlerinde ortak sayaç:** Yönetici bir sureyi "herkes
   okusun" görevi olarak açtığında (örneğin "41 Yâsîn" ya da "Her cuma Kehf"),
   okuduğunu işaretlediğin gün ve o gün kaç kez okuduğun sunucularımızda
@@ -141,6 +145,24 @@ haklarının neler olduğunu açıklar.
   bölümün numarası ve tarih) saklanır. Bir yakınını misafir olarak eklerken bunu
   onun bilgisiyle yapman gerekir; eklediğin kişiye ait bilgilerden sen
   sorumlusun
+- **Büyük Halka:** Herkese açık haftalık Kur'an halkasına katılırsan üyeliğin
+  (katılma, ara verme ve ayrılma zamanı), seçtiğin haftalık sayfa sayısı, saat
+  dilimin (haftanın senin saatinle Cuma 00:00'da dönmesi için), her hafta sana
+  verilen sayfalar ve hangilerini okundu olarak işaretlediğin, haftanın zikrine
+  eklediğin sayı saklanır. Bu halkada üye listesi yoktur; uygulamada yalnız
+  halkanın toplam sayıları (okunan sayfa, hatim ve zikir sayısı) gösterilir. Sana
+  verilen sayfalar Ortak Okuma hatminde, adın olmadan "okunuyor" olarak görünür.
+  Haftanın zikri Küresel zikirlerden biridir: onu Küresel ekranında saydığında
+  sayın halkanın haftalık toplamına da, halkada saydığında Küresel sayaca da
+  eklenir
+- **Bize yazdığında:** Uygulamadaki "Görüşünü yaz" seçeneği, kendi e-posta
+  uygulamanda support@manevihalka.app adresine bir taslak açar; uygulama senin
+  adına hiçbir şey göndermez. E-postayı gönderirsen e-posta adresini, yazdığın
+  metni ve taslağın altına eklenen uygulama sürümü, işletim sistemi, cihaz modeli
+  ve dil bilgisini (göndermeden önce silebilirsin) yalnızca sana cevap vermek ve
+  bildirdiğin sorunu çözmek için kullanırız. Bu yazışmalar başka bir amaçla
+  kullanılmaz, üçüncü kişilerle paylaşılmaz ve yazışma için gerektiğinden uzun
+  saklanmaz
 
 ### 2.2. Otomatik toplanan bilgiler
 
@@ -277,6 +299,7 @@ Hizmetimizi sağlamak için aşağıdaki üçüncü taraf hizmetleri kullanırı
 |--------|------|------|
 | **Supabase** ([gizlilik](https://supabase.com/privacy)) | Veritabanı, kimlik doğrulama, sunucu fonksiyonları | Hesap, ilerleme, tüm uygulama verisi |
 | **Resend** ([gizlilik](https://resend.com/legal/privacy-policy)) | Hesap e-postaları (doğrulama, şifre sıfırlama) | E-posta adresi ve e-postanın içeriği; EU sunucularından gönderilir |
+| **Apple iCloud+ Mail** ([gizlilik](https://www.apple.com/legal/privacy/)) | Destek ve gizlilik posta kutuları (support@manevihalka.app, privacy@manevihalka.app; özel e-posta alan adı): bize gönderdiğin e-postaları almak ve yanıtlamak | E-posta adresin ve e-postanın içeriği |
 | **RevenueCat** ([gizlilik](https://www.revenuecat.com/privacy)) | Abonelik yönetimi | Kullanıcı ID, abonelik durumu |
 | **Apple Push Notification Service** | iOS push bildirim | Cihaz tokeni |
 | **Google Firebase Cloud Messaging** | Android push bildirim | Cihaz tokeni |
@@ -335,6 +358,11 @@ Hizmetimizi sağlamak için aşağıdaki üçüncü taraf hizmetleri kullanırı
   özetleri hemen silinir. Okuduğu görevlerin isimsiz kaydı, yukarıdaki
   "kullanılmayan misafir hesaplar" kuralıyla kalıcı olarak silinir. Halkada
   misafirlerden başka üye kalmazsa misafirler de halkadan çıkarılır
+- **Büyük Halka:** Hafta içinde okunmayan sayfalar hafta bitince halkaya döner;
+  ayrıldığında okunmamış sayfalar hemen geri verilir. Kapanan haftalık payların ve
+  haftanın zikrine eklediğin sayı **180 gün** sonra otomatik olarak silinir;
+  halkanın haftalık zikir toplamı kişisel bilgi taşımadığı için kalır. Üyelik
+  kaydın hesabınla birlikte silinir
 - **Engeller:** Engeli kaldırdığında kayıt hemen silinir. Sen ya da engellediğin kişi
   hesabını sildiğinde kayıt da silinir
 - **Halkadan çıkarılma kaydı:** Bir halka yöneticisi ya da moderatörü seni bir halkadan
