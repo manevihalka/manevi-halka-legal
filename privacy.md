@@ -8,7 +8,7 @@ lang: tr
 # Gizlilik Politikası
 
 **Yürürlük tarihi:** 3 Mayıs 2026<br>
-**Son güncelleme:** 18 Ekim 2026
+**Son güncelleme:** 19 Ekim 2026
 
 Manevi Halka ("Uygulama", "biz", "bize") gizliliğine önem verir. Bu politika,
 Uygulamayı kullanırken hangi bilgileri topladığımızı, nasıl kullandığımızı ve
@@ -80,7 +80,7 @@ haklarının neler olduğunu açıklar.
   katılırsa görür); göreve katılmayan üyeler yine göremez. Hangi modun geçerli
   olduğu, katılmadan önce görev ekranında yazar. Karşılıklı bir görev sonradan
   yalnız yöneticiye çevrilebilir, tersi yapılamaz. Katılım ayrı ve açık bir
-  eylemdir: halkaya üye olmak seni bir ortak amele dahil ETMEZ. Yeni açılan
+  eylemdir: halkaya üye olmak seni bir ortak amele dahil ETMEZ (19 Ekim 2026'dan beri kurulan ezber görevleri bunun istisnasıdır, aşağıdaki maddeye bak). Yeni açılan
   görev halkadaki herkesin listesinde görünür, ama ilk işaretini koyarken neyin
   kimlere görüneceğini okuyup onaylaman gerekir; işaretlemeye başlamayan üye
   takipte hiç görünmez. İstemediğin görevi listenden kaldırabilirsin: bunun için
@@ -124,6 +124,26 @@ haklarının neler olduğunu açıklar.
   Yönetici, o kişinin çalıştığı hedefler için (özel hedef ya da görevin hedefi)
   Cetele ilerlemesinden yalnız kaba durumu görür (başlamadı, çalışıyor,
   ezberledi); takılınan yerler, tekrar takvimi ve bölüm ayrıntıları kişide kalır
+- **Ezber görevleri (19 Ekim 2026'dan beri kurulanlar):** Halka yöneticisi bir
+  ezber görevi açtığında görev halkadaki herkese **doğrudan verilir**: katılmak
+  için ayrı bir onay istenmez; görevi ilk açtığında neyin kimlere görüneceğini
+  yazan bir bilgi kartı çıkar ve istemiyorsan **görevden ayrılabilirsin**.
+  Halkaya sonradan katılan, açık ezber görevlerine kendiliğinden eklenir. Her
+  ezber için yalnız **kaba durumun** tutulur: başlamadın, çalışıyorsun ya da
+  ezberledin. "Ezberledim" ve "Kitaptan çalışıyorum" senin beyanındır,
+  sunucularımızda saklanır ve istediğin an geri alabilirsin; ayrıca Cetele
+  ilerlemenden yalnız başlayıp başlamadığın ve ezberleyip ezberlemediğin okunur.
+  Gün gün işaret tutulmaz. Varsayılan "yalnız yönetici" modunda kimin hangi
+  durumda olduğunu **yalnız yönetici** görür; halkadaki üyeler yalnız **isimsiz
+  toplamı** görür (örneğin "9 kişiden 4'ü ezberledi") ve görevde senin dışında
+  üçten az kişi varsa bu toplam da gösterilmez. "Karşılıklı" modda görevdeki
+  herkes birbirinin durumunu görür; kişiye özel hedefi olanın hedefleri yine
+  yalnız yöneticiye görünür. Takılınan yerler, tekrar takvimi ve ses kayıtları
+  kişide kalır
+- **Ezber görevi hatırlatması:** İstersen görev ekranındaki zilden, buluşmadan
+  ya da son tarihten bir gün önce akşam gelen bir hatırlatma kurabilirsin. Bu,
+  **yalnız telefonunda** kurulan yerel bir bildirimdir: sunucularımıza bir şey
+  gönderilmez, yönetici açamaz ve göremez
 - **Ezber ses kayıtları:** Ezber Çetelesi'nde istersen ezberlediğin yeri okurken
   kendini kaydedip dinleyebilirsin. Kayıtlar **yalnızca cihazında** tutulur;
   sunucularımıza gönderilmez ve kimseyle paylaşılmaz. Mikrofon izni yalnızca ilk
@@ -330,6 +350,9 @@ Hizmetimizi sağlamak için aşağıdaki üçüncü taraf hizmetleri kullanırı
   görevdeki kendi toplam sayın, görevden ya da halkadan ayrıldığında silinir
 - **Kişiye özel ezber hedefleri:** Görevden ya da halkadan ayrıldığında anında
   silinir; yönetici hedefi kaldırdığında da silinir
+- **Ezber görevi durumları:** "Ezberledim" ve "Kitaptan çalışıyorum" beyanların
+  görevden ya da halkadan ayrıldığında anında silinir; görev silinirse görevle
+  birlikte silinir
 - **Oturum açık cihazlar:** Bir cihazdan çıkış yaptığında ya da cihazı Cihazlarım
   ekranından çıkardığında o cihazın kaydı ve bildirim tokeni hemen silinir. Oturumu
   kapanmış ve 30 gündür görülmeyen ya da 180 gündür hiç kullanılmayan cihazların kaydı

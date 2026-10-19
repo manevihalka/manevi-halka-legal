@@ -8,7 +8,7 @@ lang: de
 # Datenschutzerklärung
 
 **Gültig ab:** 3. Mai 2026<br>
-**Zuletzt aktualisiert:** 18. Oktober 2026
+**Zuletzt aktualisiert:** 19. Oktober 2026
 
 Manevi Halka („die App", „wir", „uns") schätzt deine Privatsphäre. Diese
 Erklärung beschreibt, welche Informationen wir bei der Nutzung der App
@@ -90,7 +90,7 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   Aufgabenbildschirm. Eine gegenseitige Aufgabe kann später auf „nur
   Kreisleitung“ umgestellt werden, umgekehrt nicht. Die Teilnahme ist
   eine eigene, ausdrückliche Handlung: Mitglied eines Kreises zu sein schließt
-  dich NICHT in eine gemeinsame Praxis ein. Eine neue Aufgabe erscheint in der
+  dich NICHT in eine gemeinsame Praxis ein (Ausnahme: seit dem 19. Oktober 2026 eingerichtete Auswendiglern-Aufgaben, siehe unten). Eine neue Aufgabe erscheint in der
   Liste aller Mitglieder, aber vor deiner ersten Markierung liest du, wer was
   sieht, und bestätigst; wer nicht beginnt, erscheint überhaupt nicht in der
   Übersicht. Eine Aufgabe, die du nicht möchtest, kannst du aus deiner Liste
@@ -145,6 +145,30 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   Cetele-Fortschritt nur einen groben Stand (nicht begonnen, wird gelernt,
   auswendig gelernt); schwierige Stellen, Wiederholungsplan und
   Abschnittsdetails bleiben bei der Person
+- **Auswendiglern-Aufgaben (seit dem 19. Oktober 2026 eingerichtet):** Wenn die
+  Kreisleitung eine Auswendiglern-Aufgabe startet, wird sie allen im Kreis
+  **direkt gegeben**: Eine eigene Zustimmung wird nicht abgefragt; beim ersten
+  Öffnen der Aufgabe zeigt eine Infokarte, wer was sieht, und wenn du nicht
+  möchtest, kannst du die **Aufgabe verlassen**. Wer dem Kreis später beitritt,
+  wird den offenen Auswendiglern-Aufgaben automatisch hinzugefügt. Für jedes
+  Stück wird nur dein **grober Stand** gespeichert: nicht begonnen, lernt oder
+  auswendig gelernt. „Gelernt“ und „Ich lerne aus dem Buch“ sind deine eigenen
+  Angaben; sie werden auf unseren Servern gespeichert und du kannst sie
+  jederzeit zurücknehmen. Aus deinem Fortschritt in der Hifz-Tafel wird nur
+  gelesen, ob du begonnen und ob du es auswendig gelernt hast. Tägliche
+  Markierungen gibt es hier nicht. Im Standardmodus „Nur die Kreisleitung“ sieht
+  **nur die Kreisleitung**, wer welchen Stand hat; die Mitglieder sehen nur eine
+  **Summe ohne Namen** (zum Beispiel „4 von 9 haben es auswendig gelernt“), und
+  wenn außer dir weniger als drei Personen in der Aufgabe sind, wird auch diese
+  Summe nicht angezeigt. Im Modus „Gegenseitig“ sehen alle in der Aufgabe den
+  Stand der anderen; die Ziele einer Person mit eigenem Ziel sieht weiterhin nur
+  die Kreisleitung. Schwierige Stellen, der Wiederholungsplan und
+  Sprachaufnahmen bleiben bei dir
+- **Erinnerung bei Auswendiglern-Aufgaben:** Wenn du möchtest, kannst du über
+  die Glocke auf dem Aufgabenbildschirm eine Erinnerung einrichten; sie kommt am
+  Abend vor dem Treffen oder vor der Frist. Es ist eine lokale Mitteilung, die
+  **nur auf deinem Handy** eingerichtet wird: An unsere Server wird nichts
+  gesendet, und die Kreisleitung kann sie weder einschalten noch sehen
 - **Sprachaufnahmen beim Auswendiglernen:** In der Hifz-Tafel kannst du dich auf
   Wunsch beim Rezitieren deines Auswendiggelernten aufnehmen und dich anhören. Die
   Aufnahmen werden **nur auf deinem Gerät** gespeichert; sie werden nicht an unsere
@@ -384,6 +408,9 @@ Dienstes:
   verlässt
 - **Eigene Auswendiglern-Ziele:** Werden sofort gelöscht, wenn du die Aufgabe
   oder den Kreis verlässt, und wenn die Leitung das Ziel entfernt
+- **Stand bei Auswendiglern-Aufgaben:** Deine Angaben „Gelernt“ und „Ich lerne
+  aus dem Buch“ werden sofort gelöscht, wenn du die Aufgabe oder den Kreis
+  verlässt, und mit der Aufgabe, wenn sie gelöscht wird
 - **Angemeldete Geräte:** Wenn du dich auf einem Gerät abmeldest oder es unter Meine
   Geräte entfernst, werden sein Eintrag und sein Benachrichtigungs-Token sofort
   gelöscht. Einträge von Geräten, deren Sitzung beendet ist und die seit 30 Tagen nicht

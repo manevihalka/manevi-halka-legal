@@ -8,7 +8,7 @@ lang: en
 # Privacy Policy
 
 **Effective date:** May 3, 2026<br>
-**Last updated:** October 18, 2026
+**Last updated:** October 19, 2026
 
 Manevi Halka ("the App", "we", "us") values your privacy. This policy explains
 what information we collect when you use the App, how we use it, and what
@@ -81,7 +81,7 @@ rights you have.
   the task); members who have not joined still cannot. The mode that applies is
   shown on the task screen before you join. A mutual task can later be switched
   to admin only, not the other way round. Joining is a separate, explicit act:
-  being a member of a circle does NOT enrol you in a shared practice. A newly
+  being a member of a circle does NOT enrol you in a shared practice (memorization tasks set up since October 19, 2026 are the exception, see the item below). A newly
   started task appears in every member's list, but before your first check-in
   you read who will see what and confirm; members who have not started are not
   shown in the tracking at all. You can remove a task you do not want from your
@@ -130,6 +130,27 @@ rights you have.
   state of their Cetele progress (not started, learning, memorized); the places
   they struggle with, the review schedule and section details stay with the
   person
+- **Memorization tasks (set up since October 19, 2026):** When a circle's admin
+  opens a memorization task, it is **given directly** to everyone in the circle:
+  no separate consent step is asked; the first time you open the task an
+  information card tells you who sees what, and if you don't want it you can
+  **leave the task**. Anyone who joins the circle later is added to its open
+  memorization tasks automatically. For each item only your **rough status** is
+  kept: not started, learning or memorized. "Memorized" and "I am learning from
+  a book" are your own statements; they are stored on our servers and you can
+  undo them at any time. From your Hifz Chart progress we read only whether you
+  have started and whether you have memorized. No day-by-day check-ins are kept.
+  In the default "admin only" mode **only the admin** sees who is at which
+  status; members of the circle see only an **anonymous total** (for example
+  "4 of 9 have memorized it"), and if fewer than three people besides you are
+  in the task, this total is not shown either. In "mutual" mode everyone in the
+  task sees each other's status; the targets of someone with a personal target
+  are still visible only to the admin. Difficult spots, the review schedule and
+  voice recordings stay with you
+- **Memorization task reminder:** If you wish, you can set a reminder from the
+  bell on the task screen; it arrives in the evening the day before the meeting
+  or the deadline. It is a local notification set **only on your phone**:
+  nothing is sent to our servers, and the admin can neither turn it on nor see it
 - **Memorization voice recordings:** In the Hifz Chart you can, if you wish,
   record yourself reciting what you are memorizing and listen back. Recordings are
   kept **only on your device**; they are not sent to our servers and are not shared
@@ -342,6 +363,9 @@ We use the following third-party services to provide our service:
   Your own total in the task is deleted when you leave the task or the circle
 - **Personal memorization targets:** Deleted immediately when you leave the task
   or the circle, and when the admin removes the target
+- **Memorization task statuses:** Your "Memorized" and "I am learning from a
+  book" statements are deleted immediately when you leave the task or the
+  circle, and together with the task if it is deleted
 - **Signed-in devices:** When you sign out of a device or remove it under My devices,
   its record and notification token are deleted immediately. Records of devices whose
   session has ended and that have not been seen for 30 days, or that have not been used

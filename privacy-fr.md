@@ -8,7 +8,7 @@ lang: fr
 # Politique de confidentialité
 
 **Date d'entrée en vigueur :** 3 mai 2026<br>
-**Dernière mise à jour :** 18 octobre 2026
+**Dernière mise à jour :** 19 octobre 2026
 
 Manevi Halka (« l'Application », « nous ») accorde une grande importance à ta vie privée. La présente politique explique quelles informations nous collectons lorsque tu utilises l'Application, comment nous les utilisons et quels droits tu as.
 
@@ -77,7 +77,7 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   les voient toujours pas. Le mode applicable est indiqué sur l'écran de la
   tâche avant que tu la rejoignes. Une tâche mutuelle peut ensuite être réservée
   à l'administrateur, l'inverse n'est pas possible. Rejoindre est un acte distinct et explicite :
-  être membre d'un cercle ne t'inscrit PAS à une pratique commune. Une nouvelle
+  être membre d'un cercle ne t'inscrit PAS à une pratique commune (sauf les tâches de mémorisation créées depuis le 19 octobre 2026, voir plus bas). Une nouvelle
   tâche apparaît dans la liste de tous les membres, mais avant ta première
   validation tu lis qui verra quoi et tu confirmes ; les membres qui n'ont pas
   commencé n'apparaissent pas du tout dans le suivi. Tu peux retirer de ta liste
@@ -131,6 +131,31 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   progression Cetele (pas commencé, en cours, mémorisé) ; les passages
   difficiles, le calendrier de révision et le détail des sections restent chez
   la personne
+- **Tâches de mémorisation (créées depuis le 19 octobre 2026) :** quand
+  l'administrateur d'un cercle ouvre une tâche de mémorisation, elle est
+  **donnée directement** à tout le cercle : aucun consentement séparé n'est
+  demandé ; la première fois que tu ouvres la tâche, une carte d'information
+  t'indique qui voit quoi, et si tu ne la veux pas, tu peux **quitter la
+  tâche**. Toute personne qui rejoint le cercle plus tard est ajoutée
+  automatiquement à ses tâches de mémorisation ouvertes. Pour chaque élément,
+  seul ton **état général** est conservé : pas commencé, en cours ou mémorisé.
+  « Mémorisé » et « J'apprends avec un livre » sont tes propres déclarations ;
+  elles sont conservées sur nos serveurs et tu peux les annuler à tout moment.
+  De ta progression dans le Tableau de hifz, on lit seulement si tu as commencé
+  et si tu as mémorisé. Aucune validation jour par jour n'est conservée. Dans le
+  mode par défaut « L'administrateur seulement », **seul l'administrateur** voit
+  qui en est où ; les membres du cercle ne voient qu'un **total anonyme** (par
+  exemple « 4 sur 9 l'ont mémorisé »), et si la tâche compte moins de trois
+  personnes en dehors de toi, ce total n'est pas affiché non plus. En mode
+  « Mutuel », tous dans la tâche voient l'état des autres ; les objectifs d'une
+  personne qui a un objectif personnel restent visibles par l'administrateur
+  seulement. Les passages difficiles, le calendrier de révision et les
+  enregistrements vocaux restent chez toi
+- **Rappel des tâches de mémorisation :** si tu le souhaites, tu peux régler un
+  rappel avec la cloche de l'écran de la tâche ; il arrive le soir de la veille
+  de la rencontre ou de la date limite. C'est une notification locale réglée
+  **uniquement sur ton téléphone** : rien n'est envoyé à nos serveurs, et
+  l'administrateur ne peut ni l'activer ni la voir
 - **Enregistrements vocaux de mémorisation :** dans le Tableau de hifz, tu peux, si
   tu le souhaites, t'enregistrer en récitant ce que tu mémorises et t'écouter. Les
   enregistrements sont conservés **uniquement sur ton appareil** ; ils ne sont pas
@@ -336,6 +361,9 @@ Nous utilisons les services tiers suivants pour fournir notre service :
   supprimé quand tu quittes la tâche ou le cercle
 - **Objectifs de mémorisation personnels :** supprimés immédiatement si tu
   quittes la tâche ou le cercle, et quand l'administrateur retire l'objectif
+- **États des tâches de mémorisation :** tes déclarations « Mémorisé » et
+  « J'apprends avec un livre » sont supprimées immédiatement si tu quittes la
+  tâche ou le cercle, et avec la tâche si elle est supprimée
 - **Appareils connectés :** lorsque tu te déconnectes d'un appareil ou le retires dans Mes appareils, son enregistrement et son jeton de notification sont supprimés immédiatement. Les enregistrements des appareils dont la session est terminée et qui n'ont pas été vus depuis 30 jours, ou qui n'ont pas été utilisés depuis 180 jours, sont supprimés par une tâche automatique hebdomadaire
 - **Compte actif :** les données sont conservées tant que ton compte est actif
 - **Enregistrements vocaux de mémorisation :** tu choisis combien de temps ils sont
