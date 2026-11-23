@@ -8,7 +8,7 @@ lang: fr
 # Conditions d'utilisation
 
 **Date d'entrée en vigueur :** 3 mai 2026<br>
-**Dernière mise à jour :** 17 octobre 2026
+**Dernière mise à jour :** 24 novembre 2026
 
 En utilisant l'application mobile Manevi Halka (« l'Application »), tu acceptes les présentes Conditions d'utilisation. Lis-les attentivement.
 
@@ -136,6 +136,23 @@ Exception : le **texte du Coran, le Cevshen-i Kebir, les traductions de versets,
 ### 5.2. Ton contenu
 
 Le contenu que tu crées (notes, descriptions de groupes, dhikr personnalisés, dédicaces de cercles ponctuels) t'appartient. Tu nous accordes uniquement une licence limitée et transitoire nécessaire au fonctionnement de l'Application.
+
+### 5.3. Vidéos de versets
+
+Dans l'Application, tu peux créer une vidéo des versets de ton choix, avec leur récitation. La vidéo est créée sur ton appareil ; tu peux la conserver et la partager à des fins personnelles et respectueuses. La récitation, les données des versets, la traduction et les images d'arrière-plan de la vidéo appartiennent à leurs titulaires respectifs et sont utilisées selon leurs conditions. Par conséquent :
+
+- Conserve la ligne de source présente dans la vidéo (« Quran data provided by Quran.Foundation »), le nom du récitateur (s'il y en a un) et la référence des versets (sourate, plage de versets et, le cas échéant, le nom de la traduction) ; ne les coupe pas, ne les retire pas et ne les masque pas.
+- Ne modifie pas le texte du Coran, la traduction ou la récitation, et n'utilise pas la vidéo pour la moquerie, la haine ou la publicité.
+- Les images de paysage et les photos de coupoles en arrière-plan sont sous licence et ne peuvent être utilisées que comme partie de la vidéo ; elles ne peuvent être ni extraites, ni diffusées, ni vendues comme fichier séparé.
+- Tu es responsable de l'endroit où tu partages la vidéo et des personnes avec qui tu la partages (voir la section 3).
+
+Quand tu actives la synchronisation de la bibliothèque, les fichiers de livres
+(PDF/EPUB) que tu envoies sont conservés uniquement pour ton propre usage, dans un espace
+privé auquel toi seul as accès ; ils ne sont partagés avec personne, ne sont pas montrés
+aux autres utilisateurs et ne sont utilisés à aucune autre fin que de te fournir ce
+service. Les droits sur ces fichiers t'appartiennent ou appartiennent à leurs titulaires.
+Tu es responsable de n'envoyer que des fichiers que tu as le droit d'utiliser, ainsi que
+du contenu des fichiers que tu envoies.
 
 ---
 

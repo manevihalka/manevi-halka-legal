@@ -8,7 +8,7 @@ lang: fr
 # Politique de confidentialité
 
 **Date d'entrée en vigueur :** 3 mai 2026<br>
-**Dernière mise à jour :** 19 octobre 2026
+**Dernière mise à jour :** 24 novembre 2026
 
 Manevi Halka (« l'Application », « nous ») accorde une grande importance à ta vie privée. La présente politique explique quelles informations nous collectons lorsque tu utilises l'Application, comment nous les utilisons et quels droits tu as.
 
@@ -38,17 +38,56 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   préférences de lecture que tu conserves dans ton compte sont sauvegardés sur
   nos serveurs afin de ne pas être perdus lors d'un changement d'appareil. Cette
   sauvegarde comprend : **tes enregistrements de suivi des prières et des prières
-  surérogatoires (nafl)**, tes préférences de suivi des prières, tes
+  surérogatoires (nafl)**, tes préférences de suivi des prières, **ton Jardin des
+  intentions** (les intentions que tu plantes ; pour chacune son rythme, son pas
+  minimum, sa plante et l'œuvre à laquelle elle est liée ; les pauses que tu prends ;
+  et, uniquement pour les œuvres que tu relies à ton jardin, des quantités jour par
+  jour : pages du Coran lues dans l'application, dhikr comptés, séances de wird
+  terminées, jours où tu travailles ta mémorisation, ton temps de lecture dans la
+  Bibliothèque de lecture, nombre de prières cochées, jours de jeûne cochés dans une tâche de cercle, si tu as planté une intention de rattrapage dans ton jardin seulement la marque du jour de cette intention (les enregistrements de Prières de rattrapage et Jeûnes de rattrapage eux-mêmes et leurs nombres ne sont pas synchronisés) et ce que tu coches avec
+  « Fait aujourd'hui » ; ces quantités sont tenues séparément pour chaque appareil
+  sous un identifiant généré au hasard), tes
   signets du Coran, ta dernière position de lecture dans le Coran et le Jawshan,
   tes préférences de lecture (langue de la traduction secondaire, style de police du
-  mushaf). Si tu utilises le même compte sur plusieurs appareils, ces enregistrements
+  mushaf). Les réglages d'affichage du lecteur du Coran (vue, couleur de la page,
+  taille du texte, mise en page, et affichage ou non de la traduction et des couleurs
+  du tajwid) n'entrent dans cette sauvegarde **que si tu l'actives**, avec l'option de
+  synchronisation du panneau de réglages du lecteur ou de l'écran Mes appareils.
+  Cette option est désactivée au départ et n'apparaît pas pour l'utilisation en
+  invité (avant que le compte soit sécurisé). Ton choix est lui aussi conservé dans
+  la sauvegarde pour que les autres appareils de ton compte le suivent ; lorsque tu
+  la désactives, ces réglages sont retirés de la sauvegarde et chaque appareil garde
+  ses réglages actuels. Si tu utilises le même compte sur plusieurs appareils, ces enregistrements
   sont synchronisés entre eux ; les réglages de notification et de rappel ne font pas
-  partie de cette sauvegarde et restent propres à chaque appareil. **Toi seul peux accéder à
+  partie de cette sauvegarde et restent propres à chaque appareil. Dans ton Jardin des
+  intentions, la phrase que tu écris pour une intention et les noms que tu donnes à
+  tes intentions n'entrent dans cette sauvegarde **que si tu l'actives**, avec la
+  ligne « Tes intentions écrites » de l'écran du jardin. Cette option est désactivée
+  au départ et n'apparaît pas pour l'utilisation en invité (avant que le compte soit
+  sécurisé). Ton choix est lui aussi conservé dans la sauvegarde pour que les autres
+  appareils de ton compte le suivent ; lorsque tu la désactives, ces textes sont
+  retirés de la sauvegarde. Tant qu'elle est désactivée, ils restent uniquement sur
+  ton appareil et sont supprimés lorsque tu te déconnectes ; sur un nouvel appareil,
+  tes plantes sont à leur place, mais pas ces textes. **Toi seul peux accéder à
   cette sauvegarde** ; les membres de tes cercles, les administrateurs de cercle et
   les autres utilisateurs ne peuvent pas la consulter (protection par règles d'accès
   au niveau des lignes dans la base de données). La sauvegarde est supprimée lorsque
   tu supprimes ton compte. **Tes coordonnées de localisation ne sont PAS incluses
   dans cette sauvegarde** et restent uniquement sur ton appareil
+- **Bibliothèque de lecture, synchronisation facultative :** par défaut, les livres,
+  notes et surlignages de ta bibliothèque de lecture restent uniquement sur ton appareil.
+  Si tu actives la synchronisation dans les réglages de la bibliothèque, les éléments
+  suivants sont conservés sur nos serveurs pour être identiques sur tes autres appareils :
+  les fichiers PDF/EPUB que tu as ajoutés toi-même (100 Mo maximum par fichier et 2 Go
+  par compte), tes notes et surlignages (y compris le passage de texte sélectionné), tes
+  signets, la page où tu t'es arrêté, tes marques « Terminé » et « Masqué », tes étagères
+  et la liste des livres ajoutés depuis la Collection. Tes réglages d'affichage, tes
+  statistiques de temps de lecture et les livres ouverts avec « Lire temporairement » ne
+  sont pas synchronisés. **Toi seul peux accéder à cette copie dans le cloud** : les
+  fichiers sont conservés dans un espace de stockage privé ; les membres des cercles, les
+  administrateurs et les autres utilisateurs ne peuvent pas les voir. Tes fichiers ne sont
+  pas comparés à ceux des autres utilisateurs et ne sont partagés avec personne. Tu peux
+  désactiver la synchronisation à tout moment
 - **Contenu utilisateur :** descriptions de groupes que tu crées, textes de dhikr personnalisés, notes sur les versets du Coran, notes de lecture de livres
 - **Cercle ponctuel (dédicace) :** le titre et le texte de dédicace de tout cercle ponctuel que tu crées. Tu es responsable des informations de tiers (par exemple un nom) que tu saisis dans le texte de dédicace
 - **Partage de liste de dhikr :** tu peux partager ta liste de dhikr personnelle
@@ -93,6 +132,12 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   marquer une prière sur ta carte personnelle ne marque pas la tâche du cercle,
   et personne, pas même l'administrateur, ne peut voir ton enregistrement
   personnel (voir le point « Sauvegarde entre appareils » ci-dessus)
+- **Partager le tahajjud dans un cercle (« Ceux qui se sont levés cette nuit ») :** Si **tu actives cette option** dans un cercle, les dates des
+  nuits où tu marques le tahajjud sont enregistrées, et les membres de ce cercle qui ont aussi activé l'option voient **ton
+  nom** parmi ceux qui se sont levés cette nuit-là. L'option est **désactivée par défaut** ; rien n'est partagé dans les
+  cercles où tu ne l'as pas activée, et les membres qui ne l'ont pas activée ne voient personne. Aucun nombre, classement ni
+  historique n'est affiché. Les enregistrements sont **supprimés après 7 jours**, lorsque tu désactives l'option dans tous
+  les cercles ou lorsque tu quittes le cercle.
 - **Gestes entre participants dans les tâches mutuelles :** dans une tâche
   mutuelle, tu peux dire « Qu'Allah l'accepte » sur un jour marqué d'un autre
   participant, ou lui envoyer « J'ai prié pour toi ». Pour cela, l'expéditeur,
@@ -119,6 +164,27 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   noms) ; dans un cercle plus petit, ces nombres sont masqués. Quand tu quittes
   la tâche ou le cercle, tes propres données sont supprimées ; le total du
   cercle n'est lié à personne et ne change pas
+- **Tâches de jeûne :** quand l'administrateur d'un cercle ouvre une tâche de
+  jeûne (jeûne du Ramadan, lundi et jeudi ou jours choisis), la participation
+  est une démarche distincte et explicite : avant de rejoindre, tu lis ce qui
+  sera visible et par qui, et tu le confirmes. Les jours que tu coches comme
+  jeûnés sont conservés sur nos serveurs ; c'est **ta propre déclaration**,
+  aucune raison n'est demandée pour un jour vide et personne n'est prévenu.
+  L'administrateur qui crée la tâche choisit la visibilité : en mode **«
+  Mutuel »** les participants voient mutuellement leurs jours cochés, en mode
+  **« L’administrateur seulement »** seul l'administrateur les voit, et en
+  mode **« Total seulement »** personne, pas même l'administrateur, ne peut
+  voir qui a jeûné. Dans les tâches non mutuelles, le cercle ne voit qu'un
+  total anonyme de jours, et si moins de quatre personnes ont commencé, ce
+  total est masqué aussi. Si le tour d'invocation est activé, un membre du
+  cercle t'est proposé chaque jour pour que tu penses à lui dans ton
+  invocation à l'iftar : ce tour est calculé sur ton téléphone, il n'est pas
+  conservé et rien n'est enregistré sur qui a invoqué pour qui. Le rappel de
+  la veille au soir est une notification locale programmée **uniquement sur
+  ton téléphone** : rien n'est envoyé à nos serveurs, l'administrateur ne le
+  voit pas et tu peux le désactiver à tout moment. La carte « Notre cercle
+  pendant le Ramadan » est créée sur ton téléphone et ne va nulle part si tu
+  ne la partages pas
 - **Objectifs personnels dans les tâches de mémorisation :** l'administrateur
   d'un cercle peut fixer un objectif de mémorisation personnel (une sourate, par
   exemple) à une personne qui a rejoint une tâche de mémorisation. Pour cela,
@@ -165,6 +231,28 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   Tableau de hifz (les endroits où tu bloques) ; le son lui-même n'en fait pas partie.
   Si la sauvegarde de ton appareil (iCloud ou Google) est activée, les enregistrements
   peuvent y être inclus ; c'est un réglage de ton appareil
+- **Vidéos de versets :** dans le lecteur du Coran, tu peux créer une vidéo des
+  versets de ton choix, avec leur récitation. La vidéo est créée **uniquement sur
+  ton appareil** et n'est pas envoyée sur nos serveurs. La récitation provient des
+  fichiers audio de Quran Foundation, comme pour l'écoute (section 4). Tu peux
+  aussi réciter les versets avec ta propre voix : l'autorisation du microphone (la
+  même que pour les enregistrements de mémorisation) n'est demandée que lorsque tu
+  commences l'enregistrement ; ton enregistrement sert uniquement sur ton appareil,
+  pour cette vidéo, n'est envoyé nulle part et est supprimé quand tu quittes
+  l'écran vidéo ; ta voix n'apparaît que dans la vidéo que tu crées. La vidéo
+  porte une petite signature Manevi Halka, le nom du récitateur (absent si tu
+  récites toi-même), la référence des
+  versets et la ligne de source ; ton nom et les informations de ton compte n'y
+  figurent pas. Les vidéos que tu crées sont conservées dans le dossier de cache de
+  l'application : elles ne font pas partie de la sauvegarde de ton appareil, le
+  système peut les supprimer quand l'espace manque, tu peux les supprimer dans
+  l'application à tout moment et elles sont supprimées quand tu te déconnectes.
+  Partager une vidéo ou l'enregistrer dans Photos ou ta galerie est ton choix : sur
+  iPhone, seule l'autorisation d'**ajouter** des photos est demandée lors du premier
+  enregistrement (ta photothèque n'est pas lue) ; sur Android, aucune autorisation
+  n'est nécessaire. Une copie enregistrée ou partagée sort de l'application ; les
+  règles de l'application où tu l'enregistres ou du service avec lequel tu la
+  partages s'y appliquent
 - **Membres invités sans l'application :** l'administrateur d'un cercle peut y
   ajouter comme membre invité un proche qui n'utilise pas l'application. Pour cela,
   seul le nom saisi par l'administrateur est conservé (pas besoin de nom de
@@ -325,7 +413,7 @@ Nous utilisons les services tiers suivants pour fournir notre service :
 
 | Service | Finalité | Données |
 |---------|----------|---------|
-| **Supabase** ([confidentialité](https://supabase.com/privacy)) | Base de données, authentification, fonctions serveur | Compte, progression, toutes les données de l'application |
+| **Supabase** ([confidentialité](https://supabase.com/privacy)) | Base de données, authentification, fonctions serveur, hébergement de fichiers (livres de ta Bibliothèque, vidéos de paysage de la scène d'écoute) | Compte, progression, toutes les données de l'application |
 | **Resend** ([confidentialité](https://resend.com/legal/privacy-policy)) | E-mails liés au compte (vérification, réinitialisation du mot de passe) | Adresse e-mail et contenu de l'e-mail ; envoi depuis des serveurs UE |
 | **Apple iCloud+ Mail** ([confidentialité](https://www.apple.com/legal/privacy/)) | Boîtes e-mail du support et de la confidentialité (support@manevihalka.app, privacy@manevihalka.app ; domaine e-mail personnalisé) : réception des e-mails que tu nous envoies et réponse à ces e-mails | Ton adresse e-mail et le contenu de ton e-mail |
 | **RevenueCat** ([confidentialité](https://www.revenuecat.com/privacy)) | Gestion des abonnements | Identifiant utilisateur, statut d'abonnement |
@@ -359,12 +447,23 @@ Nous utilisons les services tiers suivants pour fournir notre service :
   cercle est un nombre unique qui n'est lié à personne ; il est conservé tant
   que la tâche existe et supprimé avec elle. Ton propre total dans la tâche est
   supprimé quand tu quittes la tâche ou le cercle
+- **Tâches de jeûne :** tes jours cochés suivent la même règle que les
+  déclarations de pratique commune (180 jours) et sont supprimés sans attendre
+  ce délai si tu quittes la tâche ou le cercle
 - **Objectifs de mémorisation personnels :** supprimés immédiatement si tu
   quittes la tâche ou le cercle, et quand l'administrateur retire l'objectif
 - **États des tâches de mémorisation :** tes déclarations « Mémorisé » et
   « J'apprends avec un livre » sont supprimées immédiatement si tu quittes la
   tâche ou le cercle, et avec la tâche si elle est supprimée
 - **Appareils connectés :** lorsque tu te déconnectes d'un appareil ou le retires dans Mes appareils, son enregistrement et son jeton de notification sont supprimés immédiatement. Les enregistrements des appareils dont la session est terminée et qui n'ont pas été vus depuis 30 jours, ou qui n'ont pas été utilisés depuis 180 jours, sont supprimés par une tâche automatique hebdomadaire
+- **Synchronisation de la bibliothèque :** quand tu désactives la synchronisation, la
+  copie dans le cloud (fichiers de livres, notes et surlignages) est supprimée ; les livres
+  et les notes sur ton appareil restent tels quels. Quand tu supprimes un livre de ta
+  bibliothèque, son fichier et ses notes dans le cloud sont aussi supprimés et il disparaît
+  de tes autres appareils. Quand tu supprimes ton compte, cette copie et ses fichiers sont
+  supprimés le jour où ton compte est définitivement supprimé (à la fin de la période de
+  récupération de 30 jours). Les fichiers dont la suppression a été retardée pour une
+  raison quelconque sont nettoyés par une tâche automatique quotidienne
 - **Compte actif :** les données sont conservées tant que ton compte est actif
 - **Enregistrements vocaux de mémorisation :** tu choisis combien de temps ils sont
   gardés (1 semaine, 1 mois ou jusqu'à ce que tu les supprimes ; par défaut, jusqu'à
@@ -412,6 +511,15 @@ Nous utilisons les services tiers suivants pour fournir notre service :
   avec l'identité d'invité 3 jours au maximum
 - **Journaux de notifications :** supprimés automatiquement après 30 jours
 - **Journaux d'audit :** conservés pendant 12 mois pour des raisons de sécurité et de conformité
+- **Sauvegardes :** pour se prémunir contre la perte de données, des sauvegardes du
+  serveur sont effectuées automatiquement chaque jour et conservées au maximum 7 jours.
+  En outre, une copie chiffrée de la base de données et des fichiers de livres que tu
+  importes dans la Bibliothèque de lecture est conservée au maximum 30 jours dans un
+  environnement auquel seul l'exploitant du service a accès. Ces copies servent
+  uniquement à rétablir le service après une panne. Lorsque tu supprimes ton compte ou
+  des données, les données supprimées disparaissent aussi automatiquement des
+  sauvegardes à l'expiration de ces délais. Si une sauvegarde est un jour restaurée, les
+  données que tu avais supprimées sont de nouveau supprimées
 
 - **Participation depuis le web sans compte :** un enregistrement d'invité
   appartient au cercle dans lequel il a été créé. Lorsque ce cercle est supprimé
@@ -481,7 +589,10 @@ L'Application est une application mobile et n'utilise pas de cookies web. Toutef
 - Données mises en cache (pour une utilisation hors ligne)
 - Compteurs de notifications
 - Données de widget (UserDefaults / SharedPreferences)
+- Les cinq dernières sourates que tu as lues dans le lecteur du Coran (sourate, page atteinte et moment de la lecture) : conservées uniquement sur ton appareil pour la liste « Lu récemment » de l'écran Coran ; jamais envoyées à nos serveurs et non synchronisées entre tes appareils
+- Ta série de dhikr, le chapelet des listes de dhikr que tu as marquées « Je le récite chaque jour » (les jours où tu as terminé la liste) et les décomptes des deux dernières semaines derrière « Ta semaine » sur l'écran d'accueil (pages du Coran, dhikr, tasbihat, jours de mémorisation) : conservés uniquement sur ton appareil ; jamais envoyés à nos serveurs et non synchronisés entre tes appareils. Ces données et les sourates que tu as lues récemment ne sont pas supprimées lorsque tu te déconnectes mais conservées sur cet appareil, liées à ton compte : elles reviennent quand tu te reconnectes avec le même compte et n'apparaissent pas si quelqu'un se connecte avec un autre compte. Elles sont supprimées lorsque tu supprimes ton compte, retires l'appareil dans « Mes appareils » ou désinstalles l'application
 - Récitations téléchargées (écoute hors ligne) et copies temporaires des versets écoutés récemment. Selon les conditions du fournisseur, elles sont conservées au plus 6 jours et renouvelées dès que tu es en ligne ; tu peux supprimer les téléchargements dans l'application
+- Vidéos de paysage que tu télécharges pour la scène d'écoute : elles sont téléchargées depuis le serveur de fichiers de Manevi Halka (Supabase, section 4) uniquement si tu le choisis, sans que les informations de ton compte soient transmises. Ces fichiers sont identiques pour tout le monde et ne contiennent aucune donnée personnelle ; ils restent dans un dossier de cache de ton appareil qui n'est pas sauvegardé et ne s'affichent que dans l'application, derrière les versets. Tu peux les supprimer dans l'application, et le système peut aussi les supprimer quand l'espace manque
 
 La suppression de ton compte ou la désinstallation de l'application supprime ces données.
 

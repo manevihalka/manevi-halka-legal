@@ -8,7 +8,7 @@ lang: en
 # Privacy Policy
 
 **Effective date:** May 3, 2026<br>
-**Last updated:** October 19, 2026
+**Last updated:** November 24, 2026
 
 Manevi Halka ("the App", "we", "us") values your privacy. This policy explains
 what information we collect when you use the App, how we use it, and what
@@ -39,16 +39,49 @@ rights you have.
 - **Cross-device backup:** The personal worship records and reading preferences you
   keep while signed in are backed up on our servers so they are not lost when you
   change devices. This backup includes: **your prayer and supererogatory (nafl)
-  tracking records**, your prayer tracking preferences, your Qur'an
+  tracking records**, your prayer tracking preferences, **your Garden of
+  Intentions** (the intentions you plant; for each one its rhythm, minimum step,
+  plant and the deed it is linked to; the breaks you take; and, only for the deeds
+  you link to your garden, day by day amounts: Qur'an pages you read in the app,
+  dhikr you count, wird sessions you complete, days you work on memorization, your
+  reading time in the Bookshelf, the number of prayers you mark, the fasting days you mark in a circle task, if you planted a make-up intention in your garden only that intention's day mark (your Make-up prayers and Make-up fasts records themselves and their numbers are not synced) and what you mark
+  with "Done today"; these amounts are kept separately for each device under a
+  randomly generated identifier), your Qur'an
   bookmarks, your last reading position in the Qur'an and Jawshan, your reader
-  preferences (secondary translation language, mushaf font style). If you use the
+  preferences (secondary translation language, mushaf font style). The Qur'an
+  reader's display settings (view, page color, text size, page layout, and whether
+  the translation and tajweed colors are shown) are added to this backup **only if
+  you turn this on**, with the sync option in the reader's settings panel or on the
+  My devices screen. The option is off at first and does not appear in guest use
+  (before the account is secured). Your choice is also kept in the backup so your
+  other devices on the account follow it; when you turn it off, these settings are
+  removed from the backup and each device keeps its current settings. If you use the
   same account on more than one device, these records are kept in sync between them;
   notification and reminder settings are not part of this backup and stay separate on
-  each device. **Only you can access this backup**; members of your
+  each device. In your Garden of Intentions, the sentence you write for an intention
+  and the names you give your intentions are added to this backup **only if you turn
+  this on**, with the "Your written intentions" row on the garden screen. The option
+  is off at first and does not appear in guest use (before the account is secured).
+  Your choice is also kept in the backup so your other devices on the account follow
+  it; when you turn it off, these words are removed from the backup. While it is off,
+  they stay only on your device and are deleted when you sign out; on a new device
+  your plants are in place, but these words do not come along. **Only you can access this backup**; members of your
   circles, circle admins and other users cannot see it (protected by row-level
   access rules in the database). The backup is deleted when you delete your account.
   **Your location coordinates are NOT included in this backup** and remain only on
   your device
+- **Bookshelf, optional sync:** By default your Bookshelf books, notes and
+  highlights stay only on your device. If you turn on sync in Bookshelf Settings, the
+  following are stored on our servers so they are the same on your other devices: the
+  PDF/EPUB book files you added yourself (up to 100 MB per file and 2 GB per account),
+  your Bookshelf notes and highlights (including the text passage you selected), your
+  bookmarks, the page you stopped at, your "Finished" and hidden marks, your shelves
+  and the list of books you added from the Collection. Your display settings, reading
+  time statistics and books opened with "Read temporarily" are not synced. **Only you
+  can access this cloud copy**: the files are kept in a private storage area, and group
+  members, admins and other users cannot see them. Your uploaded files are not compared
+  with other users' files and are not shared with anyone. You can turn sync off at any
+  time
 - **User content:** Group descriptions you create, custom dhikr texts,
   Quran verse notes, book reading notes
 - **One-time circle (dedication):** The title and dedication text of any one-time
@@ -97,6 +130,11 @@ rights you have.
   prayer on your personal card does not mark the circle task, and nobody,
   including the admin, can see your personal record (see the "Cross-device
   backup" item above)
+- **Sharing tahajjud in a circle ("Who rose tonight"):** If **you turn this option on** in a circle, the dates of the nights you mark
+  tahajjud are stored, and members of that circle who have also turned the option on can see **your name** among those who
+  rose that night. The option is **off by default**; nothing is shared in circles where you have not turned it on, and members
+  who have not turned it on see no one. No counts, rankings or history are shown. Records are **deleted after 7 days**, when
+  you turn the option off in all circles, or when you leave the circle.
 - **Gestures between participants in mutual tasks:** In a mutual task you can
   say "May Allah accept it" on another participant's checked day, or send them
   "I remembered you in my dua". For this, the sender, the recipient, the type of
@@ -120,6 +158,23 @@ rights you have.
   in a smaller circle these numbers are hidden. When you leave the task or the
   circle your own records are deleted; the circle's total is not tied to anyone
   and does not change
+- **Fasting tasks:** When a circle's admin opens a fasting task (Ramadan fast,
+  Monday and Thursday, or chosen days), joining is a separate, explicit step:
+  before you join, you read and confirm what will be visible to whom. The days
+  you mark as fasted are stored on our servers; this is **your own
+  statement**, no reason is asked for an empty day and nobody is notified. The
+  admin who sets up the task chooses the visibility: in **"Mutual"** mode
+  those who joined see each other's marked days, in **"Only the admin"** mode
+  only the admin sees them, and in **"Total only"** mode nobody, including the
+  admin, can see who fasted. In tasks that are not mutual the circle sees only
+  an anonymous total of days, and if fewer than four people have started, this
+  total is hidden too. If the prayer turn is on, a circle member is suggested
+  each day for you to remember in your prayer at iftar: this turn is worked
+  out on your phone, it is not stored, and nothing is recorded about who
+  prayed for whom. The reminder on the evening before a fast is a local
+  notification set **only on your phone**: nothing is sent to our servers, the
+  admin cannot see it, and you can turn it off at any time. The "Our circle in
+  Ramadan" card is created on your phone and goes nowhere unless you share it
 - **Personal targets in memorization tasks:** A circle's admin can give someone
   who has joined a memorization task a personal memorization target (a surah,
   for example). For this, the target, who set it and when are stored on our
@@ -159,6 +214,25 @@ rights you have.
   Hifz Chart progress (the places you struggle with); the audio itself is not part of
   that record. If your device's backup (iCloud or Google) is on, recordings may be
   included in it; this is your device's own setting
+- **Verse videos:** In the Qur'an reader you can create a video of the verses you
+  choose, with their recitation. The video is made **only on your device** and is
+  not uploaded to our servers. The recitation comes from Quran Foundation's audio
+  files, just as when you listen (section 4). You can also recite the verses in
+  your own voice: microphone permission (the same one used for memorization
+  recordings) is requested only when you start recording; your recording is used
+  only on your device, for that video, is not sent anywhere, and is deleted when
+  you leave the video screen; your voice appears only in the video you create.
+  The video carries a small Manevi Halka signature, the reciter's name (left out
+  when you recite in your own voice), the verse reference and the source line;
+  your name and account details are not written into it. Videos you create are
+  kept in the app's cache folder: they are not included in your device backup, the
+  operating system may remove them when space runs low, you can delete them in the
+  app at any time, and they are deleted when you sign out. Sharing a video or
+  saving it to Photos or your gallery is your choice: on iPhone, only permission to
+  **add** photos is requested the first time you save (your photo library is not
+  read); on Android no permission is needed. A copy you save or share leaves the
+  app and is subject to the rules of the app you saved it to or the service you
+  shared it with
 - **Guest members without the app:** A circle's admin can add someone close to
   them who does not use the app to the circle as a guest member. For this, only
   the name the admin enters is stored (no surname needed); the guest's phone
@@ -330,7 +404,7 @@ We use the following third-party services to provide our service:
 
 | Service | Purpose | Data |
 |---------|---------|------|
-| **Supabase** ([privacy](https://supabase.com/privacy)) | Database, auth, server functions | Account, progress, all app data |
+| **Supabase** ([privacy](https://supabase.com/privacy)) | Database, auth, server functions, file hosting (books in your Library, landscape videos for the listening scene) | Account, progress, all app data |
 | **Resend** ([privacy](https://resend.com/legal/privacy-policy)) | Account emails (verification, password reset) | Email address and email content; sent from EU servers |
 | **Apple iCloud+ Mail** ([privacy](https://www.apple.com/legal/privacy/)) | Support and privacy mailboxes (support@manevihalka.app, privacy@manevihalka.app; custom email domain): receiving and answering the emails you send us | Your email address and the content of your email |
 | **RevenueCat** ([privacy](https://www.revenuecat.com/privacy)) | Subscription management | User ID, subscription status |
@@ -361,6 +435,9 @@ We use the following third-party services to provide our service:
   practice declarations (180 days). The circle's total is a single number not
   tied to anyone; it is kept as long as the task exists and is deleted with it.
   Your own total in the task is deleted when you leave the task or the circle
+- **Fasting tasks:** Your day marks follow the same rule as shared practice
+  declarations (180 days) and are deleted without waiting for this period when
+  you leave the task or the circle
 - **Personal memorization targets:** Deleted immediately when you leave the task
   or the circle, and when the admin removes the target
 - **Memorization task statuses:** Your "Memorized" and "I am learning from a
@@ -370,6 +447,13 @@ We use the following third-party services to provide our service:
   its record and notification token are deleted immediately. Records of devices whose
   session has ended and that have not been seen for 30 days, or that have not been used
   for 180 days, are deleted by a weekly automated job
+- **Bookshelf sync:** When you turn sync off, the cloud copy (book files, notes and
+  highlights) is deleted; the books and notes on your device stay as they are. When you
+  delete a book from your Bookshelf, its cloud file and notes are deleted too and it is
+  removed from your other devices. When you delete your account, this copy and its files
+  are deleted on the day your account is permanently deleted (at the end of the 30-day
+  recovery period). Any files whose deletion was delayed for some reason are cleaned up
+  by a daily automatic job
 - **Active account:** Data is retained as long as your account is active
 - **Memorization voice recordings:** You choose how long they are kept (1 week,
   1 month or until you delete them; the default is until you delete them). Expired
@@ -412,6 +496,13 @@ We use the following third-party services to provide our service:
   page counts are kept with the guest identity for at most 3 days
 - **Notification logs:** Auto-deleted after 30 days
 - **Audit logs:** Retained for 12 months for security and compliance
+- **Backups:** To protect against data loss, server backups are taken automatically every
+  day and kept for at most 7 days. In addition, an encrypted copy of the database and of
+  the book files you upload to the Bookshelf is kept for at most 30 days in an environment
+  that only the operator of the service can access. These copies are used only to restore
+  the service after a failure. When you delete your account or any data, the deleted data
+  also leaves the backups automatically once these periods end. If a backup is ever
+  restored, data you had deleted is deleted again
 
 - **Web participation without an account:** A guest record belongs to the circle
   it was created in. When that circle is deleted after it ends (24 hours after its
@@ -489,7 +580,10 @@ data is stored locally on your device:
 - Cached data (for offline use)
 - Notification counters
 - Widget data (UserDefaults / SharedPreferences)
+- The last five surahs you read in the Qur'an reader (surah, the page you reached and when you read it): kept only on your device for the "Recently read" list on the Quran screen; never sent to our servers and not synced between your devices
+- Your dhikr streak, the prayer-bead strand of dhikr lists you marked "I recite this every day" (the days on which you finished the list) and the counts of the last two weeks behind "Your week" on the home screen (Quran pages, dhikr, tasbihat, memorization days): kept only on your device; never sent to our servers and not synced between your devices. These records and the surahs you read last are not deleted when you sign out but kept on this device linked to your account: they come back when you sign in with the same account and are not shown when someone signs in with another account. They are deleted when you delete your account, remove the device under My devices or uninstall the app
 - Recitation files you download (offline listening) and temporary copies of recently played verses. Under the provider's terms they are kept for at most 6 days and refreshed whenever you are online; you can delete downloads in the app
+- Landscape videos you download for the listening scene: they are downloaded from Manevi Halka's file server (Supabase, section 4) only when you choose to, without your account details being sent. These files are the same for everyone and contain no personal data; they stay in a cache folder on your device that is not backed up and are shown only inside the app, behind the verses. You can delete them in the app, and the operating system may also remove them when space runs low
 
 Deleting your account or uninstalling the app removes this data.
 

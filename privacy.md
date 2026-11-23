@@ -8,7 +8,7 @@ lang: tr
 # Gizlilik Politikası
 
 **Yürürlük tarihi:** 3 Mayıs 2026<br>
-**Son güncelleme:** 19 Ekim 2026
+**Son güncelleme:** 24 Kasım 2026
 
 Manevi Halka ("Uygulama", "biz", "bize") gizliliğine önem verir. Bu politika,
 Uygulamayı kullanırken hangi bilgileri topladığımızı, nasıl kullandığımızı ve
@@ -39,15 +39,46 @@ haklarının neler olduğunu açıklar.
 - **Cihazlar arası yedekleme:** Hesabına bağlı olarak tuttuğun kişisel ibadet
   kayıtları ve okuma tercihlerin, cihaz değiştirdiğinde kaybolmasın diye
   sunucularımızda yedeklenir. Bu yedek şunları içerir: **namaz ve nafile takibi
-  kayıtların**, namaz takibi tercihlerin, Kuran yer imlerin,
+  kayıtların**, namaz takibi tercihlerin, **Niyet Bahçen** (diktiğin niyetler; her
+  birinin ritmi, asgari adımı, bitkisi ve bağlı olduğu amel; verdiğin aralar; ve
+  yalnızca bahçene bağladığın ameller için gün gün miktarlar: uygulamada okuduğun
+  Kuran sayfası, çektiğin zikir, tamamladığın vird, ezber çalıştığın gün, Kitaplık'ta
+  okuma süren, işaretlediğin namaz sayısı, halka görevinde işaretlediğin oruç günleri, bahçende kaza niyeti diktiysen yalnızca o niyetin gün işareti (Kaza namazlarım ve Kaza oruçlarım kayıtlarının kendisi ve sayıları eşitlenmez) ve "Bugün yaptım" ile işaretlediklerin; bu
+  miktarlar her cihaz için rastgele üretilen bir tanıtıcıyla ayrı tutulur), Kuran yer imlerin,
   Kuran ve Cevşen'de kaldığın son okuma konumu, okuyucu tercihlerin (ikincil
-  meal dili, mushaf yazı stili). Aynı hesabı birden fazla cihazda kullanıyorsan bu
+  meal dili, mushaf yazı stili). Kur'an okuyucusunun görünüm ayarları (görünüm,
+  sayfa rengi, yazı boyutu, sayfa düzeni, meal ve tecvid renklerinin gösterilip
+  gösterilmeyeceği) bu yedeğe **yalnızca sen açarsan** girer: okuyucunun ayar
+  panelindeki ya da Cihazlarım ekranındaki eşitleme seçeneğiyle. Bu seçenek
+  başlangıçta kapalıdır ve misafir kullanımda (hesap güvenceye alınmadan önce)
+  görünmez. Seçimin de yedekte tutulur ki hesabının diğer cihazları ona uysun;
+  kapattığında bu ayarlar yedekten silinir ve her cihazda o anki hâliyle kalır.
+  Aynı hesabı birden fazla cihazda kullanıyorsan bu
   kayıtlar cihazların arasında eşitlenir; bildirim ve hatırlatma ayarları bu yedeğe
-  girmez, her cihazda ayrı tutulur. **Bu yedeğe
+  girmez, her cihazda ayrı tutulur. Niyet Bahçende niyetine yazdığın cümle ve
+  kendi verdiğin niyet adları bu yedeğe **yalnızca sen açarsan** girer: bahçe
+  ekranındaki "Niyet yazıların" satırından. Bu seçenek başlangıçta kapalıdır ve
+  misafir kullanımda (hesap güvenceye alınmadan önce) görünmez. Seçimin de yedekte
+  tutulur ki hesabının diğer cihazları ona uysun; kapattığında bu yazılar yedekten
+  silinir. Kapalıyken yalnızca cihazında durur ve hesabından çıktığında silinir;
+  yeni bir cihazda bitkilerin yerinde olur, bu yazılar gelmez. **Bu yedeğe
   yalnızca sen erişebilirsin**; halkandaki üyeler, halka yöneticileri ve diğer
   kullanıcılar göremez (veritabanı düzeyinde satır bazlı erişim kuralıyla korunur).
   Hesabını sildiğinde bu yedek de silinir. **Konum koordinatların bu yedeğe
   DAHİL DEĞİLDİR**, yalnızca cihazında kalır
+- **Kitaplık, isteğe bağlı eşitleme:** Kitaplık'taki kitapların, notların ve
+  vurguların varsayılan olarak yalnızca cihazında kalır. Kitaplık Ayarları'nda
+  eşitlemeyi açarsan, hesabının öteki cihazlarında da aynı olsun diye şunlar
+  sunucularımızda saklanır: kendi eklediğin PDF/EPUB kitap dosyaları (dosya başına
+  en fazla 100 MB, hesap başına en fazla 2 GB), Kitaplık'taki notların ve
+  vurgulamaların (seçtiğin metin alıntısıyla birlikte), yer imlerin, kaldığın sayfa,
+  "Bitti" ve gizleme işaretlerin, rafların ve Külliyat'tan eklediğin kitapların
+  listesi. Görünüm ayarların, okuma süresi istatistiğin ve "Geçici Oku" ile açtığın
+  kitaplar eşitlenmez. **Buluttaki bu kopyaya yalnızca sen erişebilirsin**: dosyalar
+  herkese kapalı, kişiye özel bir depolama alanında tutulur; halka üyeleri,
+  yöneticiler ve diğer kullanıcılar göremez. Yüklediğin dosyalar başka
+  kullanıcılarınkiyle karşılaştırılmaz ve kimseyle paylaşılmaz. Eşitlemeyi istediğin
+  zaman kapatabilirsin
 - **Kullanıcı içeriği:** Oluşturduğun halka açıklamaları, özel zikir metinleri,
   Kuran ayet notları, kitap okuma notları
 - **Tek Seferlik Halka (Vesile):** Oluşturduğun tek seferlik halkanın başlığı ve
@@ -95,6 +126,11 @@ haklarının neler olduğunu açıklar.
   kartında bir vakti işaretlemen halka görevini işaretlemez, kişisel kaydını
   yönetici dahil hiç kimse göremez (yukarıdaki "Cihazlar arası yedekleme"
   maddesine bak)
+- **Halkada teheccüd paylaşımı ("Bu gece kalkanlar"):** Bir halkada bu seçeneği **kendin açarsan**, teheccüd namazını
+  işaretlediğin gecelerin tarihi saklanır ve o halkada aynı seçeneği açmış olan üyeler, o gece kalkanlar arasında **adını**
+  görür. Seçenek varsayılan olarak **kapalıdır**; açmadığın halkalarda hiçbir şey paylaşılmaz, seçeneği açmamış üyeler de
+  kimseyi göremez. Sayı, sıralama ya da geçmiş gösterilmez. Kayıtlar **7 günden sonra**, seçeneği bütün halkalarda
+  kapattığında ya da halkadan ayrıldığında **silinir**.
 - **Karşılıklı görevlerde kardeşler arası jestler:** Karşılıklı bir görevde bir
   kardeşinin işaretli gününe "Allah kabul etsin" diyebilir ya da ona "Seni dua
   ile andım" gönderebilirsin. Bunun için gönderen, alıcı, jestin türü ve ilgili
@@ -116,6 +152,23 @@ haklarının neler olduğunu açıklar.
   sayısı da (isim olmadan) gösterilir; daha küçük halkada bu sayılar gizlenir.
   Görevden ya da halkadan ayrıldığında kendi kayıtların silinir; halkanın toplam
   sayısı kimseye bağlı olmadığı için değişmez
+- **Oruç görevleri:** Halka yöneticisi bir oruç görevi açtığında (Ramazan
+  orucu, pazartesi ve perşembe ya da seçilen günler) katılım ayrı ve açık bir
+  eylemdir: katılmadan önce neyin kimlere görüneceğini okuyup onaylarsın. Oruç
+  tuttuğunu işaretlediğin gün sunucularımızda saklanır; bu senin
+  **beyanındır**, boş kalan gün için sebep sorulmaz ve kimseye bildirim
+  gitmez. Görünürlüğü görevi kuran yönetici seçer: **"Karşılıklı"** modda
+  göreve katılanlar birbirinin işaretli günlerini, **"Yalnız yönetici"** modda
+  yalnız yönetici görür, **"Yalnız toplam"** modda kimin tuttuğunu yönetici
+  dahil hiç kimse göremez. Karşılıklı olmayan görevlerde halka yalnız isimsiz
+  toplam gün sayısını görür; göreve başlayan kişi sayısı dörtten azsa bu
+  toplam da gösterilmez. Dua sırası açıksa, o akşam iftarda duanda anacağın
+  kişi halka üyeleri arasından gün gün sırayla önerilir: bu sıra telefonunda
+  hesaplanır, saklanmaz ve kimin kime dua ettiği kaydedilmez. Oruçtan önceki
+  akşam gelen hatırlatma **yalnız telefonunda** kurulan yerel bir bildirimdir:
+  sunucularımıza bir şey gönderilmez, yönetici göremez, istediğin an
+  kapatabilirsin. "Ramazan'da halkamız" kartı telefonunda üretilir, sen
+  paylaşmadıkça bir yere gitmez
 - **Ezber görevlerinde kişiye özel hedef:** Halka yöneticisi, bir ezber görevine
   katılmış kişiye kendine özel ezber hedefi verebilir (örneğin bir sure). Bunun
   için hedef, kimin verdiği ve ne zaman verildiği sunucularımızda saklanır;
@@ -151,6 +204,23 @@ haklarının neler olduğunu açıklar.
   ilerlemenin bir parçası olarak (takıldığın yerler) kaydedilir; sesin kendisi bu
   kayda girmez. Cihazının yedeği (iCloud ya da Google) açıksa kayıtlar o yedeğe dahil
   olabilir; bu, cihazının kendi ayarıdır
+- **Ayetli videolar:** Kur'an okuyucusunda seçtiğin ayetlerden, tilavetiyle
+  birlikte bir video oluşturabilirsin. Video **yalnızca cihazında** hazırlanır;
+  sunucularımıza yüklenmez. Tilavet, sesli dinlemede olduğu gibi Quran
+  Foundation'ın ses dosyalarından alınır (bölüm 4). Ayetleri kendi sesinle de
+  okuyabilirsin: mikrofon izni (ezber kayıtlarındaki aynı izin) yalnızca kayda
+  başladığında istenir; kaydın yalnızca cihazında, o video için kullanılır,
+  hiçbir yere gönderilmez ve video ekranından çıktığında silinir; sesin yalnızca
+  senin oluşturduğun videoda yer alır. Videoda Manevi Halka imzası, kârînin adı
+  (kendi sesinle okuduysan yazılmaz), ayetlerin künyesi ve kaynak satırı bulunur;
+  adın ya da hesap bilgin videoya yazılmaz. Ürettiğin videolar uygulamanın önbellek klasöründe durur:
+  cihazının yedeğine girmez, yer daraldığında işletim sistemi silebilir, uygulama
+  içinden istediğin zaman silebilirsin ve hesabından çıktığında silinir. Videoyu
+  paylaşmak ya da Fotoğraflar'a veya galeriye kaydetmek senin seçimindir:
+  iPhone'da ilk kaydettiğinde yalnızca fotoğraf **ekleme** izni istenir (fotoğraf
+  arşivin okunmaz), Android'de izin gerekmez. Kaydettiğin ya da paylaştığın kopya
+  uygulamanın dışına çıkar; ona kaydettiğin uygulamanın ya da paylaştığın
+  hizmetin kendi kuralları uygulanır
 - **Uygulaması olmayan misafir üyeler:** Halka yöneticisi, uygulamayı kullanmayan
   bir yakınını halkaya misafir üye olarak ekleyebilir. Bunun için yalnızca
   yöneticinin girdiği ad saklanır (soyadı gerekmez); misafirin telefon numarası,
@@ -317,7 +387,7 @@ Hizmetimizi sağlamak için aşağıdaki üçüncü taraf hizmetleri kullanırı
 
 | Hizmet | Amaç | Veri |
 |--------|------|------|
-| **Supabase** ([gizlilik](https://supabase.com/privacy)) | Veritabanı, kimlik doğrulama, sunucu fonksiyonları | Hesap, ilerleme, tüm uygulama verisi |
+| **Supabase** ([gizlilik](https://supabase.com/privacy)) | Veritabanı, kimlik doğrulama, sunucu fonksiyonları, dosya barındırma (Kitaplık'taki kitaplar, dinleme sahnesinin manzara videoları) | Hesap, ilerleme, tüm uygulama verisi |
 | **Resend** ([gizlilik](https://resend.com/legal/privacy-policy)) | Hesap e-postaları (doğrulama, şifre sıfırlama) | E-posta adresi ve e-postanın içeriği; EU sunucularından gönderilir |
 | **Apple iCloud+ Mail** ([gizlilik](https://www.apple.com/legal/privacy/)) | Destek ve gizlilik posta kutuları (support@manevihalka.app, privacy@manevihalka.app; özel e-posta alan adı): bize gönderdiğin e-postaları almak ve yanıtlamak | E-posta adresin ve e-postanın içeriği |
 | **RevenueCat** ([gizlilik](https://www.revenuecat.com/privacy)) | Abonelik yönetimi | Kullanıcı ID, abonelik durumu |
@@ -348,6 +418,9 @@ Hizmetimizi sağlamak için aşağıdaki üçüncü taraf hizmetleri kullanırı
   kurala tabidir (180 gün). Halkanın toplam okuma sayısı kimseye bağlı olmayan
   tek bir sayıdır; görev durdukça saklanır ve görevle birlikte silinir. Bu
   görevdeki kendi toplam sayın, görevden ya da halkadan ayrıldığında silinir
+- **Oruç görevleri:** Gün işaretlerin ortak amel beyanlarıyla aynı kurala
+  tabidir (180 gün); görevden ya da halkadan ayrıldığında bu süreyi beklemeden
+  silinir
 - **Kişiye özel ezber hedefleri:** Görevden ya da halkadan ayrıldığında anında
   silinir; yönetici hedefi kaldırdığında da silinir
 - **Ezber görevi durumları:** "Ezberledim" ve "Kitaptan çalışıyorum" beyanların
@@ -357,6 +430,13 @@ Hizmetimizi sağlamak için aşağıdaki üçüncü taraf hizmetleri kullanırı
   ekranından çıkardığında o cihazın kaydı ve bildirim tokeni hemen silinir. Oturumu
   kapanmış ve 30 gündür görülmeyen ya da 180 gündür hiç kullanılmayan cihazların kaydı
   haftalık otomatik bir görevle silinir
+- **Kitaplık eşitlemesi:** Eşitlemeyi kapattığında buluttaki kopya (kitap
+  dosyaları, notlar ve vurgular) silinir; cihazındaki kitapların ve notların olduğu
+  gibi kalır. Bir kitabı Kitaplık'tan sildiğinde onun buluttaki dosyası ve notları da
+  silinir ve öteki cihazlarından da kalkar. Hesabını sildiğinde bu kopya, hesabın
+  kalıcı olarak silindiği gün (30 günlük geri alma süresinin sonunda) dosyalarıyla
+  birlikte silinir. Silinmesi bir nedenle gecikmiş dosyalar günlük otomatik bir
+  görevle temizlenir
 - **Aktif hesap:** Hesabın aktif olduğu sürece verilerin saklanır
 - **Ezber ses kayıtları:** Ne kadar saklanacağını sen seçersin (1 hafta, 1 ay ya da
   sen silene kadar; varsayılan sen silene kadar). Süresi dolan kayıtlar cihazında
@@ -399,6 +479,13 @@ Hizmetimizi sağlamak için aşağıdaki üçüncü taraf hizmetleri kullanırı
   bağlı olarak en fazla 3 gün tutulur
 - **Bildirim logları:** 30 gün sonra otomatik silinir
 - **Audit logları:** Güvenlik ve uyumluluk için 12 ay saklanır
+- **Yedekler:** Veri kaybına karşı sunucu yedekleri her gün otomatik alınır ve en fazla
+  7 gün saklanır. Ayrıca veritabanının ve Kitaplık'a yüklediğin kitap dosyalarının
+  şifreli bir kopyası, yalnızca hizmetin işletmecisinin erişebildiği bir ortamda en fazla
+  30 gün tutulur. Bu kopyalar yalnızca bir arızadan sonra hizmeti geri getirmek için
+  kullanılır. Hesabını ya da bir veriyi sildiğinde silinen veri, bu süreler dolunca
+  yedeklerden de kendiliğinden çıkar. Bir yedekten geri yükleme yapılırsa, daha önce
+  sildiğin veri yeniden silinir
 
 - **Hesapsız web katılımı:** Misafir kaydı, bağlı olduğu halkaya aittir. Halka
   bittikten sonra silindiğinde (bitiş tarihinden 24 saat sonra) misafir kaydı,
@@ -474,7 +561,10 @@ yerel veriler cihazında saklanır:
 - Önbelleğe alınmış veriler (offline kullanım için)
 - Bildirim sayaçları
 - Widget verisi (UserDefaults / SharedPreferences)
+- Kur'an okuyucusunda son okuduğun beş sure (sure, kaldığın sayfa ve okuma zamanı): Kur'an ekranındaki "Son okunanlar" listesi için yalnızca cihazında tutulur; sunucularımıza gönderilmez ve cihazların arasında eşitlenmez
+- Zikir serin, "Her gün çekiyorum" dediğin zikir listelerinin tesbih ipi (listenin hangi günlerde bittiği) ve Ana Sayfa'daki "Bu haftan" özetinin son iki haftalık sayımları (Kur'an sayfası, zikir, tesbihat, ezber günü): yalnızca cihazında tutulur; sunucularımıza gönderilmez ve cihazlarının arasında eşitlenmez. Bu kayıtlar ve son okuduğun sureler hesabından çıktığında silinmez, bu cihazda hesabına bağlı olarak saklanır: aynı hesapla girdiğinde geri gelir, başka bir hesapla girildiğinde görünmez. Hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
 - İndirdiğin tilavet dosyaları (çevrimdışı dinleme) ve son dinlenen ayetlerin geçici kopyaları. Kaynağın şartları gereği en fazla 6 gün saklanır ve internete bağlandıkça yenilenir; indirmeleri uygulama içinden silebilirsin
+- Dinleme sahnesi için indirdiğin manzara videoları: yalnızca sen indirmeyi seçtiğinde, Manevi Halka'nın dosya sunucusundan (Supabase, bölüm 4) hesap bilgin gönderilmeden iner. Herkes için aynı olan bu dosyalar kişisel veri taşımaz; cihazında yedeğe girmeyen önbellek klasöründe durur ve yalnızca uygulamanın içinde, ayetlerin arkasında gösterilir. Uygulama içinden silebilirsin, yer daraldığında işletim sistemi de silebilir
 
 Hesabını silersen veya uygulamayı kaldırırsan bu veriler de silinir.
 

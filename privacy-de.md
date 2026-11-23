@@ -8,7 +8,7 @@ lang: de
 # Datenschutzerklärung
 
 **Gültig ab:** 3. Mai 2026<br>
-**Zuletzt aktualisiert:** 19. Oktober 2026
+**Zuletzt aktualisiert:** 24. November 2026
 
 Manevi Halka („die App", „wir", „uns") schätzt deine Privatsphäre. Diese
 Erklärung beschreibt, welche Informationen wir bei der Nutzung der App
@@ -41,16 +41,56 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   Leseeinstellungen, die du in deinem Konto führst, werden auf unseren Servern
   gesichert, damit sie bei einem Gerätewechsel nicht verloren gehen. Diese Sicherung
   umfasst: **deine Aufzeichnungen zum Gebets- und Nafl-Tracking**, deine Einstellungen
-  für die Gebetsverfolgung, deine Koran-Lesezeichen, deine zuletzt
+  für die Gebetsverfolgung, **deinen Garten der Absichten** (die Absichten, die du
+  pflanzt; für jede ihr Rhythmus, ihr Mindestschritt, ihre Pflanze und die Tat, mit
+  der sie verbunden ist; die Pausen, die du einlegst; und, nur für die Taten, die du
+  mit deinem Garten verbindest, Mengen Tag für Tag: in der App gelesene Koranseiten,
+  gezählter Dhikr, abgeschlossene Wird-Einheiten, Tage, an denen du auswendig lernst,
+  deine Lesezeit im Bücherregal, die Zahl der markierten Gebete, die in einer Halka-Aufgabe markierten Fastentage, wenn du im Garten eine Nachhol-Absicht gepflanzt hast nur deren Tagesmarke (die Einträge von Nachholgebete und Nachholfasten selbst und ihre Zahlen werden nicht synchronisiert) und was du mit „Heute
+  erledigt“ markierst; diese Mengen werden für jedes Gerät unter einer zufällig
+  erzeugten Kennung getrennt geführt), deine Koran-Lesezeichen, deine zuletzt
   gelesene Position in Koran und Dschauschan, deine Lesereinstellungen (zweite
-  Übersetzungssprache, Mushaf-Schriftstil). Nutzt du dasselbe Konto auf mehreren
+  Übersetzungssprache, Mushaf-Schriftstil). Die Darstellungseinstellungen des
+  Koran-Lesers (Ansicht, Seitenfarbe, Schriftgröße, Seitenlayout sowie ob Übersetzung
+  und Tadschwid-Farben angezeigt werden) kommen **nur dann** in diese Sicherung,
+  **wenn du es einschaltest**: mit der Abgleich-Option im Einstellungsfeld des Lesers
+  oder auf dem Bildschirm „Meine Geräte“. Die Option ist zunächst ausgeschaltet und
+  erscheint bei der Nutzung als Gast (bevor das Konto gesichert ist) nicht. Auch
+  deine Wahl wird in der Sicherung gespeichert, damit sich die anderen Geräte deines
+  Kontos danach richten; schaltest du sie aus, werden diese Einstellungen aus der
+  Sicherung entfernt und jedes Gerät behält seine aktuellen Einstellungen. Nutzt du
+  dasselbe Konto auf mehreren
   Geräten, werden diese Aufzeichnungen zwischen ihnen abgeglichen; Benachrichtigungs- und
   Erinnerungseinstellungen gehören nicht zu dieser Sicherung und gelten für jedes Gerät
-  einzeln. **Nur du kannst auf diese Sicherung zugreifen**; Mitglieder deiner Kreise,
+  einzeln. In deinem Garten der Absichten kommen der Satz, den du zu einer Absicht
+  schreibst, und die Namen, die du deinen Absichten gibst, **nur dann** in diese
+  Sicherung, **wenn du es einschaltest**: mit der Zeile „Deine geschriebenen
+  Absichten“ auf dem Gartenbildschirm. Die Option ist zunächst ausgeschaltet und
+  erscheint bei der Nutzung als Gast (bevor das Konto gesichert ist) nicht. Auch deine
+  Wahl wird in der Sicherung gespeichert, damit sich die anderen Geräte deines Kontos
+  danach richten; schaltest du sie aus, werden diese Texte aus der Sicherung entfernt.
+  Solange sie ausgeschaltet ist, bleiben sie nur auf deinem Gerät und werden gelöscht,
+  wenn du dich abmeldest; auf einem neuen Gerät sind deine Pflanzen da, diese Texte
+  aber nicht. **Nur du kannst auf diese Sicherung zugreifen**; Mitglieder deiner Kreise,
   Kreis-Administratoren und andere Nutzende können sie nicht einsehen (geschützt
   durch zeilenbasierte Zugriffsregeln in der Datenbank). Mit der Löschung deines
   Kontos wird auch die Sicherung gelöscht. **Deine Standortkoordinaten sind in dieser
   Sicherung NICHT enthalten** und verbleiben ausschließlich auf deinem Gerät
+- **Bücherregal, optionale Synchronisierung:** Standardmäßig bleiben die Bücher,
+  Notizen und Markierungen in deinem Bücherregal nur auf deinem Gerät. Wenn du die
+  Synchronisierung in den Bücherregal-Einstellungen einschaltest, wird Folgendes auf
+  unseren Servern gespeichert, damit es auf deinen anderen Geräten gleich ist: die
+  PDF/EPUB-Buchdateien, die du selbst hinzugefügt hast (höchstens 100 MB pro Datei und
+  2 GB pro Konto), deine Notizen und Markierungen im Bücherregal (einschließlich der
+  ausgewählten Textstelle), deine Lesezeichen, die Seite, an der du aufgehört hast, deine
+  Markierungen „Fertig" und „Ausgeblendet", deine Regale und die Liste der Bücher, die du
+  aus der Sammlung hinzugefügt hast. Deine Anzeigeeinstellungen, deine Lesezeit-Statistik
+  und Bücher, die du mit „Vorübergehend lesen" geöffnet hast, werden nicht synchronisiert.
+  **Nur du hast Zugriff auf diese Kopie in der Cloud**: Die Dateien liegen in einem
+  privaten Speicherbereich; Kreismitglieder, Administratoren und andere Nutzer können sie
+  nicht sehen. Deine hochgeladenen Dateien werden nicht mit den Dateien anderer Nutzer
+  verglichen und mit niemandem geteilt. Du kannst die Synchronisierung jederzeit
+  ausschalten
 - **Nutzerinhalte:** Von dir erstellte Gruppenbeschreibungen, individuelle
   Dhikr-Texte, Notizen zu Koranversen, Notizen zu Buchlektüren
 - **Einmaliger Kreis (Widmung):** Titel und Widmungstext eines von dir
@@ -108,6 +148,12 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   markieren markiert nicht die Kreisaufgabe, und niemand, auch nicht die
   Leitung, kann deinen persönlichen Eintrag sehen (siehe den Punkt
   „Geräteübergreifende Sicherung" oben)
+- **Tahadschud im Kreis teilen („Wer heute Nacht aufstand“):** Wenn **du diese Option** in einem Kreis **einschaltest**,
+  werden die Daten der Nächte gespeichert, in denen du das Tahadschud-Gebet markierst, und Mitglieder dieses Kreises, die die
+  Option ebenfalls eingeschaltet haben, sehen **deinen Namen** unter denen, die in dieser Nacht aufgestanden sind. Die Option
+  ist **standardmäßig aus**; in Kreisen, in denen du sie nicht einschaltest, wird nichts geteilt, und Mitglieder ohne
+  eingeschaltete Option sehen niemanden. Es werden keine Zahlen, Ranglisten oder Verläufe angezeigt. Die Einträge werden
+  **nach 7 Tagen gelöscht**, ebenso wenn du die Option in allen Kreisen ausschaltest oder den Kreis verlässt.
 - **Gesten zwischen Teilnehmenden bei gegenseitigen Aufgaben:** Bei einer
   gegenseitigen Aufgabe kannst du zu einem markierten Tag einer anderen Person
   „Möge Allah es annehmen“ sagen oder ihr „Ich habe für dich gebetet“ senden.
@@ -134,6 +180,27 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   in kleineren Kreisen bleiben diese Zahlen verborgen. Wenn du die Aufgabe oder
   den Kreis verlässt, werden deine eigenen Einträge gelöscht; die Gesamtzahl des
   Kreises ist niemandem zugeordnet und bleibt unverändert
+- **Fasten-Aufgaben:** Wenn die Kreisleitung eine Fasten-Aufgabe anlegt
+  (Ramadan-Fasten, Montag und Donnerstag oder ausgewählte Tage), ist die
+  Teilnahme ein eigener, ausdrücklicher Schritt: Vor dem Beitritt liest du,
+  wer was sehen kann, und bestätigst es. Die Tage, die du als gefastet
+  markierst, werden auf unseren Servern gespeichert; das ist **deine eigene
+  Angabe**, für einen leeren Tag wird kein Grund erfragt und niemand
+  benachrichtigt. Die Sichtbarkeit wählt die Kreisleitung beim Anlegen: Im
+  Modus **„Gegenseitig“** sehen die Teilnehmenden gegenseitig ihre markierten
+  Tage, im Modus **„Nur die Kreisleitung“** sieht sie nur die Kreisleitung,
+  und im Modus **„Nur die Summe“** kann niemand, auch die Kreisleitung nicht,
+  sehen, wer gefastet hat. Bei nicht gegenseitigen Aufgaben sieht der Kreis
+  nur eine anonyme Gesamtzahl der Tage; haben weniger als vier Personen
+  begonnen, wird auch diese nicht angezeigt. Ist die Bittgebet-Reihe
+  aktiviert, wird dir täglich ein Kreismitglied vorgeschlagen, dessen du beim
+  Iftar im Bittgebet gedenkst: Die Reihenfolge wird auf deinem Telefon
+  berechnet und nicht gespeichert, und es wird nicht erfasst, wer für wen
+  gebetet hat. Die Erinnerung am Vorabend eines Fastentags ist eine lokale
+  Benachrichtigung **nur auf deinem Telefon**: An unsere Server wird nichts
+  gesendet, die Kreisleitung sieht sie nicht, und du kannst sie jederzeit
+  ausschalten. Die Karte „Unser Kreis im Ramadan“ entsteht auf deinem Telefon
+  und geht nirgendwohin, solange du sie nicht teilst
 - **Eigene Ziele bei Auswendiglern-Aufgaben:** Die Kreisleitung kann einer
   Person, die einer Auswendiglern-Aufgabe beigetreten ist, ein eigenes
   Auswendiglern-Ziel geben (zum Beispiel eine Sure). Dafür werden das Ziel, wer
@@ -178,6 +245,27 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   gespeichert (schwierige Stellen); der Ton selbst gehört nicht dazu. Wenn die
   Sicherung deines Geräts (iCloud oder Google) aktiv ist, können die Aufnahmen darin
   enthalten sein; das ist eine Einstellung deines Geräts
+- **Versvideos:** Im Koran-Leser kannst du aus den Versen deiner Wahl ein Video mit
+  ihrer Rezitation erstellen. Das Video entsteht **nur auf deinem Gerät** und wird
+  nicht auf unsere Server hochgeladen. Die Rezitation stammt wie beim Anhören aus
+  den Audiodateien der Quran Foundation (Abschnitt 4). Du kannst die Verse auch mit
+  deiner eigenen Stimme rezitieren: Die Mikrofonberechtigung (dieselbe wie bei den
+  Auswendiglern-Aufnahmen) wird erst abgefragt, wenn du die Aufnahme startest;
+  deine Aufnahme wird nur auf deinem Gerät für dieses Video verwendet, nirgendwohin
+  gesendet und gelöscht, wenn du den Videobildschirm verlässt; deine Stimme ist nur
+  in dem Video zu hören, das du erstellst. Das Video trägt eine kleine Manevi Halka
+  Signatur, den Namen des Rezitators (entfällt, wenn du selbst rezitierst), die
+  Versangabe und die
+  Quellenzeile; dein Name und deine Kontodaten werden nicht hineingeschrieben. Von
+  dir erstellte Videos liegen im Cache-Ordner der App: Sie gehören nicht zur
+  Sicherung deines Geräts, das Betriebssystem kann sie bei Platzmangel entfernen,
+  du kannst sie jederzeit in der App löschen, und beim Abmelden werden sie gelöscht.
+  Ob du ein Video teilst oder in Fotos bzw. deiner Galerie sicherst, entscheidest
+  du: Auf dem iPhone wird beim ersten Sichern nur die Berechtigung zum
+  **Hinzufügen** von Fotos abgefragt (deine Mediathek wird nicht gelesen), unter
+  Android ist keine Berechtigung nötig. Eine gesicherte oder geteilte Kopie verlässt
+  die App; für sie gelten die Regeln der App, in der du sie sicherst, oder des
+  Dienstes, mit dem du sie teilst
 - **Gastmitglieder ohne die App:** Die Leitung eines Kreises kann jemanden aus
   ihrem Umfeld, der die App nicht nutzt, als Gastmitglied in den Kreis aufnehmen.
   Dafür wird nur der Name gespeichert, den die Leitung eingibt (ein Nachname ist
@@ -371,7 +459,7 @@ Dienstes:
 
 | Dienst | Zweck | Daten |
 |--------|-------|-------|
-| **Supabase** ([Datenschutz](https://supabase.com/privacy)) | Datenbank, Authentifizierung, Server-Funktionen | Konto, Fortschritt, sämtliche App-Daten |
+| **Supabase** ([Datenschutz](https://supabase.com/privacy)) | Datenbank, Authentifizierung, Server-Funktionen, Dateihosting (Bücher deiner Bibliothek, Landschaftsvideos der Hörszene) | Konto, Fortschritt, sämtliche App-Daten |
 | **Resend** ([Datenschutz](https://resend.com/legal/privacy-policy)) | Konto-E-Mails (Bestätigung, Passwort zurücksetzen) | E-Mail-Adresse und E-Mail-Inhalt; Versand über EU-Server |
 | **Apple iCloud+ Mail** ([Datenschutz](https://www.apple.com/legal/privacy/)) | Support- und Datenschutz-Postfächer (support@manevihalka.app, privacy@manevihalka.app; eigene E-Mail-Domain): Empfang und Beantwortung der E-Mails, die du uns schickst | Deine E-Mail-Adresse und der Inhalt deiner E-Mail |
 | **RevenueCat** ([Datenschutz](https://www.revenuecat.com/privacy)) | Abonnementverwaltung | Nutzer-ID, Abonnementstatus |
@@ -406,6 +494,9 @@ Dienstes:
   solange die Aufgabe besteht, und wird mit ihr gelöscht. Deine eigene
   Gesamtzahl in der Aufgabe wird gelöscht, wenn du die Aufgabe oder den Kreis
   verlässt
+- **Fasten-Aufgaben:** Deine Tagesmarkierungen folgen derselben Regel wie die
+  Erklärungen bei gemeinsamen Praktiken (180 Tage) und werden gelöscht, ohne
+  diese Frist abzuwarten, wenn du die Aufgabe oder den Kreis verlässt
 - **Eigene Auswendiglern-Ziele:** Werden sofort gelöscht, wenn du die Aufgabe
   oder den Kreis verlässt, und wenn die Leitung das Ziel entfernt
 - **Stand bei Auswendiglern-Aufgaben:** Deine Angaben „Gelernt“ und „Ich lerne
@@ -416,6 +507,14 @@ Dienstes:
   gelöscht. Einträge von Geräten, deren Sitzung beendet ist und die seit 30 Tagen nicht
   gesehen wurden, oder die seit 180 Tagen nicht genutzt wurden, löscht eine wöchentliche
   automatische Aufgabe
+- **Bücherregal-Synchronisierung:** Wenn du die Synchronisierung ausschaltest, wird
+  die Kopie in der Cloud (Buchdateien, Notizen und Markierungen) gelöscht; die Bücher und
+  Notizen auf deinem Gerät bleiben, wie sie sind. Wenn du ein Buch aus deinem Bücherregal
+  löschst, werden auch seine Datei und seine Notizen in der Cloud gelöscht, und es
+  verschwindet von deinen anderen Geräten. Wenn du dein Konto löschst, werden diese Kopie
+  und ihre Dateien an dem Tag gelöscht, an dem dein Konto endgültig gelöscht wird (am Ende
+  der 30-tägigen Wiederherstellungsfrist). Dateien, deren Löschung sich aus einem Grund
+  verzögert hat, werden durch einen täglichen automatischen Vorgang entfernt
 - **Aktives Konto:** Daten werden so lange aufbewahrt, wie dein Konto aktiv ist
 - **Sprachaufnahmen beim Auswendiglernen:** Du bestimmst, wie lange sie aufbewahrt
   werden (1 Woche, 1 Monat oder bis du sie löschst; Standard: bis du sie löschst).
@@ -467,6 +566,15 @@ Dienstes:
 - **Benachrichtigungsprotokolle:** Automatische Löschung nach 30 Tagen
 - **Audit-Protokolle:** Aufbewahrung 12 Monate zu Sicherheits- und
   Compliance-Zwecken
+- **Sicherungskopien:** Zum Schutz vor Datenverlust werden Server-Sicherungen täglich
+  automatisch erstellt und höchstens 7 Tage aufbewahrt. Zusätzlich wird eine
+  verschlüsselte Kopie der Datenbank und der Buchdateien, die du in das Bücherregal
+  hochlädst, höchstens 30 Tage lang in einer Umgebung aufbewahrt, auf die nur der
+  Betreiber des Dienstes zugreifen kann. Diese Kopien dienen ausschließlich dazu, den
+  Dienst nach einem Ausfall wiederherzustellen. Wenn du dein Konto oder Daten löschst,
+  verschwinden die gelöschten Daten nach Ablauf dieser Fristen automatisch auch aus den
+  Sicherungen. Wird jemals eine Sicherung wiederhergestellt, werden die von dir
+  gelöschten Daten erneut gelöscht
 
 - **Teilnahme über das Web ohne Konto:** Ein Gasteintrag gehört zu dem Kreis, in
   dem er entstanden ist. Wird dieser Kreis nach seinem Ende gelöscht (24 Stunden
@@ -551,7 +659,10 @@ Gerät gespeichert:
 - Zwischengespeicherte Daten (zur Offline-Nutzung)
 - Benachrichtigungszähler
 - Widget-Daten (UserDefaults / SharedPreferences)
+- Die fünf Suren, die du zuletzt im Koran-Leser gelesen hast (Sure, erreichte Seite und Zeitpunkt): nur auf deinem Gerät für die Liste „Zuletzt gelesen“ im Koran-Bereich gespeichert; nicht an unsere Server gesendet und nicht zwischen deinen Geräten abgeglichen
+- Deine Dhikr-Serie, die Gebetskette der Dhikr-Listen, die du mit „Ich spreche das jeden Tag“ markiert hast (an welchen Tagen du die Liste beendet hast), und die Zählungen der letzten zwei Wochen hinter „Deine Woche“ auf dem Startbildschirm (Koranseiten, Dhikr, Tasbihat, Tage mit Auswendiglernen): nur auf deinem Gerät gespeichert; nicht an unsere Server gesendet und nicht zwischen deinen Geräten abgeglichen. Diese Einträge und die zuletzt gelesenen Suren werden beim Abmelden nicht gelöscht, sondern auf diesem Gerät mit deinem Konto verknüpft aufbewahrt: Meldest du dich mit demselben Konto wieder an, sind sie wieder da; bei einer Anmeldung mit einem anderen Konto werden sie nicht angezeigt. Sie werden gelöscht, wenn du dein Konto löschst, das Gerät unter „Meine Geräte“ entfernst oder die App deinstallierst
 - Heruntergeladene Rezitationen (Offline hören) und temporäre Kopien zuletzt gehörter Verse. Nach den Bedingungen des Anbieters werden sie höchstens 6 Tage gespeichert und erneuert, sobald du online bist; Downloads kannst du in der App löschen
+- Landschaftsvideos, die du für die Hörszene herunterlädst: Sie werden nur auf deinen Wunsch vom Dateiserver von Manevi Halka (Supabase, Abschnitt 4) geladen, ohne dass deine Kontodaten übermittelt werden. Diese Dateien sind für alle gleich und enthalten keine personenbezogenen Daten; sie liegen in einem Cache-Ordner auf deinem Gerät, der nicht gesichert wird, und werden nur in der App hinter den Versen gezeigt. Du kannst sie in der App löschen, bei Platzmangel kann auch das Betriebssystem sie entfernen
 
 Durch das Löschen deines Kontos oder die Deinstallation der App werden
 diese Daten entfernt.

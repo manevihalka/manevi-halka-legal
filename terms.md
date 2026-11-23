@@ -8,7 +8,7 @@ lang: tr
 # Kullanım Koşulları
 
 **Yürürlük tarihi:** 3 Mayıs 2026<br>
-**Son güncelleme:** 17 Ekim 2026
+**Son güncelleme:** 24 Kasım 2026
 
 Manevi Halka mobil uygulamasını ("Uygulama") kullanarak bu Kullanım
 Koşullarını kabul etmiş olursun. Dikkatlice oku.
@@ -164,6 +164,30 @@ kaynaklarına atıf yapılarak kullanılır.
 Oluşturduğun içerik (notlar, halka açıklamaları, özel zikirler, tek seferlik halka ithafları) senindir.
 Bize sadece uygulamayı çalıştırmak için gereken sınırlı, geçici bir lisans
 verirsin.
+
+### 5.3. Ayetli videolar
+
+Uygulamada seçtiğin ayetlerden, tilavetiyle birlikte bir video oluşturabilirsin.
+Video cihazında hazırlanır; onu kişisel ve saygılı bir amaçla saklayabilir ve
+paylaşabilirsin. Videodaki tilavet, ayet verisi, meal ve arka plan görüntüleri
+kendi sahiplerine aittir ve onların şartlarıyla kullanılır. Bu yüzden:
+
+- Videonun içindeki kaynak satırını ("Quran data provided by Quran.Foundation"),
+  varsa kârînin adını ve ayetlerin künyesini (sure, ayet aralığı, varsa mealin adı) koru;
+  bunları kesip çıkarma ya da örtme.
+- Kur'an metnini, meali ve tilaveti değiştirme; videoyu alay, nefret ya da reklam
+  amacıyla kullanma.
+- Arka plandaki manzara görüntüleri ve kubbe fotoğrafları lisanslıdır ve yalnızca
+  videonun bir parçası olarak kullanılabilir; ayrı bir dosya olarak çıkarılamaz,
+  dağıtılamaz ya da satılamaz.
+- Videoyu nerede ve kiminle paylaştığından sen sorumlusun (bkz. bölüm 3).
+
+Kitaplık eşitlemesini açtığında yüklediğin kitap dosyaları (PDF/EPUB) yalnızca
+senin kendi kullanımın için, yalnızca senin erişebildiğin özel bir alanda saklanır;
+kimseyle paylaşılmaz, başka kullanıcılara gösterilmez ve uygulamanın sana bu hizmeti
+sunması dışında hiçbir amaçla kullanılmaz. Bu dosyalar üzerindeki haklar sana ya da
+hak sahiplerine aittir. Yalnızca kullanma hakkına sahip olduğun dosyaları yüklemekten
+ve yüklediğin dosyaların içeriğinden sen sorumlusun.
 
 ---
 

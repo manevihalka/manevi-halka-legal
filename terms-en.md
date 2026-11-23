@@ -8,7 +8,7 @@ lang: en
 # Terms of Service
 
 **Effective date:** May 3, 2026<br>
-**Last updated:** September 28, 2026
+**Last updated:** November 24, 2026
 
 By using the Manevi Halka mobile application ("the App") you accept these
 Terms of Service. Please read carefully.
@@ -160,6 +160,31 @@ attribution to their sources.
 Content you create (notes, group descriptions, custom dhikr, one-time circle
 dedications) is yours. You grant us only a limited, transient license needed to
 operate the App.
+
+### 5.3. Verse videos
+
+In the App you can create a video of the verses you choose, with their recitation.
+The video is made on your device; you may keep and share it for personal and
+respectful purposes. The recitation, verse data, translation and background footage
+in the video belong to their respective owners and are used under their terms.
+Therefore:
+
+- Keep the source line inside the video ("Quran data provided by Quran.Foundation"),
+  the reciter's name (if any) and the verse reference (surah, verse range and, if shown, the
+  name of the translation); don't crop, remove or cover them.
+- Don't alter the Quran text, the translation or the recitation, and don't use the
+  video for mockery, hate or advertising.
+- The landscape footage and dome photos in the background are licensed and may only
+  be used as part of the video; they may not be extracted, distributed or sold as a
+  separate file.
+- You are responsible for where and with whom you share the video (see section 3).
+
+When you turn on Bookshelf sync, the book files (PDF/EPUB) you upload are stored only
+for your own use, in a private area only you can access; they are not shared with
+anyone, not shown to other users and not used for any purpose other than providing
+this service to you. The rights to these files belong to you or to their rights
+holders. You are responsible for uploading only files you have the right to use and
+for the content of the files you upload.
 
 ---
 

@@ -8,7 +8,7 @@ lang: de
 # Nutzungsbedingungen
 
 **Gültig ab:** 3. Mai 2026<br>
-**Zuletzt aktualisiert:** 17. Oktober 2026
+**Zuletzt aktualisiert:** 24. November 2026
 
 Mit der Nutzung der mobilen Anwendung Manevi Halka („die App") akzeptierst
 du diese Nutzungsbedingungen. Bitte lies sie sorgfältig.
@@ -176,6 +176,34 @@ werden mit ordnungsgemäßer Quellenangabe verwendet.
 Von dir erstellte Inhalte (Notizen, Gruppenbeschreibungen, individuelle
 Dhikrs, Widmungen einmaliger Kreise) bleiben dein Eigentum. Du erteilst uns lediglich eine beschränkte,
 vorübergehende Lizenz, die zum Betrieb der App erforderlich ist.
+
+### 5.3. Versvideos
+
+In der App kannst du aus den Versen deiner Wahl ein Video mit ihrer Rezitation
+erstellen. Das Video entsteht auf deinem Gerät; du darfst es für persönliche und
+respektvolle Zwecke aufbewahren und teilen. Rezitation, Versdaten, Übersetzung und
+Hintergrundaufnahmen im Video gehören ihren jeweiligen Rechteinhabern und werden
+nach deren Bedingungen verwendet. Deshalb gilt:
+
+- Die Quellenzeile im Video („Quran data provided by Quran.Foundation“), der Name
+  des Rezitators (falls vorhanden) und die Versangabe (Sure, Versbereich und gegebenenfalls der Name
+  der Übersetzung) müssen erhalten bleiben; schneide sie nicht ab, entferne oder
+  verdecke sie nicht.
+- Verändere den Korantext, die Übersetzung oder die Rezitation nicht und verwende
+  das Video nicht für Spott, Hass oder Werbung.
+- Die Landschaftsaufnahmen und Kuppelfotos im Hintergrund sind lizenziert und dürfen
+  nur als Teil des Videos verwendet werden; sie dürfen nicht als eigene Datei
+  herausgelöst, verbreitet oder verkauft werden.
+- Du bist dafür verantwortlich, wo und mit wem du das Video teilst (siehe
+  Abschnitt 3).
+
+Wenn du die Bücherregal-Synchronisierung einschaltest, werden die Buchdateien
+(PDF/EPUB), die du hochlädst, nur für deine eigene Nutzung in einem privaten Bereich
+gespeichert, auf den nur du zugreifen kannst; sie werden mit niemandem geteilt, anderen
+Nutzern nicht angezeigt und für keinen anderen Zweck verwendet, als dir diesen Dienst
+bereitzustellen. Die Rechte an diesen Dateien liegen bei dir oder bei den
+Rechteinhabern. Du bist dafür verantwortlich, nur Dateien hochzuladen, die du nutzen
+darfst, und für den Inhalt der Dateien, die du hochlädst.
 
 ---
 
