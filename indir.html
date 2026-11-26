@@ -24,18 +24,25 @@
      Telefondan açan kişiyi sayfa boyanmadan kendi mağazasına götürür; bilgisayarda
      QR kodu ve iki mağaza düğmesi görünür. Mağaza adresi https olduğu için otomatik
      geçiş tarayıcıda engellenmez (engellenen, özel şemaya otomatik geçiştir; bkz. join.html).
-     ?utm_source=... / ?utm_medium=... Google Play kurulum kaynağına aktarılır, böylece
-     Play Console'da X, QR vb. ayrı görünür. App Store kampanya ölçümü ASC sağlayıcı
-     jetonu (pt) ister, burada yok. Test için ?stay=1 yönlendirmeyi durdurur. */
+     ?utm_source=... / ?utm_medium=... / ?utm_campaign=... Google Play kurulum kaynağına
+     aktarılır, böylece Play Console'da X, QR, tek tek influencer paylaşımları ayrı görünür.
+     iPhone'da aynı bilgi App Store kampanya bağlantısına (pt + ct) çevrilir ve App Store
+     Connect → Analiz → Kaynaklar → Kampanyalar'da görünür. ct = kaynak, kampanya verildiyse
+     "kaynak_kampanya" (en çok 40 karakter). IOS_PT boşken iPhone düz mağaza adresine gider.
+     Test için ?stay=1 yönlendirmeyi durdurur. */
   (function () {
+    var IOS_PT = ''; // App Store Connect sağlayıcı jetonu (Analiz → kampanya bağlantısı oluşturucudaki pt=)
     var q = new URLSearchParams(location.search);
     var clean = function (v, d) { return ((v || d) + '').replace(/[^A-Za-z0-9._-]/g, '').slice(0, 40) || d; };
     var src = clean(q.get('utm_source'), 'manevihalka.app');
     var med = clean(q.get('utm_medium'), 'indir');
+    var camp = clean(q.get('utm_campaign'), 'indir');
+    var ct = (camp === 'indir' ? src : src + '_' + camp).slice(0, 40);
     window.MH_STORE = {
-      ios: 'https://apps.apple.com/app/manevi-halka/id6760654292',
+      ios: 'https://apps.apple.com/app/manevi-halka/id6760654292' +
+        (IOS_PT ? '?pt=' + IOS_PT + '&ct=' + encodeURIComponent(ct) + '&mt=8' : ''),
       android: 'https://play.google.com/store/apps/details?id=com.emrhnayz.spiritualcircle&referrer=' +
-        encodeURIComponent('utm_source=' + src + '&utm_medium=' + med + '&utm_campaign=indir')
+        encodeURIComponent('utm_source=' + src + '&utm_medium=' + med + '&utm_campaign=' + camp)
     };
     var ua = navigator.userAgent || '';
     var ios = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
@@ -51,25 +58,55 @@
     }
   })();
 </script>
-<style>
-  :root { --bg:#f2f6f3; --card:#ffffff; --text:#1f2937; --muted:#5b6b63; --green:#1e4d35; --pill:#1e4d35; --mint-bg:#eef5f0; --edge:#dfe9e2; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0f1714; --card:#17221d; --text:#e6f0ea; --muted:#9fb3a9; --green:#8fd1ae; --pill:#2e7a52; --mint-bg:#1f2e27; --edge:#24342d; }
+<script>
+(function () {
+  // Tema ILK BOYAMADAN once: sitenin ortak tercihi (mh_theme), yoksa sistem (links.html ile ayni).
+  var t = null;
+  try { t = localStorage.getItem("mh_theme"); } catch (e) { /* gizli mod */ }
+  if (t !== "dark" && t !== "light") {
+    try { t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; } catch (e) { t = "light"; }
   }
+  document.documentElement.setAttribute("data-theme", t);
+})();
+</script>
+<style>
+  /* 26 Kas 2026: sitenin gorunumu (links.html ile ayni renkler ve yazi tipleri; yazi tipleri KENDI
+     SUNUCUMUZDAN, SIL OFL). Telefondan gelen kisi bastaki betikle magazaya gittigi icin yazi tipi orada inmez. */
+  @font-face { font-family: "Marcellus"; font-style: normal; font-weight: 400; font-display: swap;
+    src: url(/fonts/marcellus-latin-ext.woff2) format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  @font-face { font-family: "Marcellus"; font-style: normal; font-weight: 400; font-display: swap;
+    src: url(/fonts/marcellus-latin.woff2) format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 400 700; font-display: swap;
+    src: url(/fonts/onest-latin-ext.woff2) format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 400 700; font-display: swap;
+    src: url(/fonts/onest-latin.woff2) format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  :root { --page:#f7f4ec; --paper:#fffdf8; --ink:#14231c; --body:#4b5a52; --muted:#7a867f; --green:#1e4d35; --pill:#1e4d35;
+    --mint:#e8f2ea; --gold:#8a6a22; --gold-soft:#c9a55a; --line:color-mix(in srgb, #14231c 10%, transparent); --dir:1;
+    --display:"Marcellus", "Iowan Old Style", Georgia, serif; --sans:"Onest", -apple-system, "Segoe UI", system-ui, sans-serif; }
+  :root[data-theme="dark"] { color-scheme:dark; --page:#0e1a14; --paper:#152720; --ink:#eaf3ee; --body:#b9c8c0; --muted:#8fa298;
+    --green:#8fd3ae; --pill:#2f6b4a; --mint:#1d3227; --gold:#d9b563; --gold-soft:#d9b563; --line:color-mix(in srgb, #eaf3ee 12%, transparent); }
+  :root[dir="rtl"] { --dir:-1; }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px 16px;
-    background:var(--bg); color:var(--text); -webkit-font-smoothing:antialiased;
-    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-  .card { width:100%; max-width:440px; background:var(--card); border:1px solid var(--edge); border-radius:24px;
-    padding:36px 28px 28px; text-align:center; box-shadow:0 20px 60px rgba(30,77,53,.12); }
-  .icon { width:72px; height:72px; margin:0 auto 18px; display:block; }
-  h1 { font-size:24px; font-weight:800; color:var(--green); letter-spacing:-.3px; margin-bottom:10px; line-height:1.25; }
-  .sub { font-size:15px; line-height:1.55; color:var(--muted); margin-bottom:24px; }
-  .qr-wrap { display:inline-flex; padding:22px; background:#fff; border-radius:16px; border:1px solid var(--edge); margin-bottom:24px; }
+  body { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px 16px; overflow-x:clip;
+    background:var(--page); color:var(--ink); -webkit-font-smoothing:antialiased; font-family:var(--sans); }
+  .card { position:relative; z-index:1; flex:none; width:100%; max-width:440px; background:var(--paper); border:1px solid var(--line);
+    border-radius:28px; padding:36px 28px 28px; text-align:center; box-shadow:0 30px 60px -36px rgba(10,30,20,.45); }
+  /* Logo, sitenin tesbih halkasi motifiyle cevrili (links.html ve ana sayfadaki noktali halka). */
+  .mark { position:relative; width:96px; height:96px; margin:0 auto 16px; display:grid; place-items:center; }
+  .mark svg { position:absolute; inset:0; width:100%; height:100%; color:var(--gold-soft); }
+  .icon { width:70px; height:70px; display:block; border-radius:17px; }
+  h1 { font-family:var(--display); font-weight:400; font-size:30px; line-height:1.15; color:var(--ink); margin-bottom:10px; text-wrap:balance; }
+  .sub { font-size:15px; line-height:1.55; color:var(--body); margin:0 auto 24px; max-width:340px; text-wrap:balance; }
+  .qr-wrap { display:inline-flex; padding:22px; background:#fff; border-radius:18px; border:1px solid var(--line); margin-bottom:24px; }
+  :root[data-theme="dark"] .qr-wrap { border-color:transparent; }
   .qr { display:block; width:168px; height:168px; color:#10271b; }
   .stores { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
-  .store-badge { display:inline-flex; align-items:center; gap:12px; padding:12px 22px; background:var(--pill); color:#fff;
-    border-radius:14px; text-decoration:none; text-align:start; }
+  .store-badge { display:inline-flex; align-items:center; gap:12px; padding-block:12px; padding-inline:18px 22px; background:var(--pill); color:#fff;
+    border-radius:999px; text-decoration:none; text-align:start; }
   .store-badge:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
   .is-android #iosBtn, .is-ios #androidBtn { display:none; }
   /* Kart dikeyde ortali: okundukca buyuyup yukari kayiyor, dil betigi metni degistirince yeniden kayiyordu.
@@ -99,9 +136,48 @@
     .store-badge:hover svg { animation: none !important; transform: none !important; }
   }
   .note { margin-top:20px; font-size:13px; color:var(--muted); }
-  .home { margin-top:14px; font-size:13px; }
-  .home a { color:var(--green); text-decoration:none; font-weight:600; }
+  /* Merak edeni ana sayfadaki vitrine goturen satir (o dilin ana sayfasi; metin 28 Eyl 2026'ya kadar vakit
+     sayfasindaki "Uygulamayi yakindan tani" baglantisinin bes dilli hali). */
+  .more { margin-top:14px; font-size:14px; }
+  .more a { display:inline-flex; align-items:center; gap:4px; color:var(--green); text-decoration:none; font-weight:600; border-radius:6px; }
+  .more a:hover { text-decoration:underline; text-underline-offset:3px; }
+  .more a:focus-visible { outline:2px solid var(--gold-soft); outline-offset:3px; }
+  .more svg { width:16px; height:16px; flex:none; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round;
+    transform:scaleX(var(--dir)); transition:translate .2s ease; }
+  @media (hover:hover) and (prefers-reduced-motion:no-preference) { .more a:hover svg { translate:calc(3px * var(--dir)) 0; } }
   @media (max-width:520px) { .qr-wrap { display:none; } }
+
+  /* ── Genis ekran (26 Kas 2026): kartin yaninda uygulamanin iki gercek ekrani, telefon cercevesinde ve hafif
+     egik (ana sayfadaki seridin dili). Kutu bos gelir; betik gorselleri YALNIZ bilgisayarda ve en az 960 px
+     genislikte ekler (sayfa sonu). Kart solda ve once okunur: indirme eylemi gorselden buyuk ve onde kalir.
+     Arapcada sira ve egim kendiliginden aynalanir (flex + --dir). Dar pencerede kutu hic gorunmez. */
+  .show { display:none; }
+  @media (min-width:960px) {
+    body { gap:clamp(48px, 6vw, 104px); padding:40px 32px; }
+    .show { --k:1; display:block; position:relative; flex:none; width:calc(400px * var(--k)); height:calc(560px * var(--k));
+      pointer-events:none; user-select:none; opacity:0; }
+    .show.on { opacity:1; }
+    /* Telefonlarin arkasinda yumusak bir isik (ana sayfadaki seritle ayni) */
+    .show::before { content:""; position:absolute; inset:6% -14% 4%; background:radial-gradient(closest-side, color-mix(in srgb, var(--gold-soft) 26%, transparent), transparent); }
+    .sp { position:absolute; margin:0; padding:calc(7px * var(--k)); border-radius:calc(36px * var(--k)); background:#101a16;
+      box-shadow:0 40px 70px -40px rgba(10,30,20,.75), inset 0 0 0 1px rgba(255,255,255,.08); }
+    :root[data-theme="dark"] .sp { box-shadow:0 40px 80px -36px rgba(0,0,0,.85), inset 0 0 0 1px rgba(255,255,255,.14); }
+    .sp img { display:block; width:100%; height:auto; aspect-ratio:432 / 939; border-radius:calc(29px * var(--k)); background:var(--mint); }
+    .sp.back { width:calc(206px * var(--k)); inset-inline-start:calc(6px * var(--k)); top:calc(56px * var(--k)); transform:rotate(calc(-7deg * var(--dir))); }
+    .sp.front { width:calc(238px * var(--k)); inset-inline-end:calc(8px * var(--k)); top:calc(10px * var(--k)); transform:rotate(calc(4deg * var(--dir))); }
+  }
+  @media (min-width:1400px) and (min-height:800px) { .show { --k:1.14; } }
+  /* Cok genis ve yuksek ekranda (1920 x 1080) kart ve gorsel birlikte biraz buyur; yoksa ortada kucuk bir ada kaliyordu. */
+  @media (min-width:1680px) and (min-height:960px) { .card, .show { zoom:1.12; } }
+  /* Hareket: gorseller inince bir kez yukselerek belirir, sonra iki telefon farkli ritimle birkac tur yavasca
+     suzulur ve durur (sonsuz degil). Egim transform'da, hareket ayri translate ozelliginde, birbirini bozmaz. */
+  @media (min-width:960px) and (prefers-reduced-motion:no-preference) {
+    .show { transition:opacity .9s ease, translate .9s cubic-bezier(.2,.7,.2,1); translate:0 24px; }
+    .show.on { translate:0 0; }
+    .show.on .sp { animation:sp-float 9s ease-in-out .9s 3 both; }
+    .show.on .sp.back { animation-duration:11s; animation-delay:2.4s; }
+    @keyframes sp-float { 0%, 100% { translate:0 0; } 50% { translate:0 -11px; } }
+  }
 </style>
 <!--NAV:HEAD-->
 <script>/* sayfa gecisi: onceki sayfada isaret gorunurken gelindiyse ilk kare isaretle cizilir (nav-loader.html) */
@@ -210,16 +286,14 @@ try{var L=JSON.parse(sessionStorage.getItem("mh-land")||"null");sessionStorage.r
 <div class="nav-load" id="navLoad" aria-hidden="true"><div class="nl-veil"></div><div class="nl-tile"><i class="nl-mosque"></i><div class="nl-r"><i class="nl-b"></i><i class="nl-b"></i><i class="nl-b"></i><i class="nl-b"></i><i class="nl-b"></i><i class="nl-b"></i><i class="nl-b"></i><i class="nl-b"></i><i class="nl-b"></i></div></div></div>
 <!--/NAV:BODY-->
 <main class="card">
-  <img class="icon" src="/email/icon.png" width="72" height="72" alt="Manevi Halka" data-vt-brand>
+  <div class="mark" data-vt-brand><svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="52" r="49" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="0 9.6"/></svg><img class="icon" src="/email/icon.png" width="70" height="70" alt="Manevi Halka"></div>
   <h1 id="title">Get Manevi Halka</h1>
   <p class="sub" id="sub">Scan this code with your phone’s camera, or choose your store.</p>
   <div class="qr-wrap"><svg class="qr" viewBox="0 0 33 33" width="168" height="168" shape-rendering="crispEdges" role="img" aria-label="QR"><path d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM8,0h1v1h-1zM9,0h1v1h-1zM10,0h1v1h-1zM11,0h1v1h-1zM12,0h1v1h-1zM14,0h1v1h-1zM19,0h1v1h-1zM20,0h1v1h-1zM21,0h1v1h-1zM23,0h1v1h-1zM26,0h1v1h-1zM27,0h1v1h-1zM28,0h1v1h-1zM29,0h1v1h-1zM30,0h1v1h-1zM31,0h1v1h-1zM32,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM8,1h1v1h-1zM9,1h1v1h-1zM10,1h1v1h-1zM14,1h1v1h-1zM17,1h1v1h-1zM23,1h1v1h-1zM26,1h1v1h-1zM32,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM9,2h1v1h-1zM12,2h1v1h-1zM13,2h1v1h-1zM14,2h1v1h-1zM15,2h1v1h-1zM16,2h1v1h-1zM18,2h1v1h-1zM19,2h1v1h-1zM23,2h1v1h-1zM24,2h1v1h-1zM26,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM32,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM8,3h1v1h-1zM9,3h1v1h-1zM12,3h1v1h-1zM15,3h1v1h-1zM18,3h1v1h-1zM21,3h1v1h-1zM24,3h1v1h-1zM26,3h1v1h-1zM28,3h1v1h-1zM29,3h1v1h-1zM30,3h1v1h-1zM32,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM10,4h1v1h-1zM12,4h1v1h-1zM13,4h1v1h-1zM16,4h1v1h-1zM17,4h1v1h-1zM18,4h1v1h-1zM21,4h1v1h-1zM22,4h1v1h-1zM23,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM28,4h1v1h-1zM29,4h1v1h-1zM30,4h1v1h-1zM32,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM9,5h1v1h-1zM10,5h1v1h-1zM12,5h1v1h-1zM14,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM22,5h1v1h-1zM23,5h1v1h-1zM26,5h1v1h-1zM32,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM29,6h1v1h-1zM30,6h1v1h-1zM31,6h1v1h-1zM32,6h1v1h-1zM8,7h1v1h-1zM15,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM19,7h1v1h-1zM22,7h1v1h-1zM24,7h1v1h-1zM0,8h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM11,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM15,8h1v1h-1zM17,8h1v1h-1zM18,8h1v1h-1zM21,8h1v1h-1zM23,8h1v1h-1zM24,8h1v1h-1zM26,8h1v1h-1zM29,8h1v1h-1zM31,8h1v1h-1zM32,8h1v1h-1zM1,9h1v1h-1zM2,9h1v1h-1zM3,9h1v1h-1zM4,9h1v1h-1zM8,9h1v1h-1zM9,9h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM16,9h1v1h-1zM17,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM23,9h1v1h-1zM26,9h1v1h-1zM27,9h1v1h-1zM29,9h1v1h-1zM30,9h1v1h-1zM31,9h1v1h-1zM1,10h1v1h-1zM6,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM13,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM21,10h1v1h-1zM22,10h1v1h-1zM23,10h1v1h-1zM24,10h1v1h-1zM26,10h1v1h-1zM27,10h1v1h-1zM28,10h1v1h-1zM29,10h1v1h-1zM31,10h1v1h-1zM32,10h1v1h-1zM0,11h1v1h-1zM2,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM8,11h1v1h-1zM9,11h1v1h-1zM11,11h1v1h-1zM12,11h1v1h-1zM16,11h1v1h-1zM17,11h1v1h-1zM20,11h1v1h-1zM21,11h1v1h-1zM22,11h1v1h-1zM24,11h1v1h-1zM26,11h1v1h-1zM27,11h1v1h-1zM29,11h1v1h-1zM0,12h1v1h-1zM2,12h1v1h-1zM6,12h1v1h-1zM10,12h1v1h-1zM12,12h1v1h-1zM14,12h1v1h-1zM16,12h1v1h-1zM19,12h1v1h-1zM20,12h1v1h-1zM21,12h1v1h-1zM22,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM27,12h1v1h-1zM28,12h1v1h-1zM29,12h1v1h-1zM31,12h1v1h-1zM32,12h1v1h-1zM1,13h1v1h-1zM2,13h1v1h-1zM3,13h1v1h-1zM4,13h1v1h-1zM7,13h1v1h-1zM10,13h1v1h-1zM11,13h1v1h-1zM13,13h1v1h-1zM14,13h1v1h-1zM17,13h1v1h-1zM20,13h1v1h-1zM21,13h1v1h-1zM23,13h1v1h-1zM27,13h1v1h-1zM30,13h1v1h-1zM31,13h1v1h-1zM2,14h1v1h-1zM4,14h1v1h-1zM6,14h1v1h-1zM11,14h1v1h-1zM13,14h1v1h-1zM14,14h1v1h-1zM19,14h1v1h-1zM20,14h1v1h-1zM22,14h1v1h-1zM26,14h1v1h-1zM29,14h1v1h-1zM30,14h1v1h-1zM0,15h1v1h-1zM1,15h1v1h-1zM3,15h1v1h-1zM5,15h1v1h-1zM8,15h1v1h-1zM14,15h1v1h-1zM15,15h1v1h-1zM18,15h1v1h-1zM21,15h1v1h-1zM23,15h1v1h-1zM24,15h1v1h-1zM25,15h1v1h-1zM26,15h1v1h-1zM27,15h1v1h-1zM29,15h1v1h-1zM30,15h1v1h-1zM0,16h1v1h-1zM1,16h1v1h-1zM2,16h1v1h-1zM3,16h1v1h-1zM6,16h1v1h-1zM8,16h1v1h-1zM11,16h1v1h-1zM12,16h1v1h-1zM13,16h1v1h-1zM14,16h1v1h-1zM20,16h1v1h-1zM21,16h1v1h-1zM22,16h1v1h-1zM23,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM28,16h1v1h-1zM30,16h1v1h-1zM1,17h1v1h-1zM2,17h1v1h-1zM8,17h1v1h-1zM13,17h1v1h-1zM15,17h1v1h-1zM22,17h1v1h-1zM23,17h1v1h-1zM24,17h1v1h-1zM25,17h1v1h-1zM26,17h1v1h-1zM28,17h1v1h-1zM29,17h1v1h-1zM31,17h1v1h-1zM32,17h1v1h-1zM0,18h1v1h-1zM2,18h1v1h-1zM3,18h1v1h-1zM6,18h1v1h-1zM10,18h1v1h-1zM11,18h1v1h-1zM13,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM18,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM24,18h1v1h-1zM25,18h1v1h-1zM27,18h1v1h-1zM28,18h1v1h-1zM30,18h1v1h-1zM31,18h1v1h-1zM1,19h1v1h-1zM2,19h1v1h-1zM7,19h1v1h-1zM13,19h1v1h-1zM16,19h1v1h-1zM17,19h1v1h-1zM18,19h1v1h-1zM20,19h1v1h-1zM22,19h1v1h-1zM24,19h1v1h-1zM25,19h1v1h-1zM26,19h1v1h-1zM28,19h1v1h-1zM32,19h1v1h-1zM2,20h1v1h-1zM3,20h1v1h-1zM6,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM11,20h1v1h-1zM12,20h1v1h-1zM13,20h1v1h-1zM16,20h1v1h-1zM19,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM24,20h1v1h-1zM25,20h1v1h-1zM27,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM0,21h1v1h-1zM1,21h1v1h-1zM4,21h1v1h-1zM8,21h1v1h-1zM10,21h1v1h-1zM11,21h1v1h-1zM12,21h1v1h-1zM14,21h1v1h-1zM15,21h1v1h-1zM16,21h1v1h-1zM17,21h1v1h-1zM20,21h1v1h-1zM21,21h1v1h-1zM22,21h1v1h-1zM23,21h1v1h-1zM25,21h1v1h-1zM26,21h1v1h-1zM30,21h1v1h-1zM32,21h1v1h-1zM3,22h1v1h-1zM5,22h1v1h-1zM6,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM9,22h1v1h-1zM10,22h1v1h-1zM12,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM23,22h1v1h-1zM24,22h1v1h-1zM25,22h1v1h-1zM27,22h1v1h-1zM30,22h1v1h-1zM31,22h1v1h-1zM32,22h1v1h-1zM1,23h1v1h-1zM2,23h1v1h-1zM4,23h1v1h-1zM5,23h1v1h-1zM7,23h1v1h-1zM8,23h1v1h-1zM9,23h1v1h-1zM10,23h1v1h-1zM13,23h1v1h-1zM14,23h1v1h-1zM15,23h1v1h-1zM18,23h1v1h-1zM20,23h1v1h-1zM27,23h1v1h-1zM28,23h1v1h-1zM29,23h1v1h-1zM32,23h1v1h-1zM0,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM9,24h1v1h-1zM10,24h1v1h-1zM11,24h1v1h-1zM12,24h1v1h-1zM17,24h1v1h-1zM19,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM25,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM32,24h1v1h-1zM8,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM19,25h1v1h-1zM21,25h1v1h-1zM23,25h1v1h-1zM24,25h1v1h-1zM28,25h1v1h-1zM29,25h1v1h-1zM31,25h1v1h-1zM0,26h1v1h-1zM1,26h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM9,26h1v1h-1zM10,26h1v1h-1zM12,26h1v1h-1zM16,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM20,26h1v1h-1zM21,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM26,26h1v1h-1zM28,26h1v1h-1zM0,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM9,27h1v1h-1zM10,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM16,27h1v1h-1zM17,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM23,27h1v1h-1zM24,27h1v1h-1zM28,27h1v1h-1zM29,27h1v1h-1zM30,27h1v1h-1zM31,27h1v1h-1zM0,28h1v1h-1zM2,28h1v1h-1zM3,28h1v1h-1zM4,28h1v1h-1zM6,28h1v1h-1zM9,28h1v1h-1zM12,28h1v1h-1zM13,28h1v1h-1zM14,28h1v1h-1zM15,28h1v1h-1zM16,28h1v1h-1zM17,28h1v1h-1zM18,28h1v1h-1zM19,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM30,28h1v1h-1zM31,28h1v1h-1zM32,28h1v1h-1zM0,29h1v1h-1zM2,29h1v1h-1zM3,29h1v1h-1zM4,29h1v1h-1zM6,29h1v1h-1zM8,29h1v1h-1zM10,29h1v1h-1zM12,29h1v1h-1zM14,29h1v1h-1zM16,29h1v1h-1zM17,29h1v1h-1zM19,29h1v1h-1zM21,29h1v1h-1zM22,29h1v1h-1zM23,29h1v1h-1zM27,29h1v1h-1zM29,29h1v1h-1zM30,29h1v1h-1zM31,29h1v1h-1zM32,29h1v1h-1zM0,30h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM6,30h1v1h-1zM8,30h1v1h-1zM9,30h1v1h-1zM10,30h1v1h-1zM13,30h1v1h-1zM14,30h1v1h-1zM15,30h1v1h-1zM16,30h1v1h-1zM18,30h1v1h-1zM20,30h1v1h-1zM21,30h1v1h-1zM22,30h1v1h-1zM24,30h1v1h-1zM26,30h1v1h-1zM27,30h1v1h-1zM29,30h1v1h-1zM0,31h1v1h-1zM6,31h1v1h-1zM11,31h1v1h-1zM12,31h1v1h-1zM13,31h1v1h-1zM14,31h1v1h-1zM17,31h1v1h-1zM18,31h1v1h-1zM20,31h1v1h-1zM24,31h1v1h-1zM25,31h1v1h-1zM27,31h1v1h-1zM28,31h1v1h-1zM32,31h1v1h-1zM0,32h1v1h-1zM1,32h1v1h-1zM2,32h1v1h-1zM3,32h1v1h-1zM4,32h1v1h-1zM5,32h1v1h-1zM6,32h1v1h-1zM8,32h1v1h-1zM12,32h1v1h-1zM16,32h1v1h-1zM17,32h1v1h-1zM18,32h1v1h-1zM19,32h1v1h-1zM21,32h1v1h-1zM23,32h1v1h-1zM28,32h1v1h-1zM29,32h1v1h-1zM30,32h1v1h-1z" fill="currentColor"/></svg></div>
   <div class="stores">
     <a class="store-badge" id="iosBtn" href="https://apps.apple.com/app/manevi-halka/id6760654292">
       <svg viewBox="0 0 24 24" aria-hidden="true">
-<svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M17.05 12.54c-.02-2.28 1.86-3.38 1.95-3.43-1.06-1.56-2.72-1.77-3.31-1.79-1.41-.14-2.75.83-3.47.83-.71 0-1.82-.81-2.99-.79-1.54.02-2.96.89-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.29 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.23-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.43-3.65zM14.79 5.6c.63-.77 1.06-1.83.94-2.9-.91.04-2.01.61-2.67 1.37-.59.67-1.1 1.75-.96 2.78 1.01.08 2.05-.51 2.69-1.25z"/>
-          </svg>
       </svg>
       <span><span class="small" data-t="get">Download</span><span class="big">App Store</span></span>
     </a>
@@ -234,24 +308,38 @@ try{var L=JSON.parse(sessionStorage.getItem("mh-land")||"null");sessionStorage.r
     </a>
   </div>
   <p class="note" id="note">Free · No ads · 5 languages</p>
-  <p class="home"><a href="/">manevihalka.app</a></p>
+  <p class="more"><a id="more" href="/"><span id="moreTxt">Get to know the app</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></p>
 <script>
   (function () {
     var S = {
-      en: { title: 'Get Manevi Halka', sub: 'Scan this code with your phone’s camera, or choose your store.', subMobile: 'Tap to open your store.', get: 'Download', note: 'Free · No ads · 5 languages' },
-      tr: { title: 'Manevi Halka’yı indir', sub: 'Telefonunun kamerasıyla bu kodu okut ya da mağazanı seç.', subMobile: 'Mağazayı açmak için dokun.', get: 'İndir', note: 'Ücretsiz · Reklamsız · 5 dilde' },
-      de: { title: 'Manevi Halka herunterladen', sub: 'Scanne den Code mit der Kamera deines Handys oder wähle deinen Store.', subMobile: 'Tippe, um deinen Store zu öffnen.', get: 'Laden', note: 'Kostenlos · Werbefrei · 5 Sprachen' },
-      fr: { title: 'Télécharger Manevi Halka', sub: 'Scanne ce code avec l’appareil photo de ton téléphone ou choisis ta boutique.', subMobile: 'Touche pour ouvrir ta boutique.', get: 'Télécharger', note: 'Gratuit · Sans publicité · 5 langues' },
-      ar: { title: 'حمّل Manevi Halka', sub: 'امسح هذا الرمز بكاميرا هاتفك أو اختر متجرك.', subMobile: 'اضغط لفتح متجرك.', get: 'حمّل', note: 'مجاني · بلا إعلانات · 5 لغات' }
+      en: { title: 'Get Manevi Halka', sub: 'Scan this code with your phone’s camera, or choose your store.', subMobile: 'Tap to open your store.', get: 'Download', note: 'Free · No ads · 5 languages', more: 'Get to know the app' },
+      tr: { title: 'Manevi Halka’yı indir', sub: 'Telefonunun kamerasıyla bu kodu okut ya da mağazanı seç.', subMobile: 'Mağazayı açmak için dokun.', get: 'İndir', note: 'Ücretsiz · Reklamsız · 5 dilde', more: 'Uygulamayı yakından tanı' },
+      de: { title: 'Manevi Halka herunterladen', sub: 'Scanne den Code mit der Kamera deines Handys oder wähle deinen Store.', subMobile: 'Tippe, um deinen Store zu öffnen.', get: 'Laden', note: 'Kostenlos · Werbefrei · 5 Sprachen', more: 'Die App im Detail' },
+      fr: { title: 'Télécharger Manevi Halka', sub: 'Scanne ce code avec l’appareil photo de ton téléphone ou choisis ta boutique.', subMobile: 'Touche pour ouvrir ta boutique.', get: 'Télécharger', note: 'Gratuit · Sans publicité · 5 langues', more: 'Découvrir l’application en détail' },
+      ar: { title: 'حمّل Manevi Halka', sub: 'امسح هذا الرمز بكاميرا هاتفك أو اختر متجرك.', subMobile: 'اضغط لفتح متجرك.', get: 'حمّل', note: 'مجاني · بلا إعلانات · 5 لغات', more: 'تعرّف على التطبيق عن قرب' }
     };
     var q = new URLSearchParams(location.search);
-    var lang = (q.get('lang') || navigator.language || 'en').slice(0, 2).toLowerCase();
-    if (!S[lang]) lang = 'en';
+    // Dil sirasi (26 Kas 2026, links.html ve ana sayfa gibi): ?lang > sitede secilen dil (mh_lang, sitenin ortak
+    // anahtari) > tarayicinin dil listesindeki ilk desteklenen dil > en. Eskiden yalniz navigator.language
+    // okunuyordu: Chrome'da bu, arayuz dili degil "web siteleri icin dil" listesinin ilk satiridir; arayuzu Almanca
+    // ama listesi en-US ile baslayan Chrome sayfayi Ingilizce aciyor, sitede secilen dil de hic dikkate alinmiyordu.
+    var pick = function (v) { v = String(v || '').slice(0, 2).toLowerCase(); return S[v] ? v : ''; };
+    var saved = ''; try { saved = localStorage.getItem('mh_lang'); } catch (e) { /* gizli mod */ }
+    var lang = pick(q.get('lang')) || pick(saved);
+    if (!lang) {
+      var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
+      for (var i = 0; i < list.length && !lang; i++) lang = pick(list[i]);
+    }
+    lang = lang || 'en';
+    window.MH_LANG = lang;
     var T = S[lang];
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     document.title = T.title;
     document.getElementById('title').textContent = T.title;
+    document.getElementById('moreTxt').textContent = T.more;
+    // O dilin ana sayfasi (_gen/site-urls.mjs EV ile ayni, links.html'deki Web sitesi satiri gibi).
+    document.getElementById('more').href = ({ en: '/', tr: '/tr/', de: '/de/', fr: '/fr/', ar: '/ar/' })[lang];
     // QR yalnız geniş ekranda (CSS 520 px); telefonda "kodu okut" demek anlamsız.
     var mobile = window.MH_PLATFORM !== 'other' || innerWidth <= 520;
     document.getElementById('sub').textContent = mobile ? T.subMobile : T.sub;
@@ -266,6 +354,40 @@ try{var L=JSON.parse(sessionStorage.getItem("mh-land")||"null");sessionStorage.r
        (bastaki CSS), boylece Ingilizce metin, sol-sag yon ve magaza sirasi hic yanlis cizilmez. SILME. -->
   <i class="card-end" hidden></i>
 </main>
+<div class="show" id="show" aria-hidden="true"></div>
+<script>
+  /* Genis ekran: kartin yanina uygulamanin iki gercek ekrani (ana ekran onde, Mushaf sayfasi arkada; ana
+     sayfanin seridindeki dosyalar, img/app/<dil>/). Gorseller YALNIZ bilgisayarda ve en az 960 px genislikte
+     istenir: telefondan gelen kisi bastaki betikle zaten magazaya gitti, gorsel onu hic geciktirmez; dar pencere
+     sonradan genisletilirse o an eklenir. Mushaf yalniz Arapca (telifli meal ekrana girmez). Ikisi de inince
+     kutu belirir; inmeyen gorselin cercevesi kaldirilir. */
+  (function () {
+    var box = document.getElementById('show');
+    if (!box || window.MH_PLATFORM !== 'other' || !window.matchMedia) return;
+    var mq = window.matchMedia('(min-width: 960px)'), done = false;
+    function mount() {
+      if (done || !mq.matches) return;
+      done = true;
+      var base = '/img/app/' + (window.MH_LANG || 'en') + '/', left = 2;
+      [['back', 'st-mushaf'], ['front', 'st-home']].forEach(function (p) {
+        var f = document.createElement('figure'), im = new Image();
+        f.className = 'sp ' + p[0];
+        im.alt = ''; im.width = 432; im.height = 939; im.decoding = 'async';
+        var end = function (ok) { if (!ok && f.parentNode) f.parentNode.removeChild(f); if (--left === 0 && box.children.length) box.classList.add('on'); };
+        im.onload = function () { end(true); };
+        im.onerror = function () { end(false); };
+        im.src = base + p[1] + '.webp';
+        f.appendChild(im);
+        box.appendChild(f);
+      });
+    }
+    mount();
+    if (!done) {
+      if (mq.addEventListener) mq.addEventListener('change', mount);
+      else if (mq.addListener) mq.addListener(mount);
+    }
+  })();
+</script>
 <!--NAV:JS-->
 <script>
 (function () {
