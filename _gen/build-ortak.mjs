@@ -381,11 +381,78 @@ ${CERCEVE}
 `;
 }
 
+/**
+ * Kisa paylasim adresi /oku (3 Ara 2026, kullanici: Ortak Okuma X'te paylasilacak).
+ * GitHub Pages /oku isteginde oku.html'i verir. Turkce paylasim icin: Turkce kart, Turkce sayfa,
+ * Hatim sekmesi. Dil SECMEZ (diger kabuklarin aksine): Turkce paylasimdan gelen kisi Turkce
+ * sayfayi gorsun; dil menusu sayfada var. Kart gorseli og-ortak-okuma-tr.jpg (sayfaya ozel,
+ * genel kapak degil). Sorgu dizesi ve # korunur. noindex: icerik dil sayfasinda.
+ */
+const KISA_TR = {
+  title: "Ortak Okuma: dünyayla aynı hatimde buluş",
+  desc: "Süren ortak hatimden tek bir sayfa al, tarayıcında hemen oku.",
+  image: `${SITE}/og-ortak-okuma-tr.jpg`,
+};
+function kisaKabuk() {
+  const hedef = ORTAK.tr;
+  const html = `<!DOCTYPE html>
+<!-- ⚠️ BU DOSYA URETILMISTIR, ELLE DUZENLEME. Uretici: node _gen/build-ortak.mjs
+     Kisa paylasim adresi /oku: Turkce Ortak Okuma, Hatim sekmesi (3 Ara 2026). -->
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<!--__CSP__-->
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+${CERCEVE}
+<title>${kacir(S.tr.pageTitle)} · Manevi Halka</title>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (!q.has("t")) q.set("t", "hatim");
+  location.replace(${JSON.stringify(hedef)} + "?" + q.toString() + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=${hedef}?t=hatim"></noscript>
+<meta property="og:site_name" content="Manevi Halka">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="${kacir(KISA_TR.title)}">
+<meta property="og:description" content="${kacir(KISA_TR.desc)}">
+<meta property="og:url" content="${tamAdres(hedef)}">
+<meta property="og:image" content="${KISA_TR.image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${kacir(S.tr.pageTitle)}: Fâtiha sûresinin yazılı olduğu bir mushaf sayfası ve Bu sayfayı al düğmesi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${kacir(KISA_TR.title)}">
+<meta name="twitter:description" content="${kacir(KISA_TR.desc)}">
+<meta name="twitter:image" content="${KISA_TR.image}">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #f7f4ec; color: #14231c;
+         display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; }
+  @media (prefers-color-scheme: dark) { body { background: #0e1a14; color: #eaf3ee; } a { color: #8fd3ae; } }
+  a { color: #1e4d35; }
+</style>
+</head>
+<body>
+<a href="${hedef}?t=hatim">${kacir(S.tr.pageTitle)}</a>
+</body>
+</html>
+`;
+  const gorunen = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g, "");
+  if (/[—–]/.test(gorunen)) hata("oku.html: uzun ya da orta tire (ayrac) var");
+  return cspUygula(html, "oku.html");
+}
+
 // ─── uret ───────────────────────────────────────────────────────────────────
 const ciktilar = new Map();
 for (const d of DILLER) ciktilar.set(join(KOK, dosyaYolu(ORTAK[d])), sayfa(d));
 ciktilar.set(join(KOK, "ortak-okuma.html"), kabuk("ortak-okuma.html", null));
 ciktilar.set(join(KOK, "hatim.html"), kabuk("hatim.html", "hatim"));
+ciktilar.set(join(KOK, "oku.html"), kisaKabuk());
 
 const HARITA = join(KOK, "sitemap.xml");
 const lastmodsuz = (x) => x.replace(/\s*<lastmod>[^<]*<\/lastmod>/g, "");

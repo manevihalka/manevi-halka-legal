@@ -91,6 +91,7 @@
   background: linear-gradient(90deg, transparent, var(--gold3), transparent); opacity: .8; }
 .mhh .suggest .cuz { font-size: 24px; font-weight: 600; letter-spacing: -.01em; color: var(--p-dark); margin-top: 2px; line-height: 1.2; }
 .mhh .suggest .sub { font-size: 13.5px; color: var(--sub2); margin-top: 4px; }
+.mhh .suggest .ref { font-size: 15px; color: var(--p-dark); opacity: .82; margin-top: 3px; }
 
 /* ── Zikir satırları ──────────────────────────────────────────────────── */
 .mhh .zrow { padding: 18px 4px 16px; border-bottom: 1px solid var(--line2); }

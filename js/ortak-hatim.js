@@ -58,6 +58,7 @@ window.MHOrtakHatim = (function () {
       cuzWord:'Juz',
       nextLbl:'Next portion', cuzN:'Juz {n}',
       closesIn:'{p} left to finish it', freeIn:'{p} available', takeThis:'Take this',
+      nextPage:'Next page', takePage:'Take this page', inC:'{c}: {p} left to finish it', freeC:'{c}: {p} available',
       avail:'Available', all:'All', full:'Full',
       mapHead:'Juz map', joinCta:'Join the shared reading',
       pagesRange:'Pages {a}-{b}', goesOn:'Reading continues with {c}, pages {a}-{b}.',
@@ -92,6 +93,7 @@ window.MHOrtakHatim = (function () {
       cuzWord:'Cüz',
       nextLbl:'Sıradaki bölüm', cuzN:'{n}. Cüz',
       closesIn:'Bitmesine {p} kaldı', freeIn:'{p} müsait', takeThis:'Bunu al',
+      nextPage:'Sıradaki sayfa', takePage:'Bu sayfayı al', inC:'{c}, bitmesine {p} kaldı', freeC:'{c}, {p} müsait',
       avail:'Müsait', all:'Tümü', full:'Dolu',
       mapHead:'Cüz haritası', joinCta:'Ortak okumaya katıl',
       pagesRange:'Sayfa {a}-{b}', goesOn:'Okuma {c} ile sürüyor, sayfa {a}-{b}.',
@@ -126,6 +128,7 @@ window.MHOrtakHatim = (function () {
       cuzWord:'Dschuz',
       nextLbl:'Nächster Abschnitt', cuzN:'Dschuz {n}',
       closesIn:'Noch {p} bis zum Abschluss', freeIn:'{p} verfügbar', takeThis:'Diesen nehmen',
+      nextPage:'Nächste Seite', takePage:'Diese Seite nehmen', inC:'{c}: noch {p} bis zum Abschluss', freeC:'{c}: {p} frei',
       avail:'Verfügbar', all:'Alle', full:'Vergeben',
       mapHead:'Dschuz-Karte', joinCta:'Beim gemeinsamen Lesen mitmachen',
       pagesRange:'Seite {a}-{b}', goesOn:'Weiter geht es mit {c}, Seiten {a}-{b}.',
@@ -160,6 +163,7 @@ window.MHOrtakHatim = (function () {
       cuzWord:'Juz',
       nextLbl:'Portion suivante', cuzN:'Juz {n}',
       closesIn:'Encore {p} pour la terminer', freeIn:'{p} disponibles', takeThis:'Prendre celle-ci',
+      nextPage:'Page suivante', takePage:'Prendre cette page', inC:'{c} : encore {p} pour le terminer', freeC:'{c} : encore {p} à lire',
       avail:'Disponible', all:'Tout', full:'Prise',
       mapHead:'Carte des juz', joinCta:'Rejoindre la lecture commune',
       pagesRange:'Pages {a}-{b}', goesOn:'La lecture continue avec le juz {n}, pages {a}-{b}.',
@@ -194,6 +198,7 @@ window.MHOrtakHatim = (function () {
       cuzWord:'جزء',
       nextLbl:'النصيب التالي', cuzN:'الجزء {n}',
       closesIn:'بقي {p} لإتمامه', freeIn:'{p} متاحة', takeThis:'خذ هذا',
+      nextPage:'الصفحة التالية', takePage:'خذ هذه الصفحة', inC:'{c}، بقي {p} لإتمامه', freeC:'{c}، {p} متاحة',
       avail:'المتاح', all:'الكل', full:'مأخوذ',
       mapHead:'خريطة الأجزاء', joinCta:'شارك في القراءة المشتركة',
       pagesRange:'الصفحات \u200E{a}-{b}', goesOn:'تتواصل القراءة مع {c}، الصفحات \u200E{a}-{b}.',
@@ -662,12 +667,68 @@ window.MHOrtakHatim = (function () {
 
   function groupLabel(g) { return fmt(T.cuzN, { n:g.g }); }
 
+  /**
+   * Öneri kartı TEK SAYFA önerir (3 Ara 2026, kullanıcı): "1. Cüz · Bunu al"
+   * kişiye bütün cüzü alacakmış gibi görünüyor, vazgeçiriyordu. Kart artık
+   * sunucunun vereceği ilk boş sayfayı adıyla gösterir ("Sayfa 21, Bakara
+   * 136 → 141"); "Bu sayfayı al" ağa çıkmadan onay ekranına 1 sayfa seçili
+   * gider, daha fazlası orada seçilir.
+   * Sayfayı bilmek için 'offer' (okuma, misafir kaydı yaratmaz) önceden
+   * çağrılır. ⚠️ Yalnız öneri grubu, tur ya da kişinin kotası değişince
+   * yeniden sorulur; 20 sn'lik yoklamada her seferinde DEĞİL (IP hız sınırı
+   * 30/dk, paylaşılan IP'ler). Sayfa o arada başkasına gittiyse onay
+   * 'block_taken' döner, önbellek silinir, kart tazelenir.
+   * Teklif gelmezse kart eski hâliyle (cüz + "Bunu al") çizilir.
+   */
+  var sgOffer = null, sgKey = null, sgBusy = false;
+  function suggestKey(b) {
+    if (!b || !b.active || !b.suggest || (b.quota_max - b.quota_used) <= 0) return null;
+    return [b.cycle, b.suggest.g, b.quota_used].join(':');
+  }
+  function prefetchSuggest(b) {
+    var k = suggestKey(b);
+    if (!k) { sgOffer = null; sgKey = null; return Promise.resolve(false); }
+    if (k === sgKey || sgBusy) return Promise.resolve(false);
+    sgBusy = true;
+    return call('offer', { type: HATIM_TYPE, group: b.suggest.g }).then(function (r) {
+      sgBusy = false;
+      var ok = r.status === 200 && r.body.ok && r.body.offer;
+      sgOffer = ok ? r.body.offer : null;
+      sgKey = k; // başarısızsa da aynı anahtarı tekrar tekrar sorma
+      return !!ok;
+    }, function () { sgBusy = false; sgOffer = null; sgKey = k; return false; });
+  }
+  function forgetSuggest() { sgOffer = null; sgKey = null; }
+
   function suggestNode() {
     var sg = board.suggest;
     if (!sg) return null;
     var g = null;
     (board.groups || []).forEach(function (x) { if (x.g === sg.g) g = x; });
     if (!g) return null;
+    var free = unitCount(sg.free);
+    var so = (sgKey === suggestKey(board)) ? sgOffer : null;
+    if (so && so.start >= g.start && so.start <= g.end) {
+      var bx = el('div', 'suggest');
+      bx.appendChild(panelHead(T.nextPage, ICON_NEXT));
+      bx.appendChild(el('div', 'cuz', unitLabel(so.start, so.start)));
+      var rf = refLabel(so.start, so.start);
+      if (rf) bx.appendChild(el('div', 'ref', rf));
+      bx.appendChild(el('div', 'sub', sg.closes
+        ? fmt(T.inC,   { c: groupLabel(g), p: free })
+        : fmt(T.freeC, { c: groupLabel(g), p: free })));
+      var tb = el('button', 'primary', T.takePage);
+      tb.onclick = function () { notice = null; offer = so; chosenLen = 1; renderConfirm(); };
+      bx.appendChild(tb);
+      return bx;
+    }
+    // Teklif henüz yok (Zikir'den Hatim'e geçiş gibi): eski kartı çiz, sor,
+    // gelince kartı tazele.
+    if (!sgBusy && sgKey !== suggestKey(board)) {
+      prefetchSuggest(board).then(function (got) {
+        if (got && mode === 'board' && tab === 'hatim') renderBoard();
+      });
+    }
     var box = el('div', 'suggest');
     box.appendChild(panelHead(T.nextLbl, ICON_NEXT));
     box.appendChild(el('div', 'cuz', groupLabel(g)));
@@ -1135,7 +1196,10 @@ window.MHOrtakHatim = (function () {
       }
       board = b.body.board;
       dhikr = (d.status === 200 && d.body && d.body.ok) ? d.body.dhikr : { items: [] };
-      return board;
+      // Hatim sekmesindeyken öneri kartının sayfası ilk çizimden ÖNCE gelsin
+      // (paylaşılan ?t=hatim bağlantısında kart "1. Cüz"den "Sayfa 21"e atlamasın).
+      if (tab !== 'hatim') return board;
+      return prefetchSuggest(board).then(function () { return board; });
     });
   }
 
@@ -1150,6 +1214,7 @@ window.MHOrtakHatim = (function () {
    */
   function boardWithNotice(text) {
     notice = text;
+    forgetSuggest(); // önerilen sayfa da gitmiş olabilir
     goBoard().then(function () {
       var n = stageEl.querySelector('.notice');
       if (n && n.scrollIntoView) n.scrollIntoView({ block: 'center', behavior: REDUCED ? 'auto' : 'smooth' });
