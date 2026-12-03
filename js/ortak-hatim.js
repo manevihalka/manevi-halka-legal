@@ -84,7 +84,7 @@ window.MHOrtakHatim = (function () {
       amountLbl:'How much will you read?',
       myLbl:'Your portions', markDone:'I finished it', dropIt:'Remove', sure:'Sure?',
       doneMark:'Finished', pastCycle:'From an earlier khatm',
-      gone:'This is not available right now.', slow:'Too many attempts. Please wait a moment and try again.', busyNow:'It is busy right now. Please try again in a moment.', busyLoad:'It is busy right now. The page will refresh by itself in a moment.', verify:'The security check could not be completed. Wait a moment and try again.',
+      gone:'This is not available right now.', slow:'Too many attempts. Please wait a moment and try again.', busyNow:'It is busy right now. Please try again in a moment.', takenNext:'Someone just took {u}. Here is another portion for you.', busyLoad:'It is busy right now. The page will refresh by itself in a moment.', verify:'The security check could not be completed. Wait a moment and try again.',
       error:'Something went wrong. Please try again.',
       getApp:'Get the app', until:'Until {d}',
       keepLink:'Save this link to return to your portions later.', copy:'Copy link', copied:'Copied',
@@ -119,7 +119,7 @@ window.MHOrtakHatim = (function () {
       amountLbl:'Ne kadar okuyacaksın?',
       myLbl:'Aldığın bölümler', markDone:'Tamamladım', dropIt:'Kaldır', sure:'Emin misin?',
       doneMark:'Tamamlandı', pastCycle:'Önceki hatimden',
-      gone:'Bu şu anda mevcut değil.', slow:'Çok fazla deneme oldu. Biraz bekleyip tekrar dene.', busyNow:'Şu an yoğunluk var. Biraz sonra yeniden dene.', busyLoad:'Şu an yoğunluk var. Sayfa birazdan kendiliğinden yenilenecek.', verify:'Güvenlik doğrulaması tamamlanamadı. Biraz bekleyip tekrar dener misin?',
+      gone:'Bu şu anda mevcut değil.', slow:'Çok fazla deneme oldu. Biraz bekleyip tekrar dene.', busyNow:'Şu an yoğunluk var. Biraz sonra yeniden dene.', takenNext:'{u} az önce başkası tarafından alındı. Yerine bunu alabilirsin.', busyLoad:'Şu an yoğunluk var. Sayfa birazdan kendiliğinden yenilenecek.', verify:'Güvenlik doğrulaması tamamlanamadı. Biraz bekleyip tekrar dener misin?',
       error:'Bir şeyler ters gitti. Tekrar dener misin?',
       getApp:'Uygulamayı indir', until:'{d} tarihine kadar',
       keepLink:'Bölümlerine sonra dönmek için bu bağlantıyı kaydet.', copy:'Bağlantıyı kopyala', copied:'Kopyalandı',
@@ -154,7 +154,7 @@ window.MHOrtakHatim = (function () {
       amountLbl:'Wie viel wirst du lesen?',
       myLbl:'Deine Abschnitte', markDone:'Ich habe ihn gelesen', dropIt:'Entfernen', sure:'Sicher?',
       doneMark:'Gelesen', pastCycle:'Aus einer früheren Chatma',
-      gone:'Das ist zurzeit nicht verfügbar.', slow:'Zu viele Versuche. Warte kurz und versuche es erneut.', busyNow:'Gerade ist viel los. Versuche es gleich noch einmal.', busyLoad:'Gerade ist viel los. Die Seite lädt gleich von selbst neu.', verify:'Die Sicherheitsprüfung konnte nicht abgeschlossen werden. Warte kurz und versuche es erneut.',
+      gone:'Das ist zurzeit nicht verfügbar.', slow:'Zu viele Versuche. Warte kurz und versuche es erneut.', busyNow:'Gerade ist viel los. Versuche es gleich noch einmal.', takenNext:'Jemand hat gerade {u} übernommen. Hier ist ein anderer Abschnitt für dich.', busyLoad:'Gerade ist viel los. Die Seite lädt gleich von selbst neu.', verify:'Die Sicherheitsprüfung konnte nicht abgeschlossen werden. Warte kurz und versuche es erneut.',
       error:'Etwas ist schiefgelaufen. Bitte versuche es erneut.',
       getApp:'App installieren', until:'Bis {d}',
       keepLink:'Speichere diesen Link, um später zu deinen Abschnitten zurückzukehren.', copy:'Link kopieren', copied:'Kopiert',
@@ -189,7 +189,7 @@ window.MHOrtakHatim = (function () {
       amountLbl:'Combien vas-tu lire ?',
       myLbl:'Tes portions', markDone:'Je l’ai terminée', dropIt:'Retirer', sure:'Sûr ?',
       doneMark:'Terminée', pastCycle:'D’une khatma précédente',
-      gone:'Ceci n’est pas disponible pour le moment.', slow:'Trop de tentatives. Patiente un instant et réessaie.', busyNow:'Il y a beaucoup de monde en ce moment. Réessaie dans un instant.', busyLoad:'Il y a beaucoup de monde en ce moment. La page se mettra à jour d’elle-même dans un instant.', verify:'La vérification de sécurité n’a pas pu aboutir. Patiente un instant et réessaie.',
+      gone:'Ceci n’est pas disponible pour le moment.', slow:'Trop de tentatives. Patiente un instant et réessaie.', busyNow:'Il y a beaucoup de monde en ce moment. Réessaie dans un instant.', takenNext:'Quelqu’un vient de prendre {u}. Voici une autre portion pour toi.', busyLoad:'Il y a beaucoup de monde en ce moment. La page se mettra à jour d’elle-même dans un instant.', verify:'La vérification de sécurité n’a pas pu aboutir. Patiente un instant et réessaie.',
       error:'Une erreur est survenue. Réessaie.',
       getApp:'Installer l’application', until:'Jusqu’au {d}',
       keepLink:'Enregistre ce lien pour revenir à tes portions plus tard.', copy:'Copier le lien', copied:'Copié',
@@ -224,7 +224,7 @@ window.MHOrtakHatim = (function () {
       amountLbl:'كم ستقرأ؟',
       myLbl:'أنصبتك', markDone:'أتممته', dropIt:'إزالة', sure:'متأكد؟',
       doneMark:'تم', pastCycle:'من ختمة سابقة',
-      gone:'غير متاح حاليًا.', slow:'محاولات كثيرة. انتظر قليلًا ثم أعد المحاولة.', busyNow:'هناك ازدحام الآن. أعد المحاولة بعد قليل.', busyLoad:'هناك ازدحام الآن. ستتحدّث الصفحة تلقائيًا بعد قليل.', verify:'تعذّر إكمال التحقق الأمني. انتظر قليلًا ثم حاول مرة أخرى.',
+      gone:'غير متاح حاليًا.', slow:'محاولات كثيرة. انتظر قليلًا ثم أعد المحاولة.', busyNow:'هناك ازدحام الآن. أعد المحاولة بعد قليل.', takenNext:'أخذ شخص آخر {u} للتو. إليك نصيبًا آخر.', busyLoad:'هناك ازدحام الآن. ستتحدّث الصفحة تلقائيًا بعد قليل.', verify:'تعذّر إكمال التحقق الأمني. انتظر قليلًا ثم حاول مرة أخرى.',
       error:'حدث خطأ ما. حاول مرة أخرى.',
       getApp:'ثبّت التطبيق', until:'حتى {d}',
       keepLink:'احفظ هذا الرابط للعودة إلى أنصبتك لاحقًا.', copy:'انسخ الرابط', copied:'تم النسخ',
@@ -699,15 +699,47 @@ window.MHOrtakHatim = (function () {
     if (!b || !b.active || !b.suggest || (b.quota_max - b.quota_used) <= 0) return null;
     return [b.cycle, b.suggest.g, b.quota_used].join(':');
   }
+  /**
+   * Yoğunlukta herkese AYNI sayfa önerilmesin (3 Ara 2026): sunucunun teklifi
+   * belirlenimci (cüzün ilk boş koşusu), yani aynı anda gelen herkes aynı
+   * sayfayı görüp aynı anda basıyordu; biri alıyor, gerisi "az önce alındı"
+   * görüyordu. Öneri artık boş sayfası olan ilk SPREAD_GROUPS cüzden (sunucunun
+   * önerdiği cüz her zaman dahil) boş sayfa sayısıyla AĞIRLIKLI rastgele bir
+   * cüzden, o cüzün ilk boş koşusunun RASTGELE bir sayfasından gelir. Hatim yine
+   * baştan sona doğru dolar; çakışma olursa onay ekranı yerinde başka sayfa önerir.
+   * ⚠️ Yalnız öneri kartı ve çakışma sonrası tek sayfalık teklif rastgele.
+   * Haritadan cüz seçen kişiye koşunun BAŞI verilir (bütün cüzü alabilsin).
+   */
+  var SPREAD_GROUPS = 3;
+  function spreadGroup(b) {
+    var c = [], seen = {}, groups = b.groups || [];
+    function add(x) { if (x && x.free > 0 && !seen[x.g]) { seen[x.g] = 1; c.push(x); } }
+    groups.forEach(function (x) { if (x.g === b.suggest.g) add(x); });
+    groups.forEach(function (x) { if (c.length < SPREAD_GROUPS) add(x); });
+    if (!c.length) return b.suggest.g;
+    // Sunucunun önerdiği (çoğu zaman bitmek üzere olan) cüz az boş sayfayla da şans bulsun.
+    function w(x) { return x.g === b.suggest.g ? Math.max(x.free, 5) : x.free; }
+    var sum = 0; c.forEach(function (x) { sum += w(x); });
+    var r = Math.random() * sum;
+    for (var i = 0; i < c.length; i++) { r -= w(c[i]); if (r < 0) return c[i].g; }
+    return c[c.length - 1].g;
+  }
+  /** Teklif edilen boş koşunun içinden rastgele bir başlangıç (sonu aynı kalır). */
+  function randomStart(o, g) {
+    var n = o.end - o.start + 1;
+    return { start: o.start + Math.floor(Math.random() * n), end: o.end, g: g };
+  }
+
   function prefetchSuggest(b) {
     var k = suggestKey(b);
     if (!k) { sgOffer = null; sgKey = null; return Promise.resolve(false); }
     if (k === sgKey || sgBusy) return Promise.resolve(false);
     sgBusy = true;
-    return call('offer', { type: HATIM_TYPE, group: b.suggest.g }).then(function (r) {
+    var gg = spreadGroup(b);
+    return call('offer', { type: HATIM_TYPE, group: gg }).then(function (r) {
       sgBusy = false;
       var ok = r.status === 200 && r.body.ok && r.body.offer;
-      sgOffer = ok ? r.body.offer : null;
+      sgOffer = ok ? randomStart(r.body.offer, gg) : null;
       sgKey = k; // başarısızsa da aynı anahtarı tekrar tekrar sorma
       return !!ok;
     }, function () { sgBusy = false; sgOffer = null; sgKey = k; return false; });
@@ -722,13 +754,17 @@ window.MHOrtakHatim = (function () {
     if (!g) return null;
     var free = unitCount(sg.free);
     var so = (sgKey === suggestKey(board)) ? sgOffer : null;
-    if (so && so.start >= g.start && so.start <= g.end) {
+    var og = null;
+    if (so) (board.groups || []).forEach(function (x) { if (x.g === so.g) og = x; });
+    if (so && og && og.free > 0 && so.start >= og.start && so.start <= og.end) {
+      g = og; free = unitCount(og.free);
       var bx = el('div', 'suggest');
       bx.appendChild(panelHead(T.nextPage, ICON_NEXT));
       bx.appendChild(el('div', 'cuz', unitLabel(so.start, so.start)));
       var rf = refLabel(so.start, so.start);
       if (rf) bx.appendChild(el('div', 'ref', rf));
-      bx.appendChild(el('div', 'sub', sg.closes
+      // Yarım cüzde "bitmesine N kaldı", hiç dokunulmamışta "N müsait".
+      bx.appendChild(el('div', 'sub', g.free < g.total
         ? fmt(T.inC,   { c: groupLabel(g), p: free })
         : fmt(T.freeC, { c: groupLabel(g), p: free })));
       var tb = el('button', 'primary', T.takePage);
@@ -1268,7 +1304,7 @@ window.MHOrtakHatim = (function () {
     call('offer', { type: HATIM_TYPE, group: g }).then(function (r) {
       busy = false;
       if (r.status === 200 && r.body.ok && r.body.offer) {
-        offer = r.body.offer; chosenLen = null; renderConfirm();
+        offer = r.body.offer; offer.g = g; chosenLen = null; renderConfirm();
         return;
       }
       var m = errText(r.body && r.body.error);
@@ -1289,6 +1325,7 @@ window.MHOrtakHatim = (function () {
         if (r.status === 200 && r.body.ok) { renderDone(r.body.claim); lastFetch = Date.now(); schedule(POLL_MS); loadBoard().catch(function () {}); return; }
         var code = r.body && r.body.error;
         var m = errText(code);
+        if (code === 'block_taken' && offer && offer.g) { reofferAfterTaken(); return; }
         if (m[1]) { boardWithNotice(m[0]); return; }
         // Yoğunluk ya da doğrulama: sunucu hiçbir şey yazmadı. Kişi aynı ekranda
         // kalır, bir dokunuşla yeniden dener; sayfa alınmış GÖSTERİLMEZ.
@@ -1297,6 +1334,30 @@ window.MHOrtakHatim = (function () {
         showAppCta();
       })
       .catch(function () { busy = false; stageMessage(T.error, true); });
+  }
+
+  /**
+   * Seçilen sayfa o arada başkasına gitti: kişiyi tahtaya atmak yerine aynı
+   * ekranda AYNI cüzden yeni bir teklif (tek okuma isteği). Tek sayfa isteyene
+   * yine rastgele bir sayfa, daha fazlasını isteyene koşunun başı. Cüz dolduysa
+   * eskisi gibi tahtaya not ile dönülür.
+   */
+  function reofferAfterTaken() {
+    var len = chosenLen || (offer.end - offer.start + 1), g = offer.g;
+    var lost = unitLabel(offer.start, offer.start + len - 1);
+    forgetSuggest();
+    busy = true;
+    call('offer', { type: HATIM_TYPE, group: g }).then(function (r) {
+      busy = false;
+      if (r.status === 200 && r.body.ok && r.body.offer) {
+        var o = r.body.offer;
+        offer = len === 1 ? randomStart(o, g) : { start: o.start, end: o.end, g: g };
+        chosenLen = Math.min(len, offer.end - offer.start + 1);
+        renderConfirm(fmt(T.takenNext, { u: lost }));
+        return;
+      }
+      boardWithNotice(T.taken);
+    }, function () { busy = false; boardWithNotice(T.taken); });
   }
 
   function confirmClaim(id) {
