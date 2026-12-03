@@ -61,11 +61,11 @@ window.MHOrtakHatim = (function () {
       avail:'Available', all:'All', full:'Full',
       mapHead:'Juz map', joinCta:'Join the shared reading',
       pagesRange:'Pages {a}-{b}', goesOn:'Reading continues with {c}, pages {a}-{b}.',
-      pageCount:'{p} pages',
+      pageCount:'{p} pages', pageOne:'Page {p}', pageCountOne:'1 page',
       confirmQ:'Do you confirm that you will read this portion?',
       confirm:'I confirm, I will take it', cancel:'Cancel',
       entrustedU:'{u} are entrusted to you.',
-      mayAccept:'May Allah accept it.',
+      mayAccept:'May Allah accept it.', readNow:'Read now', readIt:'Read',
       another:'Would you like to take another portion?', takeAnother:'Take another portion',
       none:'There is no portion available right now.', closed:'This khatm is closed for now.',
       quota:'You have reached your open portions. Mark them as finished to take more.',
@@ -95,11 +95,11 @@ window.MHOrtakHatim = (function () {
       avail:'Müsait', all:'Tümü', full:'Dolu',
       mapHead:'Cüz haritası', joinCta:'Ortak okumaya katıl',
       pagesRange:'Sayfa {a}-{b}', goesOn:'Okuma {c} ile sürüyor, sayfa {a}-{b}.',
-      pageCount:'{p} sayfa',
+      pageCount:'{p} sayfa', pageOne:'Sayfa {p}', pageCountOne:'1 sayfa',
       confirmQ:'Bu bölümü okuyacağını onaylıyor musun?',
       confirm:'Onaylıyorum, alıyorum', cancel:'Vazgeç',
       entrustedU:'{u} sana emanet edildi.',
-      mayAccept:'Allah kabul etsin.',
+      mayAccept:'Allah kabul etsin.', readNow:'Şimdi oku', readIt:'Oku',
       another:'Başka bir bölüm almak ister misin?', takeAnother:'Başka bölüm al',
       none:'Şu anda alınabilecek bölüm yok.', closed:'Bu hatim şu an kapalı.',
       quota:'Açık bölüm sınırına ulaştın. Aldıklarını tamamladıkça yenilerini alabilirsin.',
@@ -129,11 +129,11 @@ window.MHOrtakHatim = (function () {
       avail:'Verfügbar', all:'Alle', full:'Vergeben',
       mapHead:'Dschuz-Karte', joinCta:'Beim gemeinsamen Lesen mitmachen',
       pagesRange:'Seite {a}-{b}', goesOn:'Weiter geht es mit {c}, Seiten {a}-{b}.',
-      pageCount:'{p} Seiten',
+      pageCount:'{p} Seiten', pageOne:'Seite {p}', pageCountOne:'1 Seite',
       confirmQ:'Bestätigst du, dass du diesen Abschnitt liest?',
       confirm:'Ich bestätige, ich nehme ihn', cancel:'Abbrechen',
       entrustedU:'{u} ist dir anvertraut.',
-      mayAccept:'Möge Allah es annehmen.',
+      mayAccept:'Möge Allah es annehmen.', readNow:'Jetzt lesen', readIt:'Lesen',
       another:'Möchtest du einen weiteren Abschnitt nehmen?', takeAnother:'Weiteren Abschnitt nehmen',
       none:'Zurzeit ist kein Abschnitt verfügbar.', closed:'Diese Chatma ist derzeit geschlossen.',
       quota:'Du hast dein Limit an offenen Abschnitten erreicht. Markiere sie als gelesen, um weitere zu nehmen.',
@@ -163,11 +163,11 @@ window.MHOrtakHatim = (function () {
       avail:'Disponible', all:'Tout', full:'Prise',
       mapHead:'Carte des juz', joinCta:'Rejoindre la lecture commune',
       pagesRange:'Pages {a}-{b}', goesOn:'La lecture continue avec le juz {n}, pages {a}-{b}.',
-      pageCount:'{p} pages',
+      pageCount:'{p} pages', pageOne:'Page {p}', pageCountOne:'1 page',
       confirmQ:'Confirmes-tu que tu liras cette portion ?',
       confirm:'Je confirme, je la prends', cancel:'Annuler',
       entrustedU:'{u} te sont confiés.',
-      mayAccept:'Qu’Allah l’accepte.',
+      mayAccept:'Qu’Allah l’accepte.', readNow:'Lire maintenant', readIt:'Lire',
       another:'Veux-tu prendre une autre portion ?', takeAnother:'Prendre une autre portion',
       none:'Aucune portion disponible pour le moment.', closed:'Cette khatma est fermée pour le moment.',
       quota:'Tu as atteint ta limite de portions en cours. Marque-les comme terminées pour en prendre d’autres.',
@@ -197,11 +197,11 @@ window.MHOrtakHatim = (function () {
       avail:'المتاح', all:'الكل', full:'مأخوذ',
       mapHead:'خريطة الأجزاء', joinCta:'شارك في القراءة المشتركة',
       pagesRange:'الصفحات \u200E{a}-{b}', goesOn:'تتواصل القراءة مع {c}، الصفحات \u200E{a}-{b}.',
-      pageCount:'{p} صفحة',
+      pageCount:'{p} صفحة', pageOne:'الصفحة \u200E{p}', pageCountOne:'صفحة واحدة',
       confirmQ:'هل تؤكد أنك ستقرأ هذا النصيب؟',
       confirm:'أؤكد، سآخذه', cancel:'إلغاء',
       entrustedU:'{u} أمانة لديك.',
-      mayAccept:'تقبّل الله.',
+      mayAccept:'تقبّل الله.', readNow:'اقرأ الآن', readIt:'اقرأ',
       another:'هل تريد أخذ نصيب آخر؟', takeAnother:'خذ نصيبًا آخر',
       none:'لا يوجد نصيب متاح الآن.', closed:'هذه الختمة مغلقة حاليًا.',
       quota:'بلغت حدّ أنصبتك المفتوحة. أتمّها لتأخذ المزيد.',
@@ -394,8 +394,9 @@ window.MHOrtakHatim = (function () {
     // U+2192 bidi tarafından aynalanmaz; Arapçada '←' kullanılır.
     return left + ' ' + T.arrow + ' ' + right;
   }
-  function unitLabel(a, b) { return fmt(T.pagesRange, { a:a, b:b }); }
-  function unitCount(n)     { return fmt(T.pageCount,  { p:n }); }
+  // Tek sayfa aralik gibi yazilmaz ("Sayfa 41-41", "1 pages"); 3 Ara 2026, tek sayfa alinabilir oldu.
+  function unitLabel(a, b) { return a === b ? fmt(T.pageOne, { p:a }) : fmt(T.pagesRange, { a:a, b:b }); }
+  function unitCount(n)     { return n === 1 ? T.pageCountOne : fmt(T.pageCount,  { p:n }); }
 
   // ── Sunucu ────────────────────────────────────────────────────────────────
   // ⚠️ halka.html'den fark: burada `web_token` YOK. Kaynağı `type` seçer.
@@ -485,6 +486,52 @@ window.MHOrtakHatim = (function () {
   function hideAppCta() {
     if (!CHROME) return;
     ['appCta', 'appStores'].forEach(function (id) { var x = $(id); if (x) x.classList.add('hidden'); });
+  }
+
+  // ── Okuyucu (3 Ara 2026) ──────────────────────────────────────────────────
+  // Misafir aldığı sayfaları burada okur (js/mushaf-okuma.js; halka.html'deki
+  // okuyucunun taşınmış hâli). Dosya YALNIZ gerekince yüklenir: ana sayfa kartı
+  // ve okumayan ziyaretçi onu hiç indirmez. "Tamamladım" okuyucunun sonunda da
+  // var ama aynı confirmClaim'i çağırır; açmak ya da kaydırmak hiçbir şeyi
+  // tamamlamaz. Yalnız Kur'an (sitede tek tür bu).
+  var ICON_BOOK = 'M12 6.5S9.5 4.5 5 4.5v13c4.5 0 7 2 7 2s2.5-2 7-2v-13c-4.5 0-7 2-7 2zM12 6.5v13';
+  var readerP = null;
+  function loadReader() {
+    if (window.MHMushafOkuma) return Promise.resolve();
+    if (!readerP) readerP = new Promise(function (ok, no) {
+      var sc = document.createElement('script');
+      sc.src = '/js/mushaf-okuma.js'; sc.async = true;
+      sc.onload = function () { if (window.MHMushafOkuma) ok(); else { readerP = null; no(); } };
+      sc.onerror = function () { readerP = null; no(); };
+      document.head.appendChild(sc);
+    });
+    return readerP;
+  }
+  /** u: { start, end, id, confirmed } */
+  function openReader(u, btn) {
+    loadReader().then(function () {
+      window.MHMushafOkuma.open({
+        start: u.start, end: u.end, lang: lang,
+        title: unitLabel(u.start, u.end), sub: refLabel(u.start, u.end),
+        confirmed: !!u.confirmed, finishLabel: T.markDone, doneLabel: T.doneMark, loading: T.loading,
+        surahName: surahName, returnFocus: btn,
+        appHref: /Android/i.test(navigator.userAgent || '') ? STORE_PLAY : STORE_IOS,
+        onFinish: (u.confirmed || !u.id) ? null : function () { confirmClaim(u.id); }
+      });
+    }).catch(function () {
+      var sp = btn && btn.querySelector('span');
+      if (!sp) return;
+      var was = sp.textContent; sp.textContent = T.error;
+      setTimeout(function () { sp.textContent = was; }, 3500);
+    });
+  }
+  function readButton(u, primary) {
+    var b = el('button', primary ? 'primary readbtn' : 'readbtn');
+    b.type = 'button';
+    b.appendChild(icon(ICON_BOOK));
+    b.appendChild(el('span', null, primary ? T.readNow : T.readIt));
+    b.onclick = function () { openReader(u, b); };
+    return b;
   }
 
   // ── Ortak parçalar ────────────────────────────────────────────────────────
@@ -581,6 +628,7 @@ window.MHOrtakHatim = (function () {
       row.appendChild(el('div', 'p', unitLabel(m.start, m.end)));
       var r = refLabel(m.start, m.end);
       if (r) row.appendChild(el('div', 'r', '(' + r + ')'));
+      row.appendChild(readButton({ start: m.start, end: m.end, id: m.id, confirmed: m.status === 'confirmed' }, false));
 
       if (m.status === 'confirmed') {
         row.appendChild(el('div', 'tick', '✓ ' + T.doneMark));
@@ -934,13 +982,16 @@ window.MHOrtakHatim = (function () {
   }
 
   /**
-   * Miktar seçenekleri: 5'in katları + azami miktarın kendisi.
+   * Miktar seçenekleri: 1, 2, 5, 10 + azami miktarın kendisi.
    * ⚠️ Bu "aralık seçtirmek" DEĞİL: kişi hangi sayfaları değil NE KADAR
    * okuyacağını seçiyor, başlangıç yine sunucunun verdiği yer.
+   * 3 Ara 2026 (kullanıcı): tek sayfa da alınabilsin; eskiden en az 5'ti ve
+   * varsayılan bölümün tamamıydı. Sunucu 1 birimlik aralığı zaten kabul ediyor
+   * (web_global_commit: p_start <= p_end). Varsayılan en küçük seçenek.
    */
   function amountChoices(max) {
     var out = [];
-    for (var n = 5; n < max; n += 5) out.push(n);
+    [1, 2, 5, 10].forEach(function (n) { if (n < max) out.push(n); });
     out.push(max);
     return out;
   }
@@ -951,7 +1002,8 @@ window.MHOrtakHatim = (function () {
     var host = stageEl; clearStage();
     var st = el('div', 'narrow'); host.appendChild(st);
     var maxLen = offer.end - offer.start + 1;
-    if (chosenLen == null || chosenLen > maxLen) chosenLen = maxLen;
+    var opts = amountChoices(maxLen);
+    if (chosenLen == null || chosenLen > maxLen) chosenLen = opts[0];
     var endU = offer.start + chosenLen - 1;
 
     var box = el('div', 'block');
@@ -961,7 +1013,6 @@ window.MHOrtakHatim = (function () {
     box.appendChild(el('div', 'count', unitCount(chosenLen)));
     st.appendChild(box);
 
-    var opts = amountChoices(maxLen);
     if (opts.length > 1) {
       var amt = el('div', 'amt');
       amt.appendChild(el('div', 'lbl', T.amountLbl));
@@ -994,10 +1045,15 @@ window.MHOrtakHatim = (function () {
     var r = refLabel(claim.start, claim.end);
     if (r) st.appendChild(el('div', 'ref', '(' + r + ')'));
     st.appendChild(el('div', 'msg', T.mayAccept));
+    // Asıl adım okumak (3 Ara 2026): "Şimdi oku" birincil, "Başka bölüm al" ikincil.
+    // X gibi uygulama içi tarayıcılar kapanınca misafir jetonu kaybolabilir;
+    // okumayı aynı oturumda bitirebilmek bu yüzden de önemli.
+    st.appendChild(readButton({ start: claim.start, end: claim.end, id: claim.claim_id }, true));
+    loadReader().catch(function () {});
 
     if ((claim.quota_max - claim.quota_used) > 0) {
       st.appendChild(el('div', 'msg', T.another));
-      var b = el('button', 'primary', T.takeAnother);
+      var b = el('button', 'ghost', T.takeAnother);
       b.onclick = function () { goBoard(); };
       st.appendChild(b);
     }
