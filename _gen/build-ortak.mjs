@@ -171,13 +171,13 @@ ${hreflang}
 <meta property="og:url" content="${url}">
 <meta property="og:locale" content="${OG_LOCALE[dil]}">
 ${DILLER.filter((d) => d !== dil).map((d) => `<meta property="og:locale:alternate" content="${OG_LOCALE[d]}">`).join("\n")}
-<meta property="og:image" content="${SITE}/og-cover-${dil}.jpg">
+<meta property="og:image" content="${SITE}/og-ortak-okuma-${dil}.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${kacir(title)}">
 <meta name="twitter:description" content="${kacir(desc)}">
-<meta name="twitter:image" content="${SITE}/og-cover-${dil}.jpg">
+<meta name="twitter:image" content="${SITE}/og-ortak-okuma-${dil}.jpg">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 ${yaziTipleri(dil)}
@@ -361,7 +361,7 @@ ${CERCEVE}
 <meta property="og:title" content="${kacir(OZEL.title.en)}">
 <meta property="og:description" content="${kacir(OZEL.desc.en)}">
 <meta property="og:url" content="${tamAdres(hedef)}">
-<meta property="og:image" content="${SITE}/og-cover-en.jpg">
+<meta property="og:image" content="${SITE}/og-ortak-okuma-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -388,6 +388,8 @@ ${CERCEVE}
  * sayfayi gorsun; dil menusu sayfada var. Kart gorseli og-ortak-okuma-tr.jpg (sayfaya ozel,
  * genel kapak degil). Sorgu dizesi ve # korunur. noindex: icerik dil sayfasinda.
  */
+// Paylasim kartlari (og-ortak-okuma-{dil}.jpg) _gen/og-ortak-okuma.mjs ile uretilir (3 Ara 2026);
+// dil sayfalari, iki eski kabuk (Ingilizce kart) ve /oku bunlari kullanir. Genel kapak og-cover-*.jpg degil.
 const KISA_TR = {
   title: "Ortak Okuma: dünyayla aynı hatimde buluş",
   desc: "Süren ortak hatimden tek bir sayfa al, tarayıcında hemen oku.",

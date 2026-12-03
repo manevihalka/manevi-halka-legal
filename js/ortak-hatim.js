@@ -38,12 +38,22 @@ window.MHOrtakHatim = (function () {
   // başına hiçbir şeye erişim vermez — misafir RPC'lerinin hepsi anon'a kapalı.
   var SUPA_ANON = 'sb_publishable_RsHHr49q-XcPki42KsXEjA_kBUOGupH';
   var FN = SUPA_URL + '/functions/v1/guest-global';
-  var POLL_MS = 20000;
-  // ⚠️ ZORUNLU FREN. Yayın kanalının adı sabit ve tahmin edilebilir; sahte
-  // sinyal basan biri bütün istemcilere sınırsız okuma yaptırabilir. İki
-  // tazeleme arasında en az bu kadar süre olur ve sayfa arka plandayken hiç
-  // tazelenmez. (docs/WEB_KURESEL_OKUMA.md §9 — kaldırma.)
-  var RT_WINDOW = 2000;
+  // ── İstek bütçesi (3 Ara 2026) ───────────────────────────────────────────
+  // Sunucu (_shared/webGuestGate.ts) IP başına 60 sn'de 30 istek tanıyor ve
+  // OKUMALAR da bu sayaçtan düşüyor; mobil operatörlerde çok kişi aynı IP'yi
+  // paylaşıyor. Eskiden bir sekme 20 sn'de bir iki istek (dakikada 6) atıyor,
+  // canlı sinyalle 2 sn'de bir tazelenebiliyordu: yoğun anda TEK sekme sınırı
+  // aşardı. Şimdi bir sekme:
+  //  · açılışta: board + dhikr_list (+ Hatim sekmesinde offer) = 2-3 istek
+  //  · sürekli: yalnız AÇIK sekmenin verisi, 60 sn'de bir = dakikada 1 istek
+  //  · canlı sinyal gelirse en erken son tazelemeden 30 sn sonra = dakikada en çok 2
+  //  · 5 dk dokunulmazsa yoklama da sinyal de DURUR; dokununca ya da sekmeye
+  //    dönünce veri bayatsa hemen tazelenir
+  //  · arka plan tazelemesi düşerse (429 dahil) son bilinen hâl ekranda kalır,
+  //    hata GÖSTERİLMEZ, bekleme ikiye katlanır (en çok 10 dk)
+  // ⚠️ MIN_GAP aynı zamanda sahte sinyal frenidir: yayın kanalının adı sabit ve
+  // tahmin edilebilir (docs/WEB_KURESEL_OKUMA.md §9). Kaldırma, küçültme.
+  var POLL_MS = 60000, MIN_GAP = 30000, IDLE_MS = 5 * 60000, MAX_BACKOFF = 10 * 60000;
 
   // ── Diller. Taban İNGİLİZCE (Kural 9 ilkesi). ─────────────────────────────
   // ⚠️ "Allah" beş dilde de AYNEN kullanılır (uygulamayla tutarlı).
@@ -74,7 +84,7 @@ window.MHOrtakHatim = (function () {
       amountLbl:'How much will you read?',
       myLbl:'Your portions', markDone:'I finished it', dropIt:'Remove', sure:'Sure?',
       doneMark:'Finished', pastCycle:'From an earlier khatm',
-      gone:'This is not available right now.', slow:'Too many attempts. Please wait a moment and try again.', verify:'The security check could not be completed. Wait a moment and try again.',
+      gone:'This is not available right now.', slow:'Too many attempts. Please wait a moment and try again.', busyNow:'It is busy right now. Please try again in a moment.', busyLoad:'It is busy right now. The page will refresh by itself in a moment.', verify:'The security check could not be completed. Wait a moment and try again.',
       error:'Something went wrong. Please try again.',
       getApp:'Get the app', until:'Until {d}',
       keepLink:'Save this link to return to your portions later.', copy:'Copy link', copied:'Copied',
@@ -109,7 +119,7 @@ window.MHOrtakHatim = (function () {
       amountLbl:'Ne kadar okuyacaksın?',
       myLbl:'Aldığın bölümler', markDone:'Tamamladım', dropIt:'Kaldır', sure:'Emin misin?',
       doneMark:'Tamamlandı', pastCycle:'Önceki hatimden',
-      gone:'Bu şu anda mevcut değil.', slow:'Çok fazla deneme oldu. Biraz bekleyip tekrar dene.', verify:'Güvenlik doğrulaması tamamlanamadı. Biraz bekleyip tekrar dener misin?',
+      gone:'Bu şu anda mevcut değil.', slow:'Çok fazla deneme oldu. Biraz bekleyip tekrar dene.', busyNow:'Şu an yoğunluk var. Biraz sonra yeniden dene.', busyLoad:'Şu an yoğunluk var. Sayfa birazdan kendiliğinden yenilenecek.', verify:'Güvenlik doğrulaması tamamlanamadı. Biraz bekleyip tekrar dener misin?',
       error:'Bir şeyler ters gitti. Tekrar dener misin?',
       getApp:'Uygulamayı indir', until:'{d} tarihine kadar',
       keepLink:'Bölümlerine sonra dönmek için bu bağlantıyı kaydet.', copy:'Bağlantıyı kopyala', copied:'Kopyalandı',
@@ -144,7 +154,7 @@ window.MHOrtakHatim = (function () {
       amountLbl:'Wie viel wirst du lesen?',
       myLbl:'Deine Abschnitte', markDone:'Ich habe ihn gelesen', dropIt:'Entfernen', sure:'Sicher?',
       doneMark:'Gelesen', pastCycle:'Aus einer früheren Chatma',
-      gone:'Das ist zurzeit nicht verfügbar.', slow:'Zu viele Versuche. Warte kurz und versuche es erneut.', verify:'Die Sicherheitsprüfung konnte nicht abgeschlossen werden. Warte kurz und versuche es erneut.',
+      gone:'Das ist zurzeit nicht verfügbar.', slow:'Zu viele Versuche. Warte kurz und versuche es erneut.', busyNow:'Gerade ist viel los. Versuche es gleich noch einmal.', busyLoad:'Gerade ist viel los. Die Seite lädt gleich von selbst neu.', verify:'Die Sicherheitsprüfung konnte nicht abgeschlossen werden. Warte kurz und versuche es erneut.',
       error:'Etwas ist schiefgelaufen. Bitte versuche es erneut.',
       getApp:'App installieren', until:'Bis {d}',
       keepLink:'Speichere diesen Link, um später zu deinen Abschnitten zurückzukehren.', copy:'Link kopieren', copied:'Kopiert',
@@ -179,7 +189,7 @@ window.MHOrtakHatim = (function () {
       amountLbl:'Combien vas-tu lire ?',
       myLbl:'Tes portions', markDone:'Je l’ai terminée', dropIt:'Retirer', sure:'Sûr ?',
       doneMark:'Terminée', pastCycle:'D’une khatma précédente',
-      gone:'Ceci n’est pas disponible pour le moment.', slow:'Trop de tentatives. Patiente un instant et réessaie.', verify:'La vérification de sécurité n’a pas pu aboutir. Patiente un instant et réessaie.',
+      gone:'Ceci n’est pas disponible pour le moment.', slow:'Trop de tentatives. Patiente un instant et réessaie.', busyNow:'Il y a beaucoup de monde en ce moment. Réessaie dans un instant.', busyLoad:'Il y a beaucoup de monde en ce moment. La page se mettra à jour d’elle-même dans un instant.', verify:'La vérification de sécurité n’a pas pu aboutir. Patiente un instant et réessaie.',
       error:'Une erreur est survenue. Réessaie.',
       getApp:'Installer l’application', until:'Jusqu’au {d}',
       keepLink:'Enregistre ce lien pour revenir à tes portions plus tard.', copy:'Copier le lien', copied:'Copié',
@@ -214,7 +224,7 @@ window.MHOrtakHatim = (function () {
       amountLbl:'كم ستقرأ؟',
       myLbl:'أنصبتك', markDone:'أتممته', dropIt:'إزالة', sure:'متأكد؟',
       doneMark:'تم', pastCycle:'من ختمة سابقة',
-      gone:'غير متاح حاليًا.', slow:'محاولات كثيرة. انتظر قليلًا ثم أعد المحاولة.', verify:'تعذّر إكمال التحقق الأمني. انتظر قليلًا ثم حاول مرة أخرى.',
+      gone:'غير متاح حاليًا.', slow:'محاولات كثيرة. انتظر قليلًا ثم أعد المحاولة.', busyNow:'هناك ازدحام الآن. أعد المحاولة بعد قليل.', busyLoad:'هناك ازدحام الآن. ستتحدّث الصفحة تلقائيًا بعد قليل.', verify:'تعذّر إكمال التحقق الأمني. انتظر قليلًا ثم حاول مرة أخرى.',
       error:'حدث خطأ ما. حاول مرة أخرى.',
       getApp:'ثبّت التطبيق', until:'حتى {d}',
       keepLink:'احفظ هذا الرابط للعودة إلى أنصبتك لاحقًا.', copy:'انسخ الرابط', copied:'تم النسخ',
@@ -447,10 +457,14 @@ window.MHOrtakHatim = (function () {
     if (code === 'closed')        return [T.closed, false];
     if (code === 'not_found')     return [T.gone, false];
     if (code === 'claim_gone')    return [T.gone, true];
-    if (code === 'rate_limited')  return [T.slow, false];
+    // 429 çoğu zaman kişinin suçu değil: aynı IP'yi paylaşan başkaları da sayılıyor.
+    if (code === 'rate_limited')  return [T.busyNow, false];
     if (code === 'verification_failed') return [T.verify, false];
     return [T.error, false];
   }
+
+  /** Sunucunun hiçbir şey yazmadan geri çevirdiği, az sonra geçecek hâller. */
+  function transient(code) { return code === 'rate_limited' || code === 'verification_failed'; }
 
   /** İlk çizimde HTML iskeletinin yer tutma sınıfı kalkar (bkz. mount). */
   function clearStage() {
@@ -910,7 +924,10 @@ window.MHOrtakHatim = (function () {
         // ⚠️ URL'i yalnız kendi sayfasında yaz; ana sayfa kartı sekmesiz.
         if (CHROME) { try { history.replaceState(null, '', location.pathname + '?t=' + tab); } catch (e) {} }
         // ⛔ goBoard() ÇAĞIRMA: o ağa çıkar. Veri zaten bellekte.
+        if (!haveData()) { stageMessage(T.loading); refresh(); return; }
         swapStage(renderAnyBoard);
+        // Yalnız açık sekme yoklanıyor: bu sekmenin verisi bayatsa arkadan tek istek.
+        if (Date.now() - dataAt[tab] > POLL_MS && !failDelay) refresh();
       };
       w.appendChild(b);
     });
@@ -976,7 +993,7 @@ window.MHOrtakHatim = (function () {
     send.onclick = onContribute;
     st.appendChild(send);
     var no = el('button', 'ghost', T.cancel);
-    no.onclick = function () { zItem = null; goBoard(); };
+    no.onclick = function () { backToBoard(); };
     st.appendChild(no);
   }
 
@@ -1057,11 +1074,13 @@ window.MHOrtakHatim = (function () {
     return out;
   }
 
-  function renderConfirm() {
+  // note: geçici bir hata (yoğunluk, doğrulama) onay ekranında, seçimle birlikte gösterilir.
+  function renderConfirm(note) {
     mode = 'confirm';
     hideAppCta();
     var host = stageEl; clearStage();
     var st = el('div', 'narrow'); host.appendChild(st);
+    if (note) { var nn = el('div', 'msg notice', note); nn.setAttribute('role', 'status'); st.appendChild(nn); }
     var maxLen = offer.end - offer.start + 1;
     var opts = amountChoices(maxLen);
     if (chosenLen == null || chosenLen > maxLen) chosenLen = opts[0];
@@ -1093,7 +1112,7 @@ window.MHOrtakHatim = (function () {
 
     st.appendChild(el('div', 'msg', T.confirmQ));
     var yes = el('button', 'primary', T.confirm); yes.onclick = onConfirm;
-    var no = el('button', 'ghost', T.cancel); no.onclick = function () { goBoard(); };
+    var no = el('button', 'ghost', T.cancel); no.onclick = function () { backToBoard(); };
     st.appendChild(yes); st.appendChild(no);
   }
 
@@ -1190,18 +1209,39 @@ window.MHOrtakHatim = (function () {
       call('dhikr_list', {})
     ]).then(function (rs) {
       var b = rs[0], d = rs[1];
-      if (b.status !== 200 || !b.body.ok) {
-        var m = errText(b.body && b.body.error);
-        var e = new Error('load'); e.userText = m[0]; throw e;
-      }
+      if (b.status !== 200 || !b.body.ok) throw loadErr(b);
       board = b.body.board;
-      dhikr = (d.status === 200 && d.body && d.body.ok) ? d.body.dhikr : { items: [] };
+      dhikr = (d.status === 200 && d.body && d.body.ok) ? d.body.dhikr : (dhikr || { items: [] });
+      dataAt.hatim = Date.now();
+      if (d.status === 200 && d.body && d.body.ok) dataAt.zikir = dataAt.hatim;
       // Hatim sekmesindeyken öneri kartının sayfası ilk çizimden ÖNCE gelsin
       // (paylaşılan ?t=hatim bağlantısında kart "1. Cüz"den "Sayfa 21"e atlamasın).
       if (tab !== 'hatim') return board;
       return prefetchSuggest(board).then(function () { return board; });
     });
   }
+
+  function loadErr(r) {
+    var code = r && r.body && r.body.error;
+    var e = new Error('load'); e.userText = errText(code)[0]; e.code = code; return e;
+  }
+
+  /** Arka plan tazelemesi: YALNIZ açık sekmenin verisi, tek istek (İstek bütçesi). */
+  function loadActive() {
+    if (tab === 'zikir') {
+      return call('dhikr_list', {}).then(function (d) {
+        if (d.status !== 200 || !d.body || !d.body.ok) throw loadErr(d);
+        dhikr = d.body.dhikr; dataAt.zikir = Date.now();
+      });
+    }
+    return call('board', { type: HATIM_TYPE }).then(function (b) {
+      if (b.status !== 200 || !b.body || !b.body.ok) throw loadErr(b);
+      board = b.body.board; dataAt.hatim = Date.now();
+      return prefetchSuggest(board);
+    });
+  }
+  var dataAt = { hatim: 0, zikir: 0 };
+  function haveData(t) { return (t || tab) === 'zikir' ? !!dhikr : !!board; }
 
   function renderAnyBoard() {
     return tab === 'zikir' ? renderZikirTab() : renderBoard();
@@ -1246,9 +1286,13 @@ window.MHOrtakHatim = (function () {
     call('commit', { type: HATIM_TYPE, start: offer.start, end: endU, locale: lang })
       .then(function (r) {
         busy = false;
-        if (r.status === 200 && r.body.ok) { renderDone(r.body.claim); loadBoard(); return; }
-        var m = errText(r.body && r.body.error);
+        if (r.status === 200 && r.body.ok) { renderDone(r.body.claim); lastFetch = Date.now(); schedule(POLL_MS); loadBoard().catch(function () {}); return; }
+        var code = r.body && r.body.error;
+        var m = errText(code);
         if (m[1]) { boardWithNotice(m[0]); return; }
+        // Yoğunluk ya da doğrulama: sunucu hiçbir şey yazmadı. Kişi aynı ekranda
+        // kalır, bir dokunuşla yeniden dener; sayfa alınmış GÖSTERİLMEZ.
+        if (transient(code)) { renderConfirm(m[0]); return; }
         stageMessage(m[0], m[0] === T.error);
         showAppCta();
       })
@@ -1257,22 +1301,31 @@ window.MHOrtakHatim = (function () {
 
   function confirmClaim(id) {
     if (busy) return;
-    busy = true;
+    busy = true; notice = null;
     call('confirm', { claim_id: id }).then(function (r) {
       busy = false;
-      if (r.status === 200 && r.body.ok) { goBoard(); return; }
-      var m = errText(r.body && r.body.error);
+      if (r.status === 200 && r.body.ok) {
+        // Tazeleme yoğunlukta düşerse de satır doğru görünsün.
+        ((board && board.mine) || []).forEach(function (m) { if (m.id === id) m.status = 'confirmed'; });
+        goBoard(); return;
+      }
+      var code = r.body && r.body.error, m = errText(code);
+      if (transient(code) && haveData()) { notice = m[0]; mode = 'board'; renderAnyBoard(); return; }
       stageMessage(m[0], m[0] === T.error);
     }).catch(function () { busy = false; stageMessage(T.error, true); });
   }
 
   function dropClaim(id) {
     if (busy) return;
-    busy = true;
+    busy = true; notice = null;
     call('drop', { claim_id: id }).then(function (r) {
       busy = false;
-      if (r.status === 200 && r.body.ok) { goBoard(); return; }
-      var m = errText(r.body && r.body.error);
+      if (r.status === 200 && r.body.ok) {
+        if (board && board.mine) board.mine = board.mine.filter(function (m) { return m.id !== id; });
+        goBoard(); return;
+      }
+      var code = r.body && r.body.error, m = errText(code);
+      if (transient(code) && haveData()) { notice = m[0]; mode = 'board'; renderAnyBoard(); return; }
       stageMessage(m[0], m[0] === T.error);
     }).catch(function () { busy = false; stageMessage(T.error, true); });
   }
@@ -1286,18 +1339,73 @@ window.MHOrtakHatim = (function () {
    * mod hâlâ 'confirm' olduğu için erken dönüyordu.
    */
   function refresh() {
-    if (mode === 'confirm' || mode === 'count') return Promise.resolve();
-    if (mode === 'done') return loadBoard().catch(function () {});
-    return loadBoard().then(renderAnyBoard).catch(function (e) {
-      stageMessage((e && e.userText) || T.error, !e || !e.userText);
-      showAppCta();
+    lastFetch = Date.now();
+    return loadActive().then(function () {
+      failDelay = 0;
+      // Onay, sayaç ve teşekkür ekranında kişinin önünden ekran çekilmez.
+      if (mode === 'board' || mode === 'message') renderAnyBoard();
+      schedule(POLL_MS);
+    }, function () {
+      // Son bilinen hâl ekranda KALIR; yoğunluk (429) ya da ağ kopması hata
+      // olarak gösterilmez. Hiç veri yoksa sakin bir not, sayfa kendisi dener.
+      failDelay = failDelay ? Math.min(failDelay * 2, MAX_BACKOFF) : POLL_MS * 2;
+      if (mode === 'message' && !haveData()) stageMessage(T.busyLoad, false);
+      schedule(failDelay);
     });
+  }
+
+  // ── Yoklama zamanlayıcısı (İstek bütçesi) ────────────────────────────────
+  var pollTimer = null, pollAt = 0, lastFetch = 0, failDelay = 0;
+  var lastAct = Date.now(), idle = false;
+  function schedule(ms) {
+    if (!CHROME) return;
+    clearTimeout(pollTimer);
+    pollAt = Date.now() + Math.max(0, ms);
+    pollTimer = setTimeout(tick, Math.max(0, ms));
+  }
+  function tick() {
+    pollTimer = null; pollAt = 0;
+    if (document.hidden) return;                                // dönünce kurulur
+    if (Date.now() - lastAct > IDLE_MS) { idle = true; return; } // dokununca kurulur
+    if (busy || mode === 'confirm' || mode === 'count') { schedule(POLL_MS); return; }
+    refresh();
+  }
+  /** Dokunma ya da sekmeye dönüş: veri bayatsa hemen, değilse vaktinde tazele. */
+  function resume() {
+    lastAct = Date.now();
+    if (!idle && pollTimer) return;
+    idle = false;
+    if (failDelay) { if (!pollTimer) schedule(failDelay); return; }
+    if (!pollTimer) schedule(Math.max(0, lastFetch + POLL_MS - Date.now()));
+  }
+  function startPolling() {
+    if (!CHROME) return;
+    var opt = { passive: true, capture: true };
+    ['pointerdown', 'keydown', 'touchstart', 'wheel', 'scroll'].forEach(function (ev) {
+      document.addEventListener(ev, function () { if (idle || !pollTimer) resume(); else lastAct = Date.now(); }, opt);
+    });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) resume(); });
+  }
+
+  /** Kullanıcı vazgeçti: veri tazeyse ağa çıkmadan tahtaya dön. */
+  function backToBoard() {
+    offer = null; chosenLen = null; zItem = null; mode = 'board';
+    if (haveData('hatim') && haveData('zikir') && Date.now() - lastFetch < POLL_MS) {
+      swapStage(renderAnyBoard); return;
+    }
+    goBoard();
   }
 
   /** KULLANICI isteğiyle seçim ekranına dön. Modu zorlar, bu yüzden çalışır. */
   function goBoard() {
     offer = null; chosenLen = null; mode = 'board';
-    return loadBoard().then(renderAnyBoard).catch(function (e) {
+    lastFetch = Date.now();
+    return loadBoard().then(function () {
+      failDelay = 0; renderAnyBoard(); schedule(POLL_MS);
+    }, function (e) {
+      // Yazma zaten oldu, yalnız tazeleme düştü: son bilinen hâl SESSİZCE çizilir
+      // (onay ve kaldırma satırı yerelde düzeltildi), bir sonraki tur tamamlar.
+      if (haveData('hatim') && haveData('zikir')) { renderAnyBoard(); schedule(POLL_MS); return; }
       stageMessage((e && e.userText) || T.error, !e || !e.userText);
       showAppCta();
     });
@@ -1307,20 +1415,13 @@ window.MHOrtakHatim = (function () {
   // ⚠️ Gelen mesajın İÇERİĞİ OKUNMAZ. Kanal public ve adı TAHMİN EDİLEBİLİR
   // (halka.html'de konu event UUID'siydi, burada sabit) → herkes sahte sinyal
   // basabilir. Sinyal yalnız "şimdi tazele" demektir.
-  var rtTimer = null, rtLast = 0;
-
   function onSignal() {
-    if (busy) return;
-    // Sayfa arka plandaysa hiç tazeleme: sahte sinyal seli görünmeyen bir
-    // sekmeye bedava iş yaptıramasın.
-    if (document.hidden) return;
-    var now = Date.now();
-    if (now - rtLast >= RT_WINDOW) { rtLast = now; refresh(); return; }
-    if (rtTimer) return;
-    rtTimer = setTimeout(function () {
-      rtTimer = null; rtLast = Date.now();
-      if (!busy && !document.hidden) refresh();
-    }, RT_WINDOW - (now - rtLast));
+    // Arka planda, boşta ya da geri çekilirken sinyal YOK SAYILIR: sahte sinyal
+    // seli görünmeyen ya da kimsenin bakmadığı sekmeye iş yaptıramasın.
+    if (busy || document.hidden || idle || failDelay) return;
+    var due = Math.max(Date.now(), lastFetch + MIN_GAP);
+    if (pollTimer && pollAt <= due) return; // daha erken bir tur zaten kurulu
+    schedule(due - Date.now());
   }
 
   // Supabase istemcisi YALNIZ canlı senkron için ve KENDİ SUNUCUMUZDAN (CDN
@@ -1463,16 +1564,20 @@ window.MHOrtakHatim = (function () {
     .then(function (j) { REFS = j.refs; NAMES = j.names; })
     .catch(function () { /* sûre adı gösterilemezse sayfa yine çalışır */ });
 
+  lastFetch = Date.now();
   Promise.all([loadBoard(), refsP])
-    .then(function () { renderAnyBoard(); }, function (e) {
-      stageMessage((e && e.userText) || T.error, !e || !e.userText);
+    .then(function () { renderAnyBoard(); return true; }, function (e) {
+      var yogun = !e || !e.code || e.code === 'rate_limited';
+      stageMessage(yogun ? T.busyLoad : (e.userText || T.error), !yogun && !e.userText);
       showAppCta();
+      return false;
     })
-    .then(function () {
-      if (CHROME) {
-        startRealtime();
-        setInterval(function () { if (!busy && !document.hidden) refresh(); }, POLL_MS);
-      }
+    .then(function (ok) {
+      if (!CHROME) return;
+      startRealtime();
+      startPolling();
+      // İlk yükleme düştüyse sayfa kendisi yeniden dener (20 sn, sonra katlanarak).
+      if (ok) schedule(POLL_MS); else { failDelay = 20000; schedule(failDelay); }
     });
   }
 
