@@ -19,13 +19,18 @@
   /* Bağlantı sayfası (manevihalka.app/links): uygulama, site ve sosyal hesaplar tek yerde.
      Sosyal medyada ya da mesajla paylaşmak için. /indir'den farkı: kimseyi mağazaya
      OTOMATİK götürmez, her şeyi gösterir. Takip, çerez, üçüncü taraf betik YOK.
-     ?utm_source=... Google Play kurulum kaynağına aktarılır (varsayılan "links"). */
+     ?utm_source=... Google Play kurulum kaynağına aktarılır (varsayılan "links").
+     App Store'a (ct) YALNIZ izin listesindeki sabit kampanya adları geçer; listede olmayan her değer
+     "links" olur, dışarıdan gelen metin olduğu gibi aktarılmaz. Liste uygulama deposundaki
+     store-assets/kampanya-baglantilari.md ile aynı (9 Ara 2026). Kişi adı ya da davet kodu asla girmez. */
   (function () {
     var q = new URLSearchParams(location.search);
     var clean = function (v, d) { return ((v || d) + '').replace(/[^A-Za-z0-9._-]/g, '').slice(0, 40) || d; };
     var src = clean(q.get('utm_source'), 'links');
+    var CT_OK = ['ig_bio', 'ig_story', 'x_bio', 'x_post', 'ig_en_bio', 'x_en_post', 'tefekkur'];
+    var ct = CT_OK.indexOf(src) >= 0 ? src : 'links';
     window.MH_STORE = {
-      ios: 'https://apps.apple.com/app/manevi-halka/id6760654292',
+      ios: 'https://apps.apple.com/app/apple-store/id6760654292?pt=128439834&ct=' + ct + '&mt=8',
       android: 'https://play.google.com/store/apps/details?id=com.emrhnayz.spiritualcircle&referrer=' +
         encodeURIComponent('utm_source=' + src + '&utm_medium=links&utm_campaign=links')
     };
@@ -261,7 +266,7 @@ try{var L=JSON.parse(sessionStorage.getItem("mh-land")||"null");sessionStorage.r
 
   <p class="label" id="lApp">Get the app</p>
   <div class="stores" id="stores">
-    <a class="store" id="iosBtn" href="https://apps.apple.com/app/manevi-halka/id6760654292">
+    <a class="store" id="iosBtn" href="https://apps.apple.com/app/apple-store/id6760654292?pt=128439834&amp;ct=links&amp;mt=8">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.54c-.02-2.28 1.86-3.38 1.95-3.43-1.06-1.56-2.72-1.77-3.31-1.79-1.41-.14-2.75.83-3.47.83-.71 0-1.82-.81-2.99-.79-1.54.02-2.96.89-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.29 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.23-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.43-3.65zM14.79 5.6c.63-.77 1.06-1.83.94-2.9-.91.04-2.01.61-2.67 1.37-.59.67-1.1 1.75-.96 2.78 1.01.08 2.05-.51 2.69-1.25z"/></svg>
       <span><span class="small" data-t="get">Download</span><span class="big">App Store</span></span>
     </a>
