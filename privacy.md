@@ -8,7 +8,7 @@ lang: tr
 # Gizlilik Politikası
 
 **Yürürlük tarihi:** 3 Mayıs 2026<br>
-**Son güncelleme:** 24 Kasım 2026
+**Son güncelleme:** 9 Aralık 2026
 
 Manevi Halka ("Uygulama", "biz", "bize") gizliliğine önem verir. Bu politika,
 Uygulamayı kullanırken hangi bilgileri topladığımızı, nasıl kullandığımızı ve
@@ -562,7 +562,8 @@ yerel veriler cihazında saklanır:
 - Bildirim sayaçları
 - Widget verisi (UserDefaults / SharedPreferences)
 - Kur'an okuyucusunda son okuduğun beş sure (sure, kaldığın sayfa ve okuma zamanı): Kur'an ekranındaki "Son okunanlar" listesi için yalnızca cihazında tutulur; sunucularımıza gönderilmez ve cihazların arasında eşitlenmez
-- Zikir serin, "Her gün çekiyorum" dediğin zikir listelerinin tesbih ipi (listenin hangi günlerde bittiği) ve Ana Sayfa'daki "Bu haftan" özetinin son iki haftalık sayımları (Kur'an sayfası, zikir, tesbihat, ezber günü): yalnızca cihazında tutulur; sunucularımıza gönderilmez ve cihazlarının arasında eşitlenmez. Bu kayıtlar ve son okuduğun sureler hesabından çıktığında silinmez, bu cihazda hesabına bağlı olarak saklanır: aynı hesapla girdiğinde geri gelir, başka bir hesapla girildiğinde görünmez. Hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
+- Zikir serin, "Her gün çekiyorum" dediğin zikir listelerinin tesbih ipi (listenin hangi günlerde bittiği), Ana Sayfa'daki "Bu haftan" özetinin son iki haftalık sayımları (Kur'an sayfası, zikir, tesbihat, ezber günü) ve üç aylarda bu sayımların Recep'in başından Ramazan Bayramı'nın sonuna kadar gün gün kaydı (bir sonraki Recep'e kadar saklanır): yalnızca cihazında tutulur; sunucularımıza gönderilmez ve cihazlarının arasında eşitlenmez. Bu kayıtlar ve son okuduğun sureler hesabından çıktığında silinmez, bu cihazda hesabına bağlı olarak saklanır: aynı hesapla girdiğinde geri gelir, başka bir hesapla girildiğinde görünmez. Hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
+- Üç Aylar ekranında kurduğun ay hedefleri (amel, günlük ya da haftalık miktar, ay toplamı ve bağladığın niyet; kendi hedefinde yazdığın ad ve onu yaptığını işaretlediğin günler), Niyet Bahçendeki niyetlerinin hangi ayda başladığı ve üç aylardaki ay özetleri (o ay kaç gün ve ne kadar yaptığın), ve işaretlediğin hâcet namazları (gün ve rekât sayısı): yalnızca bu cihazında tutulur, her cihazda ayrıdır. Ay hedefleri içinde bulunduğun ve bir önceki hicri yılın üç ayları için, niyetlerine ait kayıtlar niyet bahçende durduğu sürece, hâcet namazı kayıtları son 400 gün için saklanır. Bu kayıtlar hesabından çıktığında da bu cihazda hesabına bağlı olarak saklanır: aynı hesapla girdiğinde geri gelir, başka bir hesapla girildiğinde görünmez. Hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
 - İndirdiğin tilavet dosyaları (çevrimdışı dinleme) ve son dinlenen ayetlerin geçici kopyaları. Kaynağın şartları gereği en fazla 6 gün saklanır ve internete bağlandıkça yenilenir; indirmeleri uygulama içinden silebilirsin
 - Dinleme sahnesi için indirdiğin manzara videoları: yalnızca sen indirmeyi seçtiğinde, Manevi Halka'nın dosya sunucusundan (Supabase, bölüm 4) hesap bilgin gönderilmeden iner. Herkes için aynı olan bu dosyalar kişisel veri taşımaz; cihazında yedeğe girmeyen önbellek klasöründe durur ve yalnızca uygulamanın içinde, ayetlerin arkasında gösterilir. Uygulama içinden silebilirsin, yer daraldığında işletim sistemi de silebilir
 
