@@ -27,20 +27,22 @@
      ?utm_source=... / ?utm_medium=... / ?utm_campaign=... Google Play kurulum kaynağına
      aktarılır, böylece Play Console'da X, QR, tek tek influencer paylaşımları ayrı görünür.
      iPhone'da aynı bilgi App Store kampanya bağlantısına (pt + ct) çevrilir ve App Store
-     Connect → Analiz → Kaynaklar → Kampanyalar'da görünür. ct = kaynak, kampanya verildiyse
-     "kaynak_kampanya" (en çok 40 karakter). IOS_PT boşken iPhone düz mağaza adresine gider.
+     Connect → Analiz → Kaynaklar → Kampanyalar'da görünür. ct yalnız CT_OK listesindeki sabit
+     adlardan biri olur (links.html ile aynı kural), gerisi ct=indir: kişi adı ya da dışarıdan
+     gelen metin mağazaya aktarılmaz. Yeni kampanya adı gerekirse önce listeye eklenir.
      Test için ?stay=1 yönlendirmeyi durdurur. */
   (function () {
-    var IOS_PT = ''; // App Store Connect sağlayıcı jetonu (Analiz → kampanya bağlantısı oluşturucudaki pt=)
+    var IOS_PT = '128439834'; // App Store Connect sağlayıcı numarası (gizli değil, links.html ile aynı)
+    var CT_OK = ['ig_bio', 'ig_story', 'x_bio', 'x_post', 'ig_en_bio', 'x_en_post', 'tefekkur',
+      'instagram', 'facebook', 'youtube', 'tiktok', 'x', 'whatsapp', 'pinterest', 'linkedin', 'meta', 'qr'];
     var q = new URLSearchParams(location.search);
     var clean = function (v, d) { return ((v || d) + '').replace(/[^A-Za-z0-9._-]/g, '').slice(0, 40) || d; };
     var src = clean(q.get('utm_source'), 'manevihalka.app');
     var med = clean(q.get('utm_medium'), 'indir');
     var camp = clean(q.get('utm_campaign'), 'indir');
-    var ct = (camp === 'indir' ? src : src + '_' + camp).slice(0, 40);
+    var ct = CT_OK.indexOf(src) >= 0 ? src : 'indir';
     window.MH_STORE = {
-      ios: 'https://apps.apple.com/app/manevi-halka/id6760654292' +
-        (IOS_PT ? '?pt=' + IOS_PT + '&ct=' + encodeURIComponent(ct) + '&mt=8' : ''),
+      ios: 'https://apps.apple.com/app/apple-store/id6760654292?pt=' + IOS_PT + '&ct=' + ct + '&mt=8',
       android: 'https://play.google.com/store/apps/details?id=com.emrhnayz.spiritualcircle&referrer=' +
         encodeURIComponent('utm_source=' + src + '&utm_medium=' + med + '&utm_campaign=' + camp)
     };
