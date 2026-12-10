@@ -17,14 +17,6 @@
             "comment": "Path-based davet (manevisosyal://join/CODE uyumlu)"
           },
           {
-            "/": "/mektup.html",
-            "comment": "Bayram mektubu (dosta mektup, anahtar # kisminda)"
-          },
-          {
-            "/": "/mektup",
-            "comment": "Bayram mektubu, uzantisiz adres"
-          },
-          {
             "/": "/auth/verify",
             "comment": "Supabase email onayi sonrasi redirect"
           },

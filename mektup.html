@@ -47,7 +47,7 @@
     background: radial-gradient(120% 70% at 50% 0%, var(--night2) 0%, var(--night1) 70%) fixed, var(--night1);
     display: flex; flex-direction: column; align-items: center; padding: 40px 18px 28px; }
   main { width: 100%; max-width: 460px; flex: 1; display: flex; flex-direction: column; align-items: center; }
-  .brand { font-size: 11.5px; color: var(--gold); font-weight: 700; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 34px; opacity: .85; }
+  .brand { font-size: 11.5px; color: var(--gold); font-weight: 700; letter-spacing: .16em; margin-bottom: 34px; opacity: .85; }
   :root[lang="ar"] .brand { letter-spacing: 0; }
   .state { width: 100%; display: none; flex-direction: column; align-items: center; text-align: center; }
   .state.on { display: flex; }
@@ -78,6 +78,12 @@
   .greet { font-family: var(--display); color: var(--gold); font-size: 20px; margin-bottom: 18px; text-align: center; }
   :root[lang="ar"] .greet { font-family: inherit; font-weight: 700; }
   .keep { color: var(--muted); font-size: 13.5px; line-height: 1.55; margin-top: 18px; text-align: center; }
+  .inapp { margin-top: 26px; text-align: center; }
+  .inapp a { display: inline-block; color: var(--gold); text-decoration: none; font-weight: 700; font-size: 15px; padding: 12px 24px;
+    border-radius: 999px; border: 1px solid rgba(233,207,142,.35); }
+  .inapp a:hover { background: rgba(233,207,142,.08); }
+  .inapp a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .inapp p { margin-top: 10px; color: var(--muted); font-size: 13px; line-height: 1.5; }
   .app { margin-top: 34px; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.55; }
   .stores { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
   .stores a { color: var(--gold); text-decoration: none; font-weight: 700; font-size: 14px; padding: 10px 18px; border-radius: 999px;
@@ -90,7 +96,7 @@
 </head>
 <body>
 <main>
-  <div class="brand">Manevi Halka</div>
+  <div class="brand" id="brand">Manevi Halka</div>
 
   <section class="state on" id="sLoading" aria-live="polite"><p class="sub" data-t="loading"></p></section>
 
@@ -110,6 +116,8 @@
 
   <section class="state" id="sMessage"><h1 id="msgTitle"></h1><p class="sub" id="msgSub"></p></section>
 
+  <div class="inapp" id="inApp" hidden><a id="inAppLink" href="#" data-t="inApp"></a><p data-t="inAppNote"></p></div>
+
   <div class="app" id="app" hidden>
     <span data-t="app"></span>
     <div class="stores">
@@ -128,7 +136,8 @@
   var SUPA_ANON = 'sb_publishable_RsHHr49q-XcPki42KsXEjA_kBUOGupH';
   // Uygulamadaki metinlerle aynı sözcükler (locales/*.json, letter.*).
   var STRINGS = {
-    tr: { loading: 'Mektup açılıyor…', open: 'Aç', eid: 'Bayramın mübarek olsun.',
+    tr: { inApp: 'Uygulamada aç', inAppNote: "Manevi Halka'nın güncel sürümü gerekir.",
+      loading: 'Mektup açılıyor…', open: 'Aç', eid: 'Bayramın mübarek olsun.',
       named: '{name} sana bir mektup bıraktı.', anon: 'Bir dostundan bir mektup var.',
       opensEid: 'Bayram sabahı açılır.', ready: 'Bayram geldi. Mektubun seni bekliyor.',
       keep: 'Bu mektup {date} tarihine kadar burada durur.', anonSign: 'Bir dostun',
@@ -136,7 +145,8 @@
       bad: 'Bağlantı eksik görünüyor.', badSub: 'Mektubu gönderen dostundan bağlantıyı yeniden iste.',
       net: 'Bağlantı kurulamadı.', netSub: 'Biraz sonra yeniden dene.',
       app: 'Sen de bir dostuna bayram mektubu bırakmak istersen:', privacy: 'Gizlilik' },
-    en: { loading: 'Opening the letter…', open: 'Open', eid: 'Eid Mubarak.',
+    en: { inApp: 'Open in the app', inAppNote: 'Needs the latest version of Manevi Halka.',
+      loading: 'Opening the letter…', open: 'Open', eid: 'Eid Mubarak.',
       named: '{name} left you a letter.', anon: "There's a letter for you from a friend.",
       opensEid: 'It opens on Eid morning.', ready: 'Eid has come. Your letter is waiting.',
       keep: 'This letter stays here until {date}.', anonSign: 'A friend',
@@ -144,7 +154,8 @@
       bad: 'The link looks incomplete.', badSub: 'Ask the friend who sent it for the link again.',
       net: "Couldn't connect.", netSub: 'Try again in a moment.',
       app: "If you'd like to leave a friend a letter for Eid too:", privacy: 'Privacy' },
-    de: { loading: 'Der Brief wird geöffnet…', open: 'Öffnen', eid: 'Gesegnetes Fest.',
+    de: { inApp: 'In der App öffnen', inAppNote: 'Dafür brauchst du die neueste Version von Manevi Halka.',
+      loading: 'Der Brief wird geöffnet…', open: 'Öffnen', eid: 'Gesegnetes Fest.',
       named: '{name} hat dir einen Brief hinterlassen.', anon: 'Ein Freund hat dir einen Brief geschrieben.',
       opensEid: 'Er öffnet sich am Festmorgen.', ready: 'Das Fest ist da. Dein Brief wartet auf dich.',
       keep: 'Dieser Brief bleibt bis {date} hier.', anonSign: 'Ein Freund',
@@ -152,7 +163,8 @@
       bad: 'Der Link scheint unvollständig zu sein.', badSub: 'Bitte deinen Freund, dir den Link noch einmal zu schicken.',
       net: 'Keine Verbindung.', netSub: 'Versuche es gleich noch einmal.',
       app: 'Wenn du einem Freund auch einen Brief zum Fest hinterlassen möchtest:', privacy: 'Datenschutz' },
-    fr: { loading: 'Ouverture de la lettre…', open: 'Ouvrir', eid: 'Aïd Moubarak.',
+    fr: { inApp: 'Ouvrir dans l’application', inAppNote: 'Il faut la dernière version de Manevi Halka.',
+      loading: 'Ouverture de la lettre…', open: 'Ouvrir', eid: 'Aïd Moubarak.',
       named: "{name} t'a laissé une lettre.", anon: "Un ami t'a écrit une lettre.",
       opensEid: "Elle s'ouvre le matin de l'Aïd.", ready: "L'Aïd est arrivé. Ta lettre t'attend.",
       keep: "Cette lettre reste ici jusqu'au {date}.", anonSign: 'Un ami',
@@ -160,7 +172,8 @@
       bad: 'Le lien semble incomplet.', badSub: "Demande à l'ami qui te l'a envoyé de te renvoyer le lien.",
       net: 'Connexion impossible.', netSub: 'Réessaie dans un instant.',
       app: "Si toi aussi tu veux laisser une lettre de l'Aïd à un ami :", privacy: 'Confidentialité' },
-    ar: { loading: 'جارٍ فتح الرسالة…', open: 'افتح', eid: 'عيد مبارك.',
+    ar: { inApp: 'افتح في التطبيق', inAppNote: 'يلزم أحدث إصدار من Manevi Halka.',
+      loading: 'جارٍ فتح الرسالة…', open: 'افتح', eid: 'عيد مبارك.',
       named: 'ترك لك {name} رسالة.', anon: 'لديك رسالة من صديق.',
       opensEid: 'تُفتح صباح العيد.', ready: 'جاء العيد، ورسالتك بانتظارك.',
       keep: 'تبقى هذه الرسالة هنا حتى {date}.', anonSign: 'صديق لك',
@@ -178,6 +191,8 @@
   if (lang === 'ar') document.documentElement.dir = 'rtl';
   var nodes = document.querySelectorAll('[data-t]');
   for (var i = 0; i < nodes.length; i++) nodes[i].textContent = T[nodes[i].getAttribute('data-t')] || '';
+  // Büyük yazı CSS'ten değil buradan: dil betikle sonradan yazıldığı için Safari `text-transform`da eski dilin I'sını tutabiliyor.
+  document.getElementById('brand').textContent = lang === 'tr' ? 'MANEVİ HALKA' : 'MANEVI HALKA';
   document.getElementById('privacy').href = '/privacy' + POLICY_SUFFIX[lang] + '.html';
 
   function $(id) { return document.getElementById(id); }
@@ -208,6 +223,17 @@
     return;
   }
 
+  /* Uygulamada aç (10 Ara 2026), yalnız iPhone ve iPad. Mektup yolu AASA'da BİLEREK yok: AASA sürüm bilmez, mektubu tanımayan
+     eski sürüm (2.2.2 ve öncesi) bağlantıyı kapıp "sayfa bulunamadı" gösteriyordu. Bağlantı tarayıcıda açılır, zarfı uygulamasına
+     almak isteyen buradan geçer (yol: app/_layout.tsx parseLetterLink). Android'de gerekmez: mektup yolu yeni paketin
+     manifest'inde, eski sürüm bağlantıyı hiç almaz. */
+  function offerInApp() {
+    var ua = navigator.userAgent || '';
+    if (!(/iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1))) return;
+    $('inAppLink').href = 'manevisosyal://mektup?id=' + id + '#' + keyText;
+    $('inApp').hidden = false;
+  }
+
   function load() {
     return fetch(SUPA + '/rest/v1/rpc/eid_letter_public', {
       method: 'POST', cache: 'no-store', referrerPolicy: 'no-referrer',
@@ -232,6 +258,7 @@
     var text = row.body_box ? window.MHLetter.openText(key, row.body_box, 'body') : null;
     if (row.body_box && text == null) { message(T.bad, T.badSub); return; }
     show('sEnvelope');
+    offerInApp();
     if (text == null || Date.now() < openAt) {
       $('envSub').textContent = T.opensEid;
       // Sayfa açık kalırsa bayram sabahı kendiliğinden yenilenir (zamanlayıcı bir günden uzunsa tarayıcılar yuvarlar; saatte bir bakar).
