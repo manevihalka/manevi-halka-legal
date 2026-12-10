@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<!-- Bayram mektubu (10 Ara 2026): bir dostun bağlantıyla bıraktığı mektup. Hesap istemez.
+     Mektubun anahtarı adresin # kısmındadır; tarayıcı onu sunucuya GÖNDERMEZ, şifre burada, telefonda çözülür.
+     Sunucu (eid_letter_public) bayram sabahından önce mektubun gövdesini hiç vermez; bu sayfa da gövdeyi
+     yerel saatle bayram sabahı 08.00'den önce göstermez. Kimin yazdığı bilgisi sunucuda bu sayfaya hiç gelmez:
+     imza da şifreli zarfın içindedir. -->
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src https://ohmescuwjyaitykemuub.supabase.co; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="apple-itunes-app" content="app-id=6760654292">
+<title>Manevi Halka</title>
+<!-- Önizleme dilden bağımsız (join.html ile aynı kural): botlar betik çalıştırmaz. Mektubun içeriği önizlemeye girmez. -->
+<meta name="description" content="Bir mektup · A letter · Ein Brief · Une lettre · رسالة">
+<meta property="og:site_name" content="Manevi Halka">
+<meta property="og:title" content="Manevi Halka">
+<meta property="og:description" content="Bir mektup · A letter · Ein Brief · Une lettre · رسالة">
+<meta property="og:image" content="https://manevihalka.app/img/og-join.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/marcellus-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Marcellus"; font-style: normal; font-weight: 400; font-display: swap;
+    src: url(/fonts/marcellus-latin-ext.woff2) format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  @font-face { font-family: "Marcellus"; font-style: normal; font-weight: 400; font-display: swap;
+    src: url(/fonts/marcellus-latin.woff2) format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 400 700; font-display: swap;
+    src: url(/fonts/onest-latin-ext.woff2) format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 400 700; font-display: swap;
+    src: url(/fonts/onest-latin.woff2) format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  /* Uygulamadaki mektup ekranlarıyla aynı renkler (components/letters/LetterUi.tsx): gece göğü, krem kâğıt, kırmızı mühür. */
+  :root { --night1:#0b1622; --night2:#1d2b3c; --gold:#e9cf8e; --muted:#a9b4c0; --paper:#f6eedb; --ink:#2b2418; --ink-soft:#6b604c;
+    --seal:#8c2f2a; --display:"Marcellus", "Iowan Old Style", Georgia, serif; --sans:"Onest", -apple-system, "Segoe UI", system-ui, sans-serif;
+    --serif: Georgia, "Iowan Old Style", "Times New Roman", serif; color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  body { font-family: var(--sans); min-height: 100vh; color: #f2ede2; -webkit-font-smoothing: antialiased;
+    background: radial-gradient(120% 70% at 50% 0%, var(--night2) 0%, var(--night1) 70%) fixed, var(--night1);
+    display: flex; flex-direction: column; align-items: center; padding: 40px 18px 28px; }
+  main { width: 100%; max-width: 460px; flex: 1; display: flex; flex-direction: column; align-items: center; }
+  .brand { font-size: 11.5px; color: var(--gold); font-weight: 700; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 34px; opacity: .85; }
+  :root[lang="ar"] .brand { letter-spacing: 0; }
+  .state { width: 100%; display: none; flex-direction: column; align-items: center; text-align: center; }
+  .state.on { display: flex; }
+  /* Zarf: kâğıt rengi dikdörtgen, kapak üçgeni, ortada mühür. */
+  .env { position: relative; width: 250px; height: 168px; border-radius: 10px; background: var(--paper);
+    box-shadow: 0 24px 50px -24px rgba(0,0,0,.65); margin: 6px 0 30px; overflow: hidden; }
+  .env::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 100px;
+    background: linear-gradient(to bottom right, transparent 49.6%, rgba(43,36,24,.10) 50%) left / 50% 100% no-repeat,
+                linear-gradient(to bottom left, transparent 49.6%, rgba(43,36,24,.10) 50%) right / 50% 100% no-repeat; }
+  .seal { position: absolute; left: 50%; top: 100px; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%;
+    background: radial-gradient(circle at 38% 34%, #b2453d 0%, var(--seal) 60%, #6e211d 100%); box-shadow: 0 3px 8px rgba(0,0,0,.35); }
+  .seal::after { content: ""; position: absolute; inset: 9px; border-radius: 50%; border: 1.5px solid rgba(246,238,219,.45); }
+  .env.opening { animation: lift .6s ease forwards; }
+  @keyframes lift { to { transform: translateY(-14px) scale(.96); opacity: 0; } }
+  h1 { font-family: var(--display); font-weight: 400; font-size: 27px; line-height: 1.25; color: #f6f1e6; margin-bottom: 10px; text-wrap: balance; }
+  :root[lang="ar"] h1 { font-family: inherit; font-weight: 700; font-size: 23px; line-height: 1.5; }
+  .sub { color: var(--muted); font-size: 15.5px; line-height: 1.6; margin-bottom: 26px; }
+  .btn { display: inline-block; min-width: 180px; background: var(--paper); color: var(--ink); border: 0; border-radius: 999px;
+    padding: 14px 28px; font: 700 16px var(--sans); cursor: pointer; text-decoration: none; }
+  .btn:hover { filter: brightness(1.04); }
+  .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .paper { width: 100%; background: var(--paper); color: var(--ink); border-radius: 14px; padding: 30px 24px 26px;
+    box-shadow: 0 30px 60px -30px rgba(0,0,0,.7); text-align: start; animation: rise .7s ease both; }
+  @keyframes rise { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
+  .paper .text { font-family: var(--serif); font-size: 18px; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; }
+  :root[lang="ar"] .paper .text { font-family: inherit; line-height: 1.9; }
+  .paper .sign { margin-top: 22px; text-align: end; font-family: var(--serif); font-style: italic; color: var(--ink-soft); font-size: 16px; }
+  .greet { font-family: var(--display); color: var(--gold); font-size: 20px; margin-bottom: 18px; text-align: center; }
+  :root[lang="ar"] .greet { font-family: inherit; font-weight: 700; }
+  .keep { color: var(--muted); font-size: 13.5px; line-height: 1.55; margin-top: 18px; text-align: center; }
+  .app { margin-top: 34px; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.55; }
+  .stores { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
+  .stores a { color: var(--gold); text-decoration: none; font-weight: 700; font-size: 14px; padding: 10px 18px; border-radius: 999px;
+    border: 1px solid rgba(233,207,142,.35); }
+  .stores a:hover { background: rgba(233,207,142,.08); }
+  footer { margin-top: 30px; color: var(--muted); font-size: 12.5px; display: flex; gap: 14px; opacity: .8; }
+  footer a { color: inherit; }
+  @media (prefers-reduced-motion: reduce) { .env.opening, .paper { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">Manevi Halka</div>
+
+  <section class="state on" id="sLoading" aria-live="polite"><p class="sub" data-t="loading"></p></section>
+
+  <section class="state" id="sEnvelope">
+    <div class="env" id="env" aria-hidden="true"><div class="seal"></div></div>
+    <h1 id="envTitle"></h1>
+    <p class="sub" id="envSub"></p>
+    <button class="btn" id="openBtn" type="button" hidden data-t="open"></button>
+    <p class="keep" id="keepA"></p>
+  </section>
+
+  <section class="state" id="sLetter">
+    <div class="greet" data-t="eid"></div>
+    <article class="paper"><div class="text" id="text"></div><div class="sign" id="sign"></div></article>
+    <p class="keep" id="keepB"></p>
+  </section>
+
+  <section class="state" id="sMessage"><h1 id="msgTitle"></h1><p class="sub" id="msgSub"></p></section>
+
+  <div class="app" id="app" hidden>
+    <span data-t="app"></span>
+    <div class="stores">
+      <a href="https://apps.apple.com/app/apple-store/id6760654292?pt=128439834&amp;ct=mektup&amp;mt=8">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.emrhnayz.spiritualcircle&amp;referrer=utm_source%3Dmanevihalka.app%26utm_medium%3Dwebsite%26utm_content%3Dmektup">Google Play</a>
+    </div>
+  </div>
+</main>
+<footer><a id="privacy" href="/privacy-en.html" data-t="privacy"></a></footer>
+
+<script src="/js/mektup-sifre.js"></script>
+<script>
+(function () {
+  'use strict';
+  var SUPA = 'https://ohmescuwjyaitykemuub.supabase.co';
+  var SUPA_ANON = 'sb_publishable_RsHHr49q-XcPki42KsXEjA_kBUOGupH';
+  // Uygulamadaki metinlerle aynı sözcükler (locales/*.json, letter.*).
+  var STRINGS = {
+    tr: { loading: 'Mektup açılıyor…', open: 'Aç', eid: 'Bayramın mübarek olsun.',
+      named: '{name} sana bir mektup bıraktı.', anon: 'Bir dostundan bir mektup var.',
+      opensEid: 'Bayram sabahı açılır.', ready: 'Bayram geldi. Mektubun seni bekliyor.',
+      keep: 'Bu mektup {date} tarihine kadar burada durur.', anonSign: 'Bir dostun',
+      gone: 'Bu mektup artık yok.', goneSub: 'Süresi dolmuş ya da gönderen geri çekmiş olabilir.',
+      bad: 'Bağlantı eksik görünüyor.', badSub: 'Mektubu gönderen dostundan bağlantıyı yeniden iste.',
+      net: 'Bağlantı kurulamadı.', netSub: 'Biraz sonra yeniden dene.',
+      app: 'Sen de bir dostuna bayram mektubu bırakmak istersen:', privacy: 'Gizlilik' },
+    en: { loading: 'Opening the letter…', open: 'Open', eid: 'Eid Mubarak.',
+      named: '{name} left you a letter.', anon: "There's a letter for you from a friend.",
+      opensEid: 'It opens on Eid morning.', ready: 'Eid has come. Your letter is waiting.',
+      keep: 'This letter stays here until {date}.', anonSign: 'A friend',
+      gone: 'This letter is no longer here.', goneSub: 'It may have expired, or the sender withdrew it.',
+      bad: 'The link looks incomplete.', badSub: 'Ask the friend who sent it for the link again.',
+      net: "Couldn't connect.", netSub: 'Try again in a moment.',
+      app: "If you'd like to leave a friend a letter for Eid too:", privacy: 'Privacy' },
+    de: { loading: 'Der Brief wird geöffnet…', open: 'Öffnen', eid: 'Gesegnetes Fest.',
+      named: '{name} hat dir einen Brief hinterlassen.', anon: 'Ein Freund hat dir einen Brief geschrieben.',
+      opensEid: 'Er öffnet sich am Festmorgen.', ready: 'Das Fest ist da. Dein Brief wartet auf dich.',
+      keep: 'Dieser Brief bleibt bis {date} hier.', anonSign: 'Ein Freund',
+      gone: 'Diesen Brief gibt es nicht mehr.', goneSub: 'Er ist vielleicht abgelaufen, oder der Absender hat ihn zurückgezogen.',
+      bad: 'Der Link scheint unvollständig zu sein.', badSub: 'Bitte deinen Freund, dir den Link noch einmal zu schicken.',
+      net: 'Keine Verbindung.', netSub: 'Versuche es gleich noch einmal.',
+      app: 'Wenn du einem Freund auch einen Brief zum Fest hinterlassen möchtest:', privacy: 'Datenschutz' },
+    fr: { loading: 'Ouverture de la lettre…', open: 'Ouvrir', eid: 'Aïd Moubarak.',
+      named: "{name} t'a laissé une lettre.", anon: "Un ami t'a écrit une lettre.",
+      opensEid: "Elle s'ouvre le matin de l'Aïd.", ready: "L'Aïd est arrivé. Ta lettre t'attend.",
+      keep: "Cette lettre reste ici jusqu'au {date}.", anonSign: 'Un ami',
+      gone: "Cette lettre n'existe plus.", goneSub: "Elle a peut-être expiré, ou l'expéditeur l'a retirée.",
+      bad: 'Le lien semble incomplet.', badSub: "Demande à l'ami qui te l'a envoyé de te renvoyer le lien.",
+      net: 'Connexion impossible.', netSub: 'Réessaie dans un instant.',
+      app: "Si toi aussi tu veux laisser une lettre de l'Aïd à un ami :", privacy: 'Confidentialité' },
+    ar: { loading: 'جارٍ فتح الرسالة…', open: 'افتح', eid: 'عيد مبارك.',
+      named: 'ترك لك {name} رسالة.', anon: 'لديك رسالة من صديق.',
+      opensEid: 'تُفتح صباح العيد.', ready: 'جاء العيد، ورسالتك بانتظارك.',
+      keep: 'تبقى هذه الرسالة هنا حتى {date}.', anonSign: 'صديق لك',
+      gone: 'لم تعد هذه الرسالة موجودة.', goneSub: 'ربما انتهت مدتها، أو سحبها المرسل.',
+      bad: 'يبدو الرابط ناقصًا.', badSub: 'اطلب الرابط مرة أخرى من الصديق الذي أرسله.',
+      net: 'تعذّر الاتصال.', netSub: 'حاول بعد قليل.',
+      app: 'إن أردت أنت أيضًا أن تترك لصديق رسالة للعيد:', privacy: 'الخصوصية' }
+  };
+  var POLICY_SUFFIX = { en: '-en', tr: '', de: '-de', fr: '-fr', ar: '-ar' };
+  var saved = ''; try { saved = (localStorage.getItem('mh_lang') || '').slice(0, 2); } catch (e) {}
+  var lang = STRINGS[saved] ? saved : (navigator.language || 'en').slice(0, 2).toLowerCase();
+  if (!STRINGS[lang]) lang = 'en';
+  var T = STRINGS[lang];
+  document.documentElement.lang = lang;
+  if (lang === 'ar') document.documentElement.dir = 'rtl';
+  var nodes = document.querySelectorAll('[data-t]');
+  for (var i = 0; i < nodes.length; i++) nodes[i].textContent = T[nodes[i].getAttribute('data-t')] || '';
+  document.getElementById('privacy').href = '/privacy' + POLICY_SUFFIX[lang] + '.html';
+
+  function $(id) { return document.getElementById(id); }
+  function show(id) {
+    var s = document.querySelectorAll('.state');
+    for (var i = 0; i < s.length; i++) s[i].classList.toggle('on', s[i].id === id);
+  }
+  function message(title, sub) { $('msgTitle').textContent = title; $('msgSub').textContent = sub; show('sMessage'); }
+  function fill(s, name, value) { return s.split('{' + name + '}').join(value); }
+  function dateText(iso) {
+    try { return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(iso)); }
+    catch (e) { return iso.slice(0, 10); }
+  }
+  /* Bayram sabahı: sunucunun açılış anı (opens_at) dünyanın en erken bayram sabahından bir gün öncedir, 00.00 UTC+14
+     (supabase/migrations/20261210_eid_letters.sql). O anın UTC+14'teki tarihine bir gün eklenince 1 Şevval çıkar;
+     sayfa mektubu o gün yerel saatle 08.00'de açar (uygulama kişinin şehrine göre bayram namazından sonra açar). */
+  function eidMorning(opensAtIso) {
+    var d = new Date(new Date(opensAtIso).getTime() + 14 * 3600 * 1000);
+    return new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() + 1, 8, 0, 0).getTime();
+  }
+
+  var q = new URLSearchParams(location.search);
+  var id = (q.get('id') || '').toLowerCase();
+  var keyText = (location.hash || '').replace(/^#/, '').split(/[&?]/)[0];
+  var key = window.MHLetter ? window.MHLetter.parseLetterKey(keyText) : null;
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(id) || !key) {
+    message(T.bad, T.badSub);
+    return;
+  }
+
+  function load() {
+    return fetch(SUPA + '/rest/v1/rpc/eid_letter_public', {
+      method: 'POST', cache: 'no-store', referrerPolicy: 'no-referrer',
+      headers: { 'Content-Type': 'application/json', 'apikey': SUPA_ANON, 'Authorization': 'Bearer ' + SUPA_ANON },
+      body: JSON.stringify({ p_id: id })
+    }).then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function (rows) { return rows && rows[0] ? rows[0] : null; });
+  }
+
+  load().then(function (row) {
+    $('app').hidden = false;
+    if (!row) { message(T.gone, T.goneSub); return; }
+    var sign = null;
+    var env = row.env_box ? window.MHLetter.openText(key, row.env_box, 'env') : null;
+    if (row.env_box && env == null) { message(T.bad, T.badSub); return; }
+    try { var s = env ? JSON.parse(env).s : null; if (typeof s === 'string' && s.trim()) sign = s.trim().slice(0, 40); } catch (e) {}
+    var keep = fill(T.keep, 'date', dateText(row.purge_at));
+    $('keepA').textContent = keep;
+    $('keepB').textContent = keep;
+    $('envTitle').textContent = sign ? fill(T.named, 'name', sign) : T.anon;
+    var openAt = eidMorning(row.opens_at);
+    var text = row.body_box ? window.MHLetter.openText(key, row.body_box, 'body') : null;
+    if (row.body_box && text == null) { message(T.bad, T.badSub); return; }
+    show('sEnvelope');
+    if (text == null || Date.now() < openAt) {
+      $('envSub').textContent = T.opensEid;
+      // Sayfa açık kalırsa bayram sabahı kendiliğinden yenilenir (zamanlayıcı bir günden uzunsa tarayıcılar yuvarlar; saatte bir bakar).
+      var wait = Math.max(60 * 1000, Math.min(openAt - Date.now() + 5000, 3600 * 1000));
+      setTimeout(function () { location.reload(); }, wait);
+      return;
+    }
+    $('envSub').textContent = T.ready;
+    var btn = $('openBtn');
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      $('env').classList.add('opening');
+      setTimeout(function () {
+        $('text').textContent = text;
+        $('sign').textContent = sign || T.anonSign;
+        show('sLetter');
+        window.scrollTo(0, 0);
+      }, 520);
+    });
+  }).catch(function () { $('app').hidden = false; message(T.net, T.netSub); });
+})();
+</script>
+</body>
+</html>
