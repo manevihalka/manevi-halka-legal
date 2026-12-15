@@ -8,7 +8,7 @@ lang: en
 # Terms of Service
 
 **Effective date:** May 3, 2026<br>
-**Last updated:** November 24, 2026
+**Last updated:** December 15, 2026
 
 By using the Manevi Halka mobile application ("the App") you accept these
 Terms of Service. Please read carefully.
@@ -83,6 +83,10 @@ or abusive content and behavior via the in-app **"Report"** feature. Reports
 are kept confidential; they are reviewed within **24 hours** at the latest,
 and where warranted we take measures including removing the content,
 removing the member from the group, or restricting the account.
+
+- **Letters to a friend:** You are responsible for the content of a letter you leave a friend; letters follow the same rules
+  as all other user content. You can leave up to ten letters for each Eid. The recipient can report a letter and block the
+  sender; we may delete letters found to break the rules and, if needed, restrict the account.
 
 ---
 

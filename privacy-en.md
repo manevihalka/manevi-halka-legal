@@ -8,7 +8,7 @@ lang: en
 # Privacy Policy
 
 **Effective date:** May 3, 2026<br>
-**Last updated:** December 9, 2026
+**Last updated:** December 15, 2026
 
 Manevi Halka ("the App", "we", "us") values your privacy. This policy explains
 what information we collect when you use the App, how we use it, and what
@@ -135,6 +135,16 @@ rights you have.
   rose that night. The option is **off by default**; nothing is shared in circles where you have not turned it on, and members
   who have not turned it on see no one. No counts, rankings or history are shown. Records are **deleted after 7 days**, when
   you turn the option off in all circles, or when you leave the circle.
+- **Letters to yourself (Eid letter, Three Months letter):** Letters you write to yourself are stored **only on your phone**,
+  in a file; they are not sent to the server and are not synced between devices. If your phone's own backup is on (iCloud or
+  Google backup), the letter may be included in that backup. When you delete your account or remove this device from it, the
+  letters are deleted from the phone as well.
+- **Letters to a friend:** A letter you write to a friend is stored on the server **in encrypted form** and cannot be opened
+  before Eid morning. When you send it **with a link**, the key that opens it exists only inside the link; whoever you give the
+  link to can read it. Who sent a letter is stored for the letter limit, blocking and reports; the
+  recipient sees only the signature you chose (you may send it unsigned). When you send it, the text passes through a filter
+  for inappropriate wording. If someone reports a letter and agrees to it, the letter's text is sent for review. Letters are
+  **deleted about 30 days after Eid**; a letter you withdraw before Eid is deleted at once. A letter you have opened and the draft saved while you write stay only on your phone, like letters to yourself.
 - **Gestures between participants in mutual tasks:** In a mutual task you can
   say "May Allah accept it" on another participant's checked day, or send them
   "I remembered you in my dua". For this, the sender, the recipient, the type of
@@ -583,6 +593,7 @@ data is stored locally on your device:
 - The last five surahs you read in the Qur'an reader (surah, the page you reached and when you read it): kept only on your device for the "Recently read" list on the Quran screen; never sent to our servers and not synced between your devices
 - Your dhikr streak, the prayer-bead strand of dhikr lists you marked "I recite this every day" (the days on which you finished the list), the counts of the last two weeks behind "Your week" on the home screen (Quran pages, dhikr, tasbihat, memorization days) and, during the three blessed months, a day-by-day record of these counts from the start of Rajab to the end of Eid al-Fitr (stored until the next Rajab): kept only on your device; never sent to our servers and not synced between your devices. These records and the surahs you read last are not deleted when you sign out but kept on this device linked to your account: they come back when you sign in with the same account and are not shown when someone signs in with another account. They are deleted when you delete your account, remove the device under My devices or uninstall the app
 - The monthly goals you set on the Three Months screen (the practice, the daily or weekly amount, the monthly total and the intention you linked; for a goal of your own, the name you write and the days you mark it done), the month in which each intention in your Garden of Intentions began and its monthly summaries during the three blessed months (on how many days and how much you did that month), and the Hajah prayers you mark (the day and the number of rak'ahs): kept only on this device, separately on each device. Monthly goals are kept for the three blessed months of the current and the previous Hijri year, the records of an intention for as long as it stays in your garden, and the Hajah prayer records for the last 400 days. These records stay on this device linked to your account when you sign out: they come back when you sign in with the same account and are not shown when someone signs in with another account. They are deleted when you delete your account, remove the device under My devices or uninstall the app
+- The "Note to self" notes you write on days in the Three Months calendar: kept only on this device, in the app's own folder. If your phone's own backup (iCloud or Google backup) is on, your notes are included in it and move to your new phone with that backup. They stay on this device when you sign out, and are deleted when you delete your account, remove the device under My devices or uninstall the app
 - Recitation files you download (offline listening) and temporary copies of recently played verses. Under the provider's terms they are kept for at most 6 days and refreshed whenever you are online; you can delete downloads in the app
 - Landscape videos you download for the listening scene: they are downloaded from Manevi Halka's file server (Supabase, section 4) only when you choose to, without your account details being sent. These files are the same for everyone and contain no personal data; they stay in a cache folder on your device that is not backed up and are shown only inside the app, behind the verses. You can delete them in the app, and the operating system may also remove them when space runs low
 

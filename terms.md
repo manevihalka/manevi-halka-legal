@@ -8,7 +8,7 @@ lang: tr
 # Kullanım Koşulları
 
 **Yürürlük tarihi:** 3 Mayıs 2026<br>
-**Son güncelleme:** 24 Kasım 2026
+**Son güncelleme:** 15 Aralık 2026
 
 Manevi Halka mobil uygulamasını ("Uygulama") kullanarak bu Kullanım
 Koşullarını kabul etmiş olursun. Dikkatlice oku.
@@ -86,6 +86,10 @@ kötüye kullanım niteliğindeki içerik ve davranışları uygulama içindeki
 bildirimler en geç **24 saat** içinde incelenir ve gerekli görülürse
 içeriğin kaldırılması, üyenin halkadan çıkarılması veya hesabın
 kısıtlanması dahil önlemler alınır.
+
+- **Dostuna mektup:** Bir dostuna bıraktığın mektubun içeriğinden sen sorumlusun; mektuplar da öteki kullanıcı içerikleriyle
+  aynı kurallara tabidir. Her bayram için en çok on mektup bırakabilirsin. Alıcı mektubu şikâyet edebilir ve göndereni
+  engelleyebilir; kurallara aykırı bulunan mektupları silebilir, gerekirse hesabı kısıtlayabiliriz.
 
 ---
 

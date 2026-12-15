@@ -8,7 +8,7 @@ lang: tr
 # Gizlilik Politikası
 
 **Yürürlük tarihi:** 3 Mayıs 2026<br>
-**Son güncelleme:** 9 Aralık 2026
+**Son güncelleme:** 15 Aralık 2026
 
 Manevi Halka ("Uygulama", "biz", "bize") gizliliğine önem verir. Bu politika,
 Uygulamayı kullanırken hangi bilgileri topladığımızı, nasıl kullandığımızı ve
@@ -131,6 +131,16 @@ haklarının neler olduğunu açıklar.
   görür. Seçenek varsayılan olarak **kapalıdır**; açmadığın halkalarda hiçbir şey paylaşılmaz, seçeneği açmamış üyeler de
   kimseyi göremez. Sayı, sıralama ya da geçmiş gösterilmez. Kayıtlar **7 günden sonra**, seçeneği bütün halkalarda
   kapattığında ya da halkadan ayrıldığında **silinir**.
+- **Kendine mektup (Bayram mektubu, Üç Aylar mektubu):** Kendine yazdığın mektuplar **yalnız telefonunda** bir dosyada
+  saklanır, sunucuya gönderilmez ve cihazların arasında eşitlenmez. Telefonunun kendi yedeği açıksa (iCloud ya da Google
+  yedeği) mektup o yedeğin içinde yer alabilir. Hesabını silince ya da bu cihazı hesabından çıkarınca mektuplar da telefondan
+  silinir.
+- **Dostuna mektup:** Bir dostuna yazdığın mektup **şifrelenmiş olarak** sunucuda saklanır ve bayram sabahından önce açılamaz.
+  **Bağlantıyla** gönderdiğinde mektubu açan anahtar yalnız bağlantının içinde durur; bağlantıyı kime verirsen o okur.
+  Mektubu kimin gönderdiği bilgisi mektup sınırı, engelleme ve şikâyet için saklanır; alıcı yalnız senin seçtiğin imzayı görür
+  (imzasız gönderebilirsin). Gönderirken metin uygunsuz ifade süzgecinden geçer. Bir mektubu şikâyet eden kişi onaylarsa
+  mektubun metni incelemeye gönderilir. Mektuplar **bayramdan yaklaşık 30 gün sonra silinir**; bayrama kadar geri çektiğin
+  mektup hemen silinir. Açtığın mektup ve yazarken saklanan taslağın, kendine mektup gibi yalnız telefonunda kalır.
 - **Karşılıklı görevlerde kardeşler arası jestler:** Karşılıklı bir görevde bir
   kardeşinin işaretli gününe "Allah kabul etsin" diyebilir ya da ona "Seni dua
   ile andım" gönderebilirsin. Bunun için gönderen, alıcı, jestin türü ve ilgili
@@ -564,6 +574,7 @@ yerel veriler cihazında saklanır:
 - Kur'an okuyucusunda son okuduğun beş sure (sure, kaldığın sayfa ve okuma zamanı): Kur'an ekranındaki "Son okunanlar" listesi için yalnızca cihazında tutulur; sunucularımıza gönderilmez ve cihazların arasında eşitlenmez
 - Zikir serin, "Her gün çekiyorum" dediğin zikir listelerinin tesbih ipi (listenin hangi günlerde bittiği), Ana Sayfa'daki "Bu haftan" özetinin son iki haftalık sayımları (Kur'an sayfası, zikir, tesbihat, ezber günü) ve üç aylarda bu sayımların Recep'in başından Ramazan Bayramı'nın sonuna kadar gün gün kaydı (bir sonraki Recep'e kadar saklanır): yalnızca cihazında tutulur; sunucularımıza gönderilmez ve cihazlarının arasında eşitlenmez. Bu kayıtlar ve son okuduğun sureler hesabından çıktığında silinmez, bu cihazda hesabına bağlı olarak saklanır: aynı hesapla girdiğinde geri gelir, başka bir hesapla girildiğinde görünmez. Hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
 - Üç Aylar ekranında kurduğun ay hedefleri (amel, günlük ya da haftalık miktar, ay toplamı ve bağladığın niyet; kendi hedefinde yazdığın ad ve onu yaptığını işaretlediğin günler), Niyet Bahçendeki niyetlerinin hangi ayda başladığı ve üç aylardaki ay özetleri (o ay kaç gün ve ne kadar yaptığın), ve işaretlediğin hâcet namazları (gün ve rekât sayısı): yalnızca bu cihazında tutulur, her cihazda ayrıdır. Ay hedefleri içinde bulunduğun ve bir önceki hicri yılın üç ayları için, niyetlerine ait kayıtlar niyet bahçende durduğu sürece, hâcet namazı kayıtları son 400 gün için saklanır. Bu kayıtlar hesabından çıktığında da bu cihazda hesabına bağlı olarak saklanır: aynı hesapla girdiğinde geri gelir, başka bir hesapla girildiğinde görünmez. Hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
+- Üç Aylar takviminde günlere yazdığın "Kendime not" notları: yalnızca bu cihazında, uygulamanın kendi klasöründe tutulur. Telefonunun kendi yedeği (iCloud ya da Google yedeği) açıksa notların o yedeğe girer ve yeni telefonuna yedekle geçer. Hesabından çıktığında bu cihazda kalır; hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
 - İndirdiğin tilavet dosyaları (çevrimdışı dinleme) ve son dinlenen ayetlerin geçici kopyaları. Kaynağın şartları gereği en fazla 6 gün saklanır ve internete bağlandıkça yenilenir; indirmeleri uygulama içinden silebilirsin
 - Dinleme sahnesi için indirdiğin manzara videoları: yalnızca sen indirmeyi seçtiğinde, Manevi Halka'nın dosya sunucusundan (Supabase, bölüm 4) hesap bilgin gönderilmeden iner. Herkes için aynı olan bu dosyalar kişisel veri taşımaz; cihazında yedeğe girmeyen önbellek klasöründe durur ve yalnızca uygulamanın içinde, ayetlerin arkasında gösterilir. Uygulama içinden silebilirsin, yer daraldığında işletim sistemi de silebilir
 

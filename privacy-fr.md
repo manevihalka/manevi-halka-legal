@@ -8,7 +8,7 @@ lang: fr
 # Politique de confidentialité
 
 **Date d'entrée en vigueur :** 3 mai 2026<br>
-**Dernière mise à jour :** 9 décembre 2026
+**Dernière mise à jour :** 15 décembre 2026
 
 Manevi Halka (« l'Application », « nous ») accorde une grande importance à ta vie privée. La présente politique explique quelles informations nous collectons lorsque tu utilises l'Application, comment nous les utilisons et quels droits tu as.
 
@@ -138,6 +138,17 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   cercles où tu ne l'as pas activée, et les membres qui ne l'ont pas activée ne voient personne. Aucun nombre, classement ni
   historique n'est affiché. Les enregistrements sont **supprimés après 7 jours**, lorsque tu désactives l'option dans tous
   les cercles ou lorsque tu quittes le cercle.
+- **Lettres à toi-même (lettre de l'Aïd, lettre des trois mois) :** Les lettres que tu t'écris sont enregistrées **uniquement
+  sur ton téléphone**, dans un fichier ; elles ne sont pas envoyées au serveur ni synchronisées entre appareils. Si la
+  sauvegarde de ton téléphone est activée (sauvegarde iCloud ou Google), la lettre peut figurer dans cette sauvegarde. Lorsque
+  tu supprimes ton compte ou retires cet appareil de ton compte, les lettres sont aussi supprimées du téléphone.
+- **Lettres à un ami :** Une lettre écrite à un ami est enregistrée sur le serveur **sous forme chiffrée** et ne peut pas être
+  ouverte avant le matin de l'Aïd. Si tu l'envoies **par lien**, la clé qui l'ouvre se trouve uniquement dans le lien ; la
+  personne à qui tu donnes le lien peut la lire. L'identité de l'expéditeur est
+  conservée pour la limite de lettres, le blocage et les signalements ; le destinataire ne voit que la signature que tu as
+  choisie (tu peux envoyer sans signature). À l'envoi, le texte passe par un filtre de formulations inappropriées. Si
+  quelqu'un signale une lettre et y consent, le texte de la lettre est envoyé pour examen. Les lettres sont **supprimées
+  environ 30 jours après l'Aïd** ; une lettre que tu retires avant l'Aïd est supprimée immédiatement. Une lettre que tu as ouverte et le brouillon enregistré pendant que tu écris restent uniquement sur ton téléphone, comme les lettres à toi-même.
 - **Gestes entre participants dans les tâches mutuelles :** dans une tâche
   mutuelle, tu peux dire « Qu'Allah l'accepte » sur un jour marqué d'un autre
   participant, ou lui envoyer « J'ai prié pour toi ». Pour cela, l'expéditeur,
@@ -592,6 +603,7 @@ L'Application est une application mobile et n'utilise pas de cookies web. Toutef
 - Les cinq dernières sourates que tu as lues dans le lecteur du Coran (sourate, page atteinte et moment de la lecture) : conservées uniquement sur ton appareil pour la liste « Lu récemment » de l'écran Coran ; jamais envoyées à nos serveurs et non synchronisées entre tes appareils
 - Ta série de dhikr, le chapelet des listes de dhikr que tu as marquées « Je le récite chaque jour » (les jours où tu as terminé la liste), les décomptes des deux dernières semaines derrière « Ta semaine » sur l'écran d'accueil (pages du Coran, dhikr, tasbihat, jours de mémorisation) et, pendant les trois mois bénis, un relevé jour par jour de ces décomptes du début de Rajab à la fin de l'Aïd al-Fitr (gardé jusqu'au Rajab suivant) : conservés uniquement sur ton appareil ; jamais envoyés à nos serveurs et non synchronisés entre tes appareils. Ces données et les sourates que tu as lues récemment ne sont pas supprimées lorsque tu te déconnectes mais conservées sur cet appareil, liées à ton compte : elles reviennent quand tu te reconnectes avec le même compte et n'apparaissent pas si quelqu'un se connecte avec un autre compte. Elles sont supprimées lorsque tu supprimes ton compte, retires l'appareil dans « Mes appareils » ou désinstalles l'application
 - Les objectifs mensuels que tu fixes sur l'écran « Les trois mois » (l'œuvre, la quantité quotidienne ou hebdomadaire, le total du mois et l'intention que tu y as reliée ; pour un objectif personnel, le nom que tu écris et les jours où tu le marques comme fait), le mois où chaque intention de ton Jardin des intentions a commencé et ses résumés mensuels pendant les trois mois bénis (combien de jours et combien tu as fait ce mois-là), et les prières de la hâja que tu marques (le jour et le nombre de rak'as) : conservés uniquement sur cet appareil, séparément sur chaque appareil. Les objectifs mensuels sont gardés pour les trois mois bénis de l'année hégirienne en cours et de la précédente, les données d'une intention tant qu'elle reste dans ton jardin, et les données de la prière de la hâja pour les 400 derniers jours. Quand tu te déconnectes, ces données restent sur cet appareil, liées à ton compte : elles reviennent quand tu te reconnectes avec le même compte et n'apparaissent pas si quelqu'un se connecte avec un autre compte. Elles sont supprimées lorsque tu supprimes ton compte, retires l'appareil dans « Mes appareils » ou désinstalles l'application
+- Les notes « Note pour moi » que tu écris sur les jours du calendrier « Les trois mois » : conservées uniquement sur cet appareil, dans le dossier propre à l'application. Si la sauvegarde de ton téléphone (sauvegarde iCloud ou Google) est activée, tes notes y sont incluses et passent sur ton nouveau téléphone avec cette sauvegarde. Elles restent sur cet appareil quand tu te déconnectes, et sont supprimées quand tu supprimes ton compte, retires l'appareil dans « Mes appareils » ou désinstalles l'application
 - Récitations téléchargées (écoute hors ligne) et copies temporaires des versets écoutés récemment. Selon les conditions du fournisseur, elles sont conservées au plus 6 jours et renouvelées dès que tu es en ligne ; tu peux supprimer les téléchargements dans l'application
 - Vidéos de paysage que tu télécharges pour la scène d'écoute : elles sont téléchargées depuis le serveur de fichiers de Manevi Halka (Supabase, section 4) uniquement si tu le choisis, sans que les informations de ton compte soient transmises. Ces fichiers sont identiques pour tout le monde et ne contiennent aucune donnée personnelle ; ils restent dans un dossier de cache de ton appareil qui n'est pas sauvegardé et ne s'affichent que dans l'application, derrière les versets. Tu peux les supprimer dans l'application, et le système peut aussi les supprimer quand l'espace manque
 

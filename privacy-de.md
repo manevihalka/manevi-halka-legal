@@ -8,7 +8,7 @@ lang: de
 # Datenschutzerklärung
 
 **Gültig ab:** 3. Mai 2026<br>
-**Zuletzt aktualisiert:** 9. Dezember 2026
+**Zuletzt aktualisiert:** 15. Dezember 2026
 
 Manevi Halka („die App", „wir", „uns") schätzt deine Privatsphäre. Diese
 Erklärung beschreibt, welche Informationen wir bei der Nutzung der App
@@ -154,6 +154,18 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   ist **standardmäßig aus**; in Kreisen, in denen du sie nicht einschaltest, wird nichts geteilt, und Mitglieder ohne
   eingeschaltete Option sehen niemanden. Es werden keine Zahlen, Ranglisten oder Verläufe angezeigt. Die Einträge werden
   **nach 7 Tagen gelöscht**, ebenso wenn du die Option in allen Kreisen ausschaltest oder den Kreis verlässt.
+- **Briefe an dich selbst (Festbrief, Brief zu den drei Monaten):** Briefe, die du dir selbst schreibst, werden **nur auf
+  deinem Telefon** in einer Datei gespeichert; sie werden nicht an den Server gesendet und nicht zwischen Geräten
+  abgeglichen. Ist die eigene Sicherung deines Telefons eingeschaltet (iCloud- oder Google-Sicherung), kann der Brief in dieser
+  Sicherung enthalten sein. Wenn du dein Konto löschst oder dieses Gerät aus deinem Konto entfernst, werden die Briefe auch vom
+  Telefon gelöscht.
+- **Briefe an einen Freund:** Ein Brief an einen Freund wird **verschlüsselt** auf dem Server gespeichert und lässt sich vor
+  dem Festmorgen nicht öffnen. Sendest du ihn **per Link**, befindet sich der Schlüssel, der ihn öffnet, nur im Link; wem du
+  den Link gibst, der kann ihn lesen. Wer einen Brief gesendet hat, wird
+  für die Briefgrenze, das Blockieren und Meldungen gespeichert; der Empfänger sieht nur die Unterschrift, die du gewählt hast
+  (du kannst ohne Unterschrift senden). Beim Senden durchläuft der Text einen Filter für unzulässige Formulierungen. Meldet
+  jemand einen Brief und stimmt zu, wird der Text des Briefs zur Prüfung gesendet. Briefe werden **etwa 30 Tage nach dem Fest
+  gelöscht**; ein Brief, den du vor dem Fest zurückziehst, wird sofort gelöscht. Ein geöffneter Brief und der beim Schreiben gespeicherte Entwurf bleiben wie Briefe an dich selbst nur auf deinem Telefon.
 - **Gesten zwischen Teilnehmenden bei gegenseitigen Aufgaben:** Bei einer
   gegenseitigen Aufgabe kannst du zu einem markierten Tag einer anderen Person
   „Möge Allah es annehmen“ sagen oder ihr „Ich habe für dich gebetet“ senden.
@@ -662,6 +674,7 @@ Gerät gespeichert:
 - Die fünf Suren, die du zuletzt im Koran-Leser gelesen hast (Sure, erreichte Seite und Zeitpunkt): nur auf deinem Gerät für die Liste „Zuletzt gelesen“ im Koran-Bereich gespeichert; nicht an unsere Server gesendet und nicht zwischen deinen Geräten abgeglichen
 - Deine Dhikr-Serie, die Gebetskette der Dhikr-Listen, die du mit „Ich spreche das jeden Tag“ markiert hast (an welchen Tagen du die Liste beendet hast), die Zählungen der letzten zwei Wochen hinter „Deine Woche“ auf dem Startbildschirm (Koranseiten, Dhikr, Tasbihat, Tage mit Auswendiglernen) und in den drei gesegneten Monaten eine tägliche Aufzeichnung dieser Zählungen vom Beginn des Radschab bis zum Ende des Ramadanfests (aufbewahrt bis zum nächsten Radschab): nur auf deinem Gerät gespeichert; nicht an unsere Server gesendet und nicht zwischen deinen Geräten abgeglichen. Diese Einträge und die zuletzt gelesenen Suren werden beim Abmelden nicht gelöscht, sondern auf diesem Gerät mit deinem Konto verknüpft aufbewahrt: Meldest du dich mit demselben Konto wieder an, sind sie wieder da; bei einer Anmeldung mit einem anderen Konto werden sie nicht angezeigt. Sie werden gelöscht, wenn du dein Konto löschst, das Gerät unter „Meine Geräte“ entfernst oder die App deinstallierst
 - Die Monatsziele, die du auf dem Bildschirm „Die drei Monate“ festlegst (die Handlung, die tägliche oder wöchentliche Menge, die Monatssumme und die verknüpfte Absicht; bei einem eigenen Ziel der Name, den du schreibst, und die Tage, an denen du es als erledigt markierst), der Monat, in dem jede Absicht in deinem Garten der Absichten begonnen hat, und ihre Monatsübersichten in den drei gesegneten Monaten (an wie vielen Tagen und wie viel du in dem Monat getan hast), und die Hadscha-Gebete, die du markierst (Tag und Anzahl der Rak'as): nur auf diesem Gerät gespeichert, auf jedem Gerät getrennt. Monatsziele werden für die drei gesegneten Monate des laufenden und des vorigen Hidschra-Jahres aufbewahrt, die Einträge einer Absicht, solange sie in deinem Garten steht, und die Einträge zum Hadscha-Gebet für die letzten 400 Tage. Beim Abmelden bleiben diese Einträge auf diesem Gerät mit deinem Konto verknüpft: Meldest du dich mit demselben Konto wieder an, sind sie wieder da; bei einer Anmeldung mit einem anderen Konto werden sie nicht angezeigt. Sie werden gelöscht, wenn du dein Konto löschst, das Gerät unter „Meine Geräte“ entfernst oder die App deinstallierst
+- Die Notizen „Notiz an mich“, die du im Kalender „Die drei Monate“ zu einzelnen Tagen schreibst: nur auf diesem Gerät gespeichert, im eigenen Ordner der App. Ist die eigene Sicherung deines Telefons (iCloud- oder Google-Sicherung) eingeschaltet, sind deine Notizen darin enthalten und kommen mit dieser Sicherung auf dein neues Telefon. Beim Abmelden bleiben sie auf diesem Gerät; sie werden gelöscht, wenn du dein Konto löschst, das Gerät unter „Meine Geräte“ entfernst oder die App deinstallierst
 - Heruntergeladene Rezitationen (Offline hören) und temporäre Kopien zuletzt gehörter Verse. Nach den Bedingungen des Anbieters werden sie höchstens 6 Tage gespeichert und erneuert, sobald du online bist; Downloads kannst du in der App löschen
 - Landschaftsvideos, die du für die Hörszene herunterlädst: Sie werden nur auf deinen Wunsch vom Dateiserver von Manevi Halka (Supabase, Abschnitt 4) geladen, ohne dass deine Kontodaten übermittelt werden. Diese Dateien sind für alle gleich und enthalten keine personenbezogenen Daten; sie liegen in einem Cache-Ordner auf deinem Gerät, der nicht gesichert wird, und werden nur in der App hinter den Versen gezeigt. Du kannst sie in der App löschen, bei Platzmangel kann auch das Betriebssystem sie entfernen
 

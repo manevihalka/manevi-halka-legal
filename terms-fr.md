@@ -8,7 +8,7 @@ lang: fr
 # Conditions d'utilisation
 
 **Date d'entrée en vigueur :** 3 mai 2026<br>
-**Dernière mise à jour :** 24 novembre 2026
+**Dernière mise à jour :** 15 décembre 2026
 
 En utilisant l'application mobile Manevi Halka (« l'Application »), tu acceptes les présentes Conditions d'utilisation. Lis-les attentivement.
 
@@ -72,6 +72,11 @@ Tu es responsable de l'exactitude et du caractère approprié du contenu que tu 
 ### 3.2. Signalement de contenu et modération
 
 Les noms de groupes, les annonces, les noms affichés et tout contenu utilisateur similaire dans l'Application sont soumis aux règles de la communauté. Tu peux signaler tout contenu ou comportement inapproprié, offensant ou abusif via la fonctionnalité **« Signaler »** de l'application. Les signalements restent confidentiels ; ils sont examinés dans un délai maximal de **24 heures** et, si nécessaire, des mesures sont prises, pouvant aller jusqu'à la suppression du contenu, l'exclusion du membre du groupe ou la restriction du compte.
+
+- **Lettres à un ami :** Tu es responsable du contenu d'une lettre que tu laisses à un ami ; les lettres suivent les mêmes
+  règles que tous les autres contenus des utilisateurs. Tu peux laisser jusqu'à dix lettres pour chaque Aïd. Le destinataire
+  peut signaler une lettre et bloquer l'expéditeur ; nous pouvons supprimer les lettres jugées contraires aux règles et, si
+  nécessaire, restreindre le compte.
 
 ---
 

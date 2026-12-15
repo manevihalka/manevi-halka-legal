@@ -8,7 +8,7 @@ lang: de
 # Nutzungsbedingungen
 
 **Gültig ab:** 3. Mai 2026<br>
-**Zuletzt aktualisiert:** 24. November 2026
+**Zuletzt aktualisiert:** 15. Dezember 2026
 
 Mit der Nutzung der mobilen Anwendung Manevi Halka („die App") akzeptierst
 du diese Nutzungsbedingungen. Bitte lies sie sorgfältig.
@@ -93,6 +93,11 @@ sie werden spätestens innerhalb von **24 Stunden** geprüft, und soweit
 erforderlich ergreifen wir Maßnahmen bis hin zur Entfernung des Inhalts,
 zum Ausschluss des Mitglieds aus der Gruppe oder zur Einschränkung des
 Kontos.
+
+- **Briefe an einen Freund:** Für den Inhalt eines Briefs, den du einem Freund hinterlässt, bist du verantwortlich; für Briefe
+  gelten dieselben Regeln wie für alle anderen Inhalte von Nutzern. Zu jedem Fest kannst du bis zu zehn Briefe hinterlassen.
+  Der Empfänger kann einen Brief melden und den Absender blockieren; Briefe, die gegen die Regeln verstoßen, können wir löschen
+  und das Konto bei Bedarf einschränken.
 
 ---
 
