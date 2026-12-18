@@ -1637,7 +1637,8 @@ try{var L=JSON.parse(sessionStorage.getItem("mh-land")||"null");sessionStorage.r
     st.appendChild(chips);
 
     var send = el('button', 'primary', T.zSubmit);
-    send.onclick = onContribute;
+    // Sarmalanır: doğrudan verilirse tıklama olayı `btn` sanılır, btnWait atar ve busy takılı kalır (17 Kas-18 Ara 2026 kırıktı).
+    send.onclick = function () { onContribute(); };
     st.appendChild(send);
     var no = el('button', 'ghost', T.cancel);
     no.onclick = function () { zItem = null; goBoard(); };
