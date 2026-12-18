@@ -1531,6 +1531,12 @@ try{var L=JSON.parse(sessionStorage.getItem("mh-land")||"null");sessionStorage.r
     }).catch(function () { busy = false; stageMessage(T.error, true); });
   }
 
+  // 18 Ara 2026 (kullanıcı kararı): bağlantı internette herkese açık paylaşılacağı için web misafiri
+  // şimdilik ad YAZAMAZ ve sayaçta toplu ekleme çipi (+33/+100) YOK; yalnız tek tek dokunarak sayar.
+  // Yalnız arayüz: sunucu (guest-event) eylemleri hâlâ kabul ediyor. Geri açmak için ikisini true yap.
+  var GUEST_NAMES = false;
+  var GUEST_BULK = false;
+
   var nameSkipped = false;   // "Geç" bu oturumda bir daha sormasın
 
   /**
@@ -1545,6 +1551,7 @@ try{var L=JSON.parse(sessionStorage.getItem("mh-land")||"null");sessionStorage.r
    * çıkacak kişiden ad istemek hem gereksiz hem de boş kayıt üretirdi.
    */
   function nameNode() {
+    if (!GUEST_NAMES) return null;
     if (!board.guest_known) return null;
 
     // Ad zaten varsa: küçük bir satır, değiştir/kaldır.
@@ -1628,13 +1635,15 @@ try{var L=JSON.parse(sessionStorage.getItem("mh-land")||"null");sessionStorage.r
     asButton(dial);
     st.appendChild(dial);
 
-    var chips = el('div', 'zchips');
-    [33, 100].forEach(function (n) {
-      var b = el('button', null, '+' + n);
-      b.onclick = function (e) { e.stopPropagation(); zSession += n; renderCounter(); };
-      chips.appendChild(b);
-    });
-    st.appendChild(chips);
+    if (GUEST_BULK) {
+      var chips = el('div', 'zchips');
+      [33, 100].forEach(function (n) {
+        var b = el('button', null, '+' + n);
+        b.onclick = function (e) { e.stopPropagation(); zSession += n; renderCounter(); };
+        chips.appendChild(b);
+      });
+      st.appendChild(chips);
+    }
 
     var send = el('button', 'primary', T.zSubmit);
     // Sarmalanır: doğrudan verilirse tıklama olayı `btn` sanılır, btnWait atar ve busy takılı kalır (17 Kas-18 Ara 2026 kırıktı).
