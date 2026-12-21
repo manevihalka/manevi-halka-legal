@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Manevi Halka · Ortak sayfası</title>
 <link rel="icon" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{--bg:#f5faf9;--card:#fff;--text:#2a4a46;--muted:#5f7571;--line:#d0e4e0;--bar:#4a9088;--dark:#2a5e58;--soft:#eef6f4;--gold:#a08a50}
 *{box-sizing:border-box}
@@ -13,6 +14,8 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,B
 .wrap{max-width:1120px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:18px}
 header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:flex;align-items:center;gap:12px}
+.appicon{display:block;border-radius:22%;box-shadow:0 1px 3px rgba(20,50,45,.18)}
+.center .appicon{margin:0 auto}
 h1{margin:0;font-size:22px;font-weight:700}
 h2{margin:0;font-size:18px;font-weight:600}
 .sub{margin:2px 0 0;font-size:14px;color:var(--muted)}
@@ -69,11 +72,10 @@ footer{font-size:13px;color:var(--muted);text-align:center;display:flex;flex-dir
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="#4a9088" stroke-width="3"/><circle cx="20" cy="20" r="9" fill="none" stroke="#2a5e58" stroke-width="2"/></symbol></svg>
 
 <main id="login" class="login" hidden>
   <div class="center">
-    <svg width="56" height="56" aria-hidden="true"><use href="#logo"/></svg>
+    <img class="appicon" src="/apple-touch-icon.png" width="64" height="64" alt="">
     <h1>Ortak sayfası</h1>
     <p class="sub">Manevi Halka'nın günlük rakamları</p>
   </div>
@@ -95,7 +97,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;display:flex;flex-dir
 <div id="app" class="wrap" hidden>
   <header>
     <div class="brand">
-      <svg width="40" height="40" aria-hidden="true"><use href="#logo"/></svg>
+      <img class="appicon" src="/apple-touch-icon.png" width="44" height="44" alt="">
       <div><h1>Manevi Halka</h1><p class="sub">Ortak sayfası</p></div>
     </div>
     <span id="updated" class="sub"></span>
