@@ -108,6 +108,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;display:flex;flex-dir
     <button type="button" data-r="yesterday">Dün</button>
     <button type="button" data-r="7">7 gün</button>
     <button type="button" data-r="30">30 gün</button>
+    <button type="button" data-r="year">Son 1 yıl</button>
     <button type="button" data-r="month">Ay ay</button>
     <button type="button" data-r="custom">Tarih seç</button>
     <span id="range-label" class="label"></span>
@@ -299,6 +300,13 @@ footer{font-size:13px;color:var(--muted);text-align:center;display:flex;flex-dir
       case "today": return [t, t, false];
       case "yesterday": var y = addDays(t, -1); return [y, y, false];
       case "30": return [addDays(t, -29), t, false];
+      case "year": {
+        // Bu ay dahil son 12 ay, ay başından; defterin ilk gününden geriye gitmez.
+        var y0 = Number(t.slice(0, 4)), m0 = Number(t.slice(5, 7)) - 11;
+        if (m0 < 1) { m0 += 12; y0 -= 1; }
+        var start = y0 + "-" + String(m0).padStart(2, "0") + "-01";
+        return [start < first ? first : start, t, true];
+      }
       case "month": return [first, t, true];
       case "custom": return [state.from, state.to, false];
       default: return [addDays(t, -6), t, false];
