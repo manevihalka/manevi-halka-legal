@@ -109,7 +109,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;display:flex;flex-dir
     <button type="button" data-r="7">7 gün</button>
     <button type="button" data-r="30">30 gün</button>
     <button type="button" data-r="year">Son 1 yıl</button>
-    <button type="button" data-r="month">Ay ay</button>
+    <button type="button" data-r="month">İlk günden beri</button>
     <button type="button" data-r="custom">Tarih seç</button>
     <span id="range-label" class="label"></span>
   </nav>
@@ -318,7 +318,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;display:flex;flex-dir
     $("custom").classList.toggle("open", state.r === "custom");
     var rr = resolveRange(), from = rr[0], to = rr[1], monthly = rr[2] || (inRange(from, to).length > 62);
     var single = from === to;
-    $("range-label").textContent = state.r === "month" ? "Ay ay, " + rangeName(from, to) : rangeName(from, to);
+    $("range-label").textContent = rangeName(from, to);
     if (D.updated_at) $("updated").textContent = "Son güncelleme: " + new Date(D.updated_at).toLocaleString("tr-TR", { timeZone: TZ, day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
     var allFrom = D.days[0] || from;
 
