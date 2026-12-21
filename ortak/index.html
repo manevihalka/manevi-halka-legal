@@ -173,7 +173,8 @@ footer{font-size:13px;color:var(--muted);text-align:center;display:flex;flex-dir
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function fmt(n) { return n == null || isNaN(n) ? "–" : Math.round(n).toLocaleString("tr-TR"); }
-  function money(n) { return n == null ? "–" : Math.round(n).toLocaleString("tr-TR") + " $"; }
+  function cents(n) { return n.toLocaleString("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function money(n) { return n == null || isNaN(n) ? "–" : cents(n) + " $"; }
   function pct(a, b) { return b ? "%" + Math.round(a / b * 100) : "–"; }
   function today() { return new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(new Date()); }
   function addDays(d, n) { var x = new Date(d + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
@@ -270,9 +271,10 @@ footer{font-size:13px;color:var(--muted);text-align:center;display:flex;flex-dir
     var step = Math.ceil(pts.length / 12);
     var id = "c" + Math.random().toString(36).slice(2, 8);
     var cols = pts.map(function (p, i) {
-      var lab = (i === maxIdx || i === lastIdx) && p.v != null ? '<span class="lab">' + fmt(p.v) + "</span>" : "";
+      var show = unit === "$" ? cents : fmt;
+      var lab = (i === maxIdx || i === lastIdx) && p.v != null ? '<span class="lab">' + show(p.v) + "</span>" : "";
       var bar = p.v == null ? '<span class="miss"></span>' : '<span class="b" style="height:' + Math.max(2, Math.round(p.v / (max || 1) * 118)) + 'px"></span>';
-      var tip = p.tip + ": " + (p.v == null ? "veri yok" : fmt(p.v) + (unit ? " " + unit : ""));
+      var tip = p.tip + ": " + (p.v == null ? "veri yok" : show(p.v) + (unit ? " " + unit : ""));
       return '<button type="button" class="col" data-tip="' + esc(tip) + '" aria-label="' + esc(tip) + '">' + lab + bar + "</button>";
     }).join("");
     var axis = pts.map(function (p, i) { return "<span>" + (i % step === 0 ? esc(p.label) : "") + "</span>"; }).join("");
