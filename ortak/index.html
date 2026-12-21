@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Manevi Halka · Ortak sayfası</title>
+<link rel="icon" href="/favicon-96.png">
+<style>
+:root{--bg:#f5faf9;--card:#fff;--text:#2a4a46;--muted:#5f7571;--line:#d0e4e0;--bar:#4a9088;--dark:#2a5e58;--soft:#eef6f4;--gold:#a08a50}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:18px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}
+h1{margin:0;font-size:22px;font-weight:700}
+h2{margin:0;font-size:18px;font-weight:600}
+.sub{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:16px}
+.ranges{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px}
+.ranges button{font:inherit;font-size:14px;color:var(--text);background:transparent;border:0;border-radius:10px;padding:10px 13px;min-height:44px;cursor:pointer}
+.ranges button[aria-pressed=true]{background:var(--dark);color:#fff;font-weight:600}
+.ranges .label{margin-left:auto;font-size:14px;color:var(--muted);padding:0 6px}
+.custom{display:none;flex-wrap:wrap;gap:8px;align-items:end}
+.custom.open{display:flex}
+.custom label{display:flex;flex-direction:column;font-size:13px;color:var(--muted);gap:4px}
+input{font:inherit;font-size:16px;color:var(--text);background:#f0f8f6;border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-height:46px}
+.btn{font:inherit;font-size:16px;font-weight:600;color:#fff;background:var(--dark);border:0;border-radius:12px;min-height:46px;padding:0 18px;cursor:pointer}
+.btn:disabled{opacity:.6}
+.heroes{display:flex;flex-wrap:wrap;gap:20px 40px}
+.big{margin:0;font-size:42px;font-weight:700;line-height:1.1}
+.big.accent{color:var(--dark)}
+.note{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.tiles{display:flex;flex-wrap:wrap;gap:12px}
+.tile{flex:1 1 140px;border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}
+.tile .k{margin:0;font-size:13px;font-weight:600;color:var(--muted)}
+.tile .v{margin:4px 0 0;font-size:28px;font-weight:700}
+.tile .s{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.charts{display:flex;flex-wrap:wrap;gap:24px}
+figure{margin:0;flex:1 1 300px;min-width:0}
+figcaption{font-size:13px;font-weight:600;color:var(--muted);margin-bottom:10px}
+.plot{display:flex;align-items:flex-end;gap:2px;height:150px;border-bottom:1px solid var(--line)}
+.col{flex:1;min-width:0;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit}
+.col .lab{font-size:11px;font-weight:600;margin-bottom:3px;white-space:nowrap}
+.col .b{width:72%;max-width:34px;background:var(--bar);border-radius:4px 4px 0 0}
+.col .miss{width:72%;max-width:34px;height:8px;border:1px dashed var(--muted);border-bottom:0;border-radius:4px 4px 0 0}
+.col.sel .b{background:var(--dark)}
+.axis{display:flex;gap:2px;margin-top:6px}
+.axis span{flex:1;min-width:0;text-align:center;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden}
+.detail{margin:8px 0 0;font-size:13px;color:var(--muted);min-height:18px}
+.ret{display:flex;flex-direction:column;gap:10px}
+.retrow{display:flex;align-items:center;gap:12px}
+.retrow .l{width:60px;font-size:14px}
+.retrow .t{flex:1;height:14px;background:var(--soft);border-radius:4px;overflow:hidden}
+.retrow .f{height:14px;background:var(--bar);border-radius:0 4px 4px 0}
+.retrow .p{width:52px;text-align:right;font-size:14px;font-weight:600}
+.body{display:flex;flex-direction:column;gap:16px}
+.def{margin:0;font-size:13px;line-height:1.5;color:var(--muted)}
+.def b{color:var(--text)}
+.empty{font-size:14px;color:var(--muted);margin:0}
+footer{font-size:13px;color:var(--muted);text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center}
+.link{font:inherit;font-size:13px;color:var(--dark);background:none;border:0;text-decoration:underline;cursor:pointer;min-height:44px}
+.login{max-width:400px;margin:48px auto;padding:0 16px;display:flex;flex-direction:column;gap:20px}
+.login .center{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.code{letter-spacing:10px;font-size:24px;text-align:center}
+.msg{font-size:14px;color:var(--muted);margin:0;min-height:20px}
+.msg.err{color:#a3262f}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="#4a9088" stroke-width="3"/><circle cx="20" cy="20" r="9" fill="none" stroke="#2a5e58" stroke-width="2"/></symbol></svg>
+
+<main id="login" class="login" hidden>
+  <div class="center">
+    <svg width="56" height="56" aria-hidden="true"><use href="#logo"/></svg>
+    <h1>Ortak sayfası</h1>
+    <p class="sub">Manevi Halka'nın günlük rakamları</p>
+  </div>
+  <form id="f-email" class="card">
+    <label for="email" style="font-size:14px;font-weight:600">E-posta adresin</label>
+    <input id="email" type="email" autocomplete="email" required>
+    <button class="btn" type="submit">Kod gönder</button>
+  </form>
+  <form id="f-code" class="card" hidden>
+    <label for="code" style="font-size:14px;font-weight:600">E-postana gelen 6 haneli kodu yaz</label>
+    <input id="code" class="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" required>
+    <button class="btn" type="submit">Giriş yap</button>
+    <button class="link" type="button" id="back">Başka adres yaz</button>
+  </form>
+  <p id="login-msg" class="msg" role="status"></p>
+  <p class="sub" style="text-align:center;font-size:13px">Şifre yok. Yalnız listeye eklenen adresler girebilir.</p>
+</main>
+
+<div id="app" class="wrap" hidden>
+  <header>
+    <div class="brand">
+      <svg width="40" height="40" aria-hidden="true"><use href="#logo"/></svg>
+      <div><h1>Manevi Halka</h1><p class="sub">Ortak sayfası</p></div>
+    </div>
+    <span id="updated" class="sub"></span>
+  </header>
+
+  <nav class="ranges" aria-label="Tarih aralığı">
+    <button type="button" data-r="today">Bugün</button>
+    <button type="button" data-r="yesterday">Dün</button>
+    <button type="button" data-r="7">7 gün</button>
+    <button type="button" data-r="30">30 gün</button>
+    <button type="button" data-r="month">Ay ay</button>
+    <button type="button" data-r="custom">Tarih seç</button>
+    <span id="range-label" class="label"></span>
+  </nav>
+  <form id="custom" class="custom" aria-label="Tarih seç">
+    <label>Başlangıç<input type="date" id="c-from" required></label>
+    <label>Bitiş<input type="date" id="c-to" required></label>
+    <button class="btn" type="submit">Göster</button>
+  </form>
+
+  <section class="card" aria-labelledby="h-ind">
+    <h2 id="h-ind">İndirme</h2>
+    <div id="ind" class="body"></div>
+    <p class="def"><b>Tanım:</b> Uygulamayı ilk kez açan cihaz (RevenueCat). Kaldırıp yeniden kuran da yeni sayılır; bu yüzden mağazanın indirme sayısından yüzde 20-25 kadar yüksektir. RevenueCat günü UTC'ye göre böler (Türkiye saatiyle 03.00).</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-kul">
+    <h2 id="h-kul">Kullanıcı</h2>
+    <div id="kul" class="body"></div>
+    <p class="def"><b>Tanım:</b> Günlük aktif kişi, o gün uygulamada en az bir iş yapan farklı kişidir (PostHog); uygulamada analitiği kapatanlar ve emülatörler sayılmaz. Hesap, uygulamada açılan hesaptır; kayıtlı olan e-posta, Apple ya da Google ile giriş yapmıştır.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-hal">
+    <h2 id="h-hal">Halkalar</h2>
+    <div id="hal" class="body"></div>
+    <p class="def"><b>Tanım:</b> Düzenli halka, üyelerinin birlikte görev yaptığı kalıcı halkadır. Katılım, kurucusu dışındaki kişilerin halkaya girişidir. Tek seferlik halka belli bir gün ya da niyet için kurulur; web katılımı uygulamasız, tarayıcıdan katılanlardır.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-ret">
+    <h2 id="h-ret">Geri dönme</h2>
+    <div id="ret" class="body"></div>
+    <p class="def"><b>Tanım:</b> Uygulamayı ilk kez açtığı günden 1, 3 ve 7 gün sonra yeniden açanların oranı (PostHog). Seçilen aralıkta ilk kez açanlar üzerinden hesaplanır; süresi dolmamış günler sayılmaz.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-pre">
+    <h2 id="h-pre">Premium ve gelir</h2>
+    <div id="pre" class="body"></div>
+    <p class="def"><b>Tanım:</b> Ücretli Premium, aralığın son günündeki aktif abonelik sayısıdır. Net gelir, Apple ve Google'ın payı ile vergi düşüldükten sonra kalan; brüt, kullanıcının ödediği tutardır (RevenueCat, dolar). Hediye Premium (testçi ve promosyon) gelire girmez.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-puan">
+    <h2 id="h-puan">Mağaza puanları</h2>
+    <div id="puan" class="body"></div>
+    <p class="def"><b>Tanım:</b> Mağaza sayfasındaki ortalama puan ve oy sayısı, aralığın son gününde. Her saat okunur; geçmişi 21 Aralık 2026'dan başlar.</p>
+  </section>
+
+  <footer>
+    <span>Bu sayfada yalnız toplam rakamlar yer alır. Rakamlar her saat yenilenir.</span>
+    <button class="link" type="button" id="logout">Çıkış yap</button>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var API = "https://ohmescuwjyaitykemuub.supabase.co/functions/v1/partner-api";
+  var KEY = "mh_ortak_token";
+  var TZ = "Europe/Istanbul";
+  var MONTHS = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+  var MON3 = ["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"];
+  var D = null, state = { r: "7", from: null, to: null }, pendingEmail = "";
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function fmt(n) { return n == null || isNaN(n) ? "–" : Math.round(n).toLocaleString("tr-TR"); }
+  function money(n) { return n == null ? "–" : Math.round(n).toLocaleString("tr-TR") + " $"; }
+  function pct(a, b) { return b ? "%" + Math.round(a / b * 100) : "–"; }
+  function today() { return new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(new Date()); }
+  function addDays(d, n) { var x = new Date(d + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
+  function dayName(d) { var p = d.split("-"); return +p[2] + " " + MONTHS[+p[1] - 1]; }
+  function rangeName(a, b) {
+    var pa = a.split("-"), pb = b.split("-");
+    if (a === b) return dayName(a) + " " + pa[0];
+    if (pa[0] === pb[0] && pa[1] === pb[1]) return +pa[2] + "-" + +pb[2] + " " + MONTHS[+pb[1] - 1] + " " + pb[0];
+    return dayName(a) + (pa[0] !== pb[0] ? " " + pa[0] : "") + " - " + dayName(b) + " " + pb[0];
+  }
+
+  // ---------- sunucu ----------
+  function call(body, token) {
+    var h = { "Content-Type": "application/json" };
+    if (token) h.Authorization = "Bearer " + token;
+    return fetch(API, { method: "POST", headers: h, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().then(function (j) { j._status = r.status; return j; }); });
+  }
+
+  // ---------- giriş ----------
+  function showLogin() { $("app").hidden = true; $("login").hidden = false; }
+  function loginMsg(t, err) { var m = $("login-msg"); m.textContent = t; m.className = "msg" + (err ? " err" : ""); }
+  $("f-email").addEventListener("submit", function (e) {
+    e.preventDefault();
+    pendingEmail = $("email").value.trim().toLowerCase();
+    var b = e.target.querySelector("button"); b.disabled = true;
+    call({ action: "request_code", email: pendingEmail }).then(function (j) {
+      b.disabled = false;
+      if (j.ok) { $("f-email").hidden = true; $("f-code").hidden = false; $("code").focus(); loginMsg("Adres listedeyse kod birkaç saniye içinde gelir."); }
+      else loginMsg("Gönderilemedi, biraz sonra yeniden dene.", true);
+    }).catch(function () { b.disabled = false; loginMsg("Bağlantı kurulamadı.", true); });
+  });
+  $("f-code").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var b = e.target.querySelector("button"); b.disabled = true;
+    call({ action: "verify", email: pendingEmail, code: $("code").value }).then(function (j) {
+      b.disabled = false;
+      if (j.ok && j.token) { localStorage.setItem(KEY, j.token); loginMsg(""); load(); }
+      else loginMsg("Kod tutmadı ya da süresi doldu.", true);
+    }).catch(function () { b.disabled = false; loginMsg("Bağlantı kurulamadı.", true); });
+  });
+  $("back").addEventListener("click", function () { $("f-code").hidden = true; $("f-email").hidden = false; loginMsg(""); });
+  $("logout").addEventListener("click", function () {
+    var t = localStorage.getItem(KEY); localStorage.removeItem(KEY);
+    if (t) call({ action: "logout" }, t).catch(function () {});
+    showLogin();
+  });
+
+  function load() {
+    var t = localStorage.getItem(KEY);
+    if (!t) return showLogin();
+    call({ action: "data" }, t).then(function (j) {
+      if (j._status === 401) { localStorage.removeItem(KEY); return showLogin(); }
+      if (!j.ok) { $("updated").textContent = "Rakamlar şu an okunamadı."; return; }
+      D = j; $("login").hidden = true; $("app").hidden = false; render();
+    }).catch(function () { $("app").hidden = false; $("updated").textContent = "Bağlantı kurulamadı."; });
+  }
+
+  // ---------- veri yardımcıları ----------
+  function idx(day) { return D.days.indexOf(day); }
+  function series(m) { return D.metrics[m] || []; }
+  function inRange(from, to) { var out = []; for (var i = 0; i < D.days.length; i++) if (D.days[i] >= from && D.days[i] <= to) out.push(i); return out; }
+  function sum(m, from, to) { var s = series(m), t = 0, any = false; inRange(from, to).forEach(function (i) { if (s[i] != null) { t += s[i]; any = true; } }); return any ? t : null; }
+  function last(m, to) { var s = series(m); for (var i = D.days.length - 1; i >= 0; i--) if (D.days[i] <= to && s[i] != null) return s[i]; return null; }
+  function has(m) { return series(m).some(function (v) { return v != null; }); }
+  function installs(i) { var a = series("installs_ios")[i], b = series("installs_android")[i]; return a == null && b == null ? null : (a || 0) + (b || 0); }
+
+  // Grafik noktaları: gün gün ya da ay ay. kind: "sum" | "avg" | "last"
+  function points(get, from, to, monthly, kind) {
+    var pts = [];
+    if (!monthly) {
+      for (var d = from; d <= to; d = addDays(d, 1)) {
+        var i = idx(d), v = i < 0 ? null : get(i);
+        pts.push({ label: String(+d.slice(8)), tip: dayName(d), v: v });
+      }
+      return pts;
+    }
+    var groups = {};
+    inRange(from, to).forEach(function (i) {
+      var k = D.days[i].slice(0, 7), v = get(i); if (v == null) return;
+      var g = groups[k] || (groups[k] = { s: 0, n: 0, l: null }); g.s += v; g.n++; g.l = v;
+    });
+    for (var m = from.slice(0, 7); m <= to.slice(0, 7); m = nextMonth(m)) {
+      var g = groups[m], mi = +m.slice(5) - 1;
+      pts.push({ label: MON3[mi], tip: MONTHS[mi] + " " + m.slice(0, 4), v: g ? (kind === "avg" ? g.s / g.n : kind === "last" ? g.l : g.s) : null });
+    }
+    return pts;
+  }
+  function nextMonth(m) { var y = +m.slice(0, 4), mo = +m.slice(5); mo++; if (mo > 12) { mo = 1; y++; } return y + "-" + (mo < 10 ? "0" : "") + mo; }
+
+  function chart(title, pts, unit) {
+    var max = 0, lastIdx = -1, maxIdx = -1;
+    pts.forEach(function (p, i) { if (p.v != null) { if (p.v > max) { max = p.v; maxIdx = i; } lastIdx = i; } });
+    var step = Math.ceil(pts.length / 12);
+    var id = "c" + Math.random().toString(36).slice(2, 8);
+    var cols = pts.map(function (p, i) {
+      var lab = (i === maxIdx || i === lastIdx) && p.v != null ? '<span class="lab">' + fmt(p.v) + "</span>" : "";
+      var bar = p.v == null ? '<span class="miss"></span>' : '<span class="b" style="height:' + Math.max(2, Math.round(p.v / (max || 1) * 118)) + 'px"></span>';
+      var tip = p.tip + ": " + (p.v == null ? "veri yok" : fmt(p.v) + (unit ? " " + unit : ""));
+      return '<button type="button" class="col" data-tip="' + esc(tip) + '" aria-label="' + esc(tip) + '">' + lab + bar + "</button>";
+    }).join("");
+    var axis = pts.map(function (p, i) { return "<span>" + (i % step === 0 ? esc(p.label) : "") + "</span>"; }).join("");
+    return '<figure id="' + id + '"><figcaption>' + esc(title) + '</figcaption><div class="plot">' + cols + '</div><div class="axis">' + axis + '</div><p class="detail">Bir sütuna dokun, rakamı burada görünür.</p></figure>';
+  }
+  document.addEventListener("click", function (e) {
+    var c = e.target.closest && e.target.closest(".col"); if (!c) return;
+    var fig = c.closest("figure");
+    fig.querySelectorAll(".col.sel").forEach(function (x) { x.classList.remove("sel"); });
+    c.classList.add("sel"); fig.querySelector(".detail").textContent = c.getAttribute("data-tip");
+  });
+
+  function tile(k, v, s, accent) {
+    return '<div class="tile"><p class="k">' + esc(k) + '</p><p class="v"' + (accent ? ' style="color:var(--dark)"' : "") + ">" + v + "</p>" + (s ? '<p class="s">' + s + "</p>" : "") + "</div>";
+  }
+  function empty(t) { return '<p class="empty">' + esc(t) + "</p>"; }
+
+  // ---------- çizim ----------
+  function resolveRange() {
+    var t = today(), first = D.days[0] || t;
+    switch (state.r) {
+      case "today": return [t, t, false];
+      case "yesterday": var y = addDays(t, -1); return [y, y, false];
+      case "30": return [addDays(t, -29), t, false];
+      case "month": return [first, t, true];
+      case "custom": return [state.from, state.to, false];
+      default: return [addDays(t, -6), t, false];
+    }
+  }
+
+  function render() {
+    document.querySelectorAll(".ranges button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-r") === state.r)); });
+    $("custom").classList.toggle("open", state.r === "custom");
+    var rr = resolveRange(), from = rr[0], to = rr[1], monthly = rr[2] || (inRange(from, to).length > 62);
+    var single = from === to;
+    $("range-label").textContent = state.r === "month" ? "Ay ay, " + rangeName(from, to) : rangeName(from, to);
+    if (D.updated_at) $("updated").textContent = "Son güncelleme: " + new Date(D.updated_at).toLocaleString("tr-TR", { timeZone: TZ, day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+    var allFrom = D.days[0] || from;
+
+    // İndirme
+    if (has("installs_ios") || has("installs_android")) {
+      var ri = sum("installs_ios", from, to), ra = sum("installs_android", from, to);
+      var ti = sum("installs_ios", allFrom, today()), ta = sum("installs_android", allFrom, today());
+      $("ind").innerHTML = '<div class="heroes"><div><p class="big accent">' + fmt((ri || 0) + (ra || 0)) + '</p><p class="note">' + esc(single ? dayName(from) : "seçilen aralıkta") + " · iPhone " + fmt(ri) + " · Android " + fmt(ra) + '</p></div><div><p class="big">' + fmt((ti || 0) + (ta || 0)) + '</p><p class="note">bugüne kadar · Android ' + fmt(ta) + " · iPhone " + fmt(ti) + "</p></div></div>" +
+        '<div class="charts">' + (single ? "" : chart(monthly ? "Ay ay" : "Günlük", points(installs, from, to, monthly, "sum"))) + "</div>";
+    } else $("ind").innerHTML = empty("RevenueCat bağlantısı kurulunca burada görünür.");
+
+    // Kullanıcı
+    var dauPts = points(function (i) { return series("dau")[i]; }, from, to, monthly, "avg");
+    var dauVals = dauPts.filter(function (p) { return p.v != null; });
+    var dauHero = single ? (dauVals[0] ? dauVals[0].v : null) : (dauVals.length ? dauVals.reduce(function (a, p) { return a + p.v; }, 0) / dauVals.length : null);
+    var kulHtml = '<div class="heroes"><div><p class="big accent">' + fmt(dauHero) + '</p><p class="note">' + (single ? "günlük aktif kişi" : "günlük aktif kişi, ortalama") + "</p></div></div>";
+    if (!has("dau")) kulHtml = empty("PostHog bağlantısı kurulunca günlük aktif kişi burada görünür.");
+    else if (!single) kulHtml += '<div class="charts">' + chart(monthly ? "Ay ay, günlük ortalama" : "Günlük aktif kişi", dauPts, "kişi") + "</div>";
+    kulHtml += '<div class="tiles">' + tile("Yeni hesap", fmt(sum("accounts_new", from, to)), single ? dayName(from) : "seçilen aralıkta") +
+      tile("Toplam hesap", fmt(last("accounts_total", to)), fmt(last("accounts_registered_total", to)) + "'i kayıtlı") + "</div>";
+    $("kul").innerHTML = kulHtml;
+
+    // Halkalar
+    var ev = (sum("event_joins_new", from, to) || 0), web = (sum("event_web_guests_new", from, to) || 0);
+    $("hal").innerHTML = '<div class="tiles">' +
+      tile("Yeni halka", fmt(sum("groups_new", from, to)), "seçilen aralıkta") +
+      tile("Katılım", fmt(sum("group_joins_new", from, to)), "kurucusu dışında, seçilen aralıkta") +
+      tile("Toplam halka", fmt(last("groups_total", to)), fmt(last("groups_multi_member", to)) + "'inde birden çok üye var") +
+      tile("Tek seferlik halka", fmt(sum("events_new", from, to)), "kurulan · " + fmt(ev) + " katılım, " + fmt(web) + " web katılımı" + (last("events_open", to) != null ? " · şu an " + fmt(last("events_open", today())) + " açık" : "")) +
+      "</div>" + (single ? "" : '<div class="charts">' + chart(monthly ? "Yeni halka, ay ay" : "Yeni halka", points(function (i) { return series("groups_new")[i]; }, from, to, monthly, "sum")) +
+      chart(monthly ? "Katılım, ay ay" : "Katılım", points(function (i) { return series("group_joins_new")[i]; }, from, to, monthly, "sum")) + "</div>");
+
+    // Geri dönme
+    var cs = { d1: [0, 0], d3: [0, 0], d7: [0, 0] }, size = 0;
+    inRange(from, to).forEach(function (i) {
+      var n = series("retention_cohort")[i]; if (n == null) return; size += n;
+      ["d1", "d3", "d7"].forEach(function (k) { var v = series("retention_" + k)[i]; if (v != null) { cs[k][0] += v; cs[k][1] += n; } });
+    });
+    if (!has("retention_cohort")) $("ret").innerHTML = empty("PostHog bağlantısı kurulunca burada görünür.");
+    else if (!size) $("ret").innerHTML = empty("Bu aralıkta uygulamayı ilk kez açan kişi ölçülmedi.");
+    else {
+      var rows = [["1. gün", "d1"], ["3. gün", "d3"], ["7. gün", "d7"]].map(function (r) {
+        var c = cs[r[1]];
+        if (!c[1]) return '<div class="retrow"><span class="l">' + r[0] + '</span><span class="t" style="border:1px dashed var(--muted);background:none"></span><span class="p" style="width:auto;font-weight:400;color:var(--muted)">süresi dolmadı</span></div>';
+        var p = Math.round(c[0] / c[1] * 100);
+        return '<div class="retrow"><span class="l">' + r[0] + '</span><span class="t"><span class="f" style="display:block;width:' + p + '%"></span></span><span class="p">%' + p + "</span></div>";
+      }).join("");
+      $("ret").innerHTML = '<p class="note" style="margin:0">' + esc(single ? dayName(from) : "Seçilen aralıkta") + " uygulamayı ilk kez açan " + fmt(size) + ' kişiden</p><div class="ret">' + rows + "</div>";
+    }
+
+    // Premium ve gelir
+    var rcReady = has("paid_actives") || has("revenue_net");
+    $("pre").innerHTML = '<div class="tiles">' +
+      tile("Ücretli Premium", rcReady ? fmt(last("paid_actives", to)) : "–", "aktif abonelik", true) +
+      tile("Hediye Premium", fmt(last("gift_premium", to)), "testçi ve promosyon") +
+      tile("Gelir, net", rcReady ? money(sum("revenue_net", from, to)) : "–", "brüt " + (rcReady ? money(sum("revenue_gross", from, to)) : "–") + " · seçilen aralıkta") +
+      tile("Aylık düzenli gelir", rcReady ? money(last("mrr", to)) : "–", "yıllık abonelikler aya bölünür") +
+      "</div>" + (rcReady && !single ? '<div class="charts">' + chart(monthly ? "Net gelir, ay ay" : "Net gelir", points(function (i) { return series("revenue_net")[i]; }, from, to, monthly, "sum"), "$") + "</div>" : "") +
+      (rcReady ? "" : empty("Ücretli Premium ve gelir RevenueCat bağlantısı kurulunca görünür."));
+
+    // Puanlar
+    var stores = [["as_tr", "App Store · Türkiye"], ["as_de", "App Store · Almanya"], ["gp_tr", "Google Play · Türkiye"], ["gp_de", "Google Play · Almanya"]];
+    $("puan").innerHTML = has("rating_as_tr") || has("rating_gp_tr") ? '<div class="tiles">' + stores.map(function (s) {
+      var v = last("rating_" + s[0], to), n = last("rating_" + s[0] + "_n", to);
+      var star = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="vertical-align:-2px;margin-right:6px"><path d="M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.6-5.1-2.7-5.1 2.7 1-5.6-4.1-4 5.7-.8z" fill="#a08a50"/></svg>';
+      return tile(s[1], v == null ? "–" : star + v.toLocaleString("tr-TR", { minimumFractionDigits: 1, maximumFractionDigits: 2 }), n == null ? "" : fmt(n) + " oy");
+    }).join("") + "</div>" : empty("Puanlar ilk okumadan sonra burada görünür.");
+  }
+
+  document.querySelectorAll(".ranges button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      state.r = b.getAttribute("data-r");
+      if (state.r === "custom") {
+        var t = today();
+        if (!state.from) { state.from = addDays(t, -13); state.to = t; }
+        $("c-from").value = state.from; $("c-to").value = state.to;
+      }
+      if (D) render();
+    });
+  });
+  $("custom").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var a = $("c-from").value, b = $("c-to").value; if (!a || !b) return;
+    if (a > b) { var x = a; a = b; b = x; }
+    state.from = a; state.to = b; render();
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>
