@@ -8,7 +8,7 @@ lang: fr
 # Politique de confidentialité
 
 **Date d'entrée en vigueur :** 3 mai 2026<br>
-**Dernière mise à jour :** 15 décembre 2026
+**Dernière mise à jour :** 28 décembre 2026
 
 Manevi Halka (« l'Application », « nous ») accorde une grande importance à ta vie privée. La présente politique explique quelles informations nous collectons lorsque tu utilises l'Application, comment nous les utilisons et quels droits tu as.
 
@@ -291,7 +291,10 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   lecture » dans la khatma de la Lecture commune, sans ton nom. Le dhikr de la
   semaine est l'un des dhikrs mondiaux : si tu le comptes sur l'écran mondial, ton
   nombre s'ajoute aussi au total hebdomadaire du cercle, et si tu le comptes dans
-  le cercle, il s'ajoute aussi au compteur mondial
+  le cercle, il s'ajoute aussi au compteur mondial. Quand ta nouvelle part
+  arrive, tu reçois une notification push le vendredi. Tu peux la désactiver
+  avec l'interrupteur « Rappel » dans le menu du cercle ; ce choix est conservé
+  avec ton adhésion
 - **Lorsque tu nous écris :** l'option « Donner ton avis » de l'application ouvre
   un brouillon adressé à support@manevihalka.app dans ta propre application de
   messagerie ; l'application n'envoie rien en ton nom. Si tu envoies l'e-mail,

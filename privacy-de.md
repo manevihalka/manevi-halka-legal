@@ -8,7 +8,7 @@ lang: de
 # Datenschutzerklärung
 
 **Gültig ab:** 3. Mai 2026<br>
-**Zuletzt aktualisiert:** 15. Dezember 2026
+**Zuletzt aktualisiert:** 28. Dezember 2026
 
 Manevi Halka („die App", „wir", „uns") schätzt deine Privatsphäre. Diese
 Erklärung beschreibt, welche Informationen wir bei der Nutzung der App
@@ -305,7 +305,10 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   Chatma des gemeinsamen Lesens ohne deinen Namen als „wird gelesen“. Der Dhikr
   der Woche ist einer der globalen Dhikrs: Zählst du ihn auf der globalen Seite,
   wird deine Zahl auch zur Wochensumme des Kreises addiert; zählst du ihn im
-  Kreis, auch zum globalen Zähler
+  Kreis, auch zum globalen Zähler. Wenn dein neuer Anteil da ist, erhältst du
+  freitags eine Push-Benachrichtigung. Du kannst sie im Menü des Kreises mit dem
+  Schalter „Erinnerung“ ausschalten; diese Einstellung wird mit deiner
+  Mitgliedschaft gespeichert
 - **Wenn du uns schreibst:** Die Option „Feedback senden“ in der App öffnet in
   deiner eigenen E-Mail-App einen Entwurf an support@manevihalka.app; die App
   sendet nichts in deinem Namen. Wenn du die E-Mail abschickst, verwenden wir

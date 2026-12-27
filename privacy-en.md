@@ -8,7 +8,7 @@ lang: en
 # Privacy Policy
 
 **Effective date:** May 3, 2026<br>
-**Last updated:** December 15, 2026
+**Last updated:** December 28, 2026
 
 Manevi Halka ("the App", "we", "us") values your privacy. This policy explains
 what information we collect when you use the App, how we use it, and what
@@ -268,7 +268,9 @@ rights you have.
   without your name. The dhikr of the week is one of the global dhikrs: when you
   count it on the global screen, your count is also added to the circle's weekly
   total, and when you count it in the circle, it is also added to the global
-  counter
+  counter. When your new share arrives, you receive one push notification on
+  Friday. You can turn it off with the "Reminder" switch in the circle's menu;
+  this choice is stored with your membership
 - **When you write to us:** The "Send feedback" option in the app opens a draft to
   support@manevihalka.app in your own email app; the app sends nothing on your
   behalf. If you send the email, we use your email address, your message and the

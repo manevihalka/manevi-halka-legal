@@ -8,7 +8,7 @@ lang: tr
 # Gizlilik Politikası
 
 **Yürürlük tarihi:** 3 Mayıs 2026<br>
-**Son güncelleme:** 15 Aralık 2026
+**Son güncelleme:** 28 Aralık 2026
 
 Manevi Halka ("Uygulama", "biz", "bize") gizliliğine önem verir. Bu politika,
 Uygulamayı kullanırken hangi bilgileri topladığımızı, nasıl kullandığımızı ve
@@ -254,7 +254,9 @@ haklarının neler olduğunu açıklar.
   verilen sayfalar Ortak Okuma hatminde, adın olmadan "okunuyor" olarak görünür.
   Haftanın zikri Küresel zikirlerden biridir: onu Küresel ekranında saydığında
   sayın halkanın haftalık toplamına da, halkada saydığında Küresel sayaca da
-  eklenir
+  eklenir. Yeni payın geldiğinde Cuma günü sana bir push bildirimi gider.
+  Halkanın menüsündeki "Hatırlatma" düğmesiyle kapatabilirsin; bu tercihin
+  üyeliğinle birlikte saklanır
 - **Bize yazdığında:** Uygulamadaki "Görüşünü yaz" seçeneği, kendi e-posta
   uygulamanda support@manevihalka.app adresine bir taslak açar; uygulama senin
   adına hiçbir şey göndermez. E-postayı gönderirsen e-posta adresini, yazdığın
