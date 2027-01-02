@@ -8,7 +8,7 @@ lang: en
 # Privacy Policy
 
 **Effective date:** May 3, 2026<br>
-**Last updated:** December 28, 2026
+**Last updated:** January 2, 2027
 
 Manevi Halka ("the App", "we", "us") values your privacy. This policy explains
 what information we collect when you use the App, how we use it, and what
@@ -39,7 +39,10 @@ rights you have.
 - **Cross-device backup:** The personal worship records and reading preferences you
   keep while signed in are backed up on our servers so they are not lost when you
   change devices. This backup includes: **your prayer and supererogatory (nafl)
-  tracking records**, your prayer tracking preferences, **your Garden of
+  tracking records** (which prayers you prayed, the ones you marked as prayed
+  after their time, and when the breaks you take in My Prayers begin and end;
+  the reason for a break is not asked), your prayer tracking preferences, **your
+  Garden of
   Intentions** (the intentions you plant; for each one its rhythm, minimum step,
   plant and the deed it is linked to; the breaks you take; and, only for the deeds
   you link to your garden, day by day amounts: Qur'an pages you read in the app,
@@ -58,8 +61,9 @@ rights you have.
   removed from the backup and each device keeps its current settings. If you use the
   same account on more than one device, these records are kept in sync between them;
   notification and reminder settings are not part of this backup and stay separate on
-  each device. In your Garden of Intentions, the sentence you write for an intention
-  and the names you give your intentions are added to this backup **only if you turn
+  each device. In your Garden of Intentions, the sentence you write for an
+  intention, the names you give your intentions and the notes you leave yourself
+  to read again on a day you choose are added to this backup **only if you turn
   this on**, with the "Your written intentions" row on the garden screen. The option
   is off at first and does not appear in guest use (before the account is secured).
   Your choice is also kept in the backup so your other devices on the account follow
@@ -243,6 +247,11 @@ rights you have.
   read); on Android no permission is needed. A copy you save or share leaves the
   app and is subject to the rules of the app you saved it to or the service you
   shared it with
+- **Sharing story cards:** In some stories you can share the cards we prepared or save them to your phone. This happens only when
+  you tap the button. The cards do not contain your name, your answers or your intention. On iPhone, saving asks only for permission
+  to **add** photos; on Android no permission is needed. "Add to your Instagram story" hands the card to the Instagram app on your
+  phone (on iPhone the card stays on the clipboard for up to 5 minutes for this). The copy you share is subject to the rules of the
+  service you share it with.
 - **Guest members without the app:** A circle's admin can add someone close to
   them who does not use the app to the circle as a guest member. For this, only
   the name the admin enters is stored (no surname needed); the guest's phone
@@ -318,7 +327,12 @@ rights you have.
   your name (not the name you typed), the outcome of the join-with-code screen, and your
   answer to the optional one-question survey. These events are sent with a random number unique
   to this installation; your account ID, email, location and notification token are not
-  included, and location lookup is turned off. **The content of your worship** (which surah,
+  included, and location lookup is turned off. Once a month, the designs
+  selected in the app are also counted: color theme, backdrop, Prayer circle,
+  Prayer screen, Home cards, widgets and the live prayer time, Quran page and
+  listening scene, dhikr counter and tasbih, Qibla compass. This count does not
+  include the installation number either, and each count is sent with a
+  single-use number. **The content of your worship** (which surah,
   dua or dhikr) and **its amount** (pages, counts) are not sent; prayer check-offs are never
   sent. When you turn analytics off, these events stop too and the random number is deleted
   from your device.
@@ -596,6 +610,8 @@ data is stored locally on your device:
 - Your dhikr streak, the prayer-bead strand of dhikr lists you marked "I recite this every day" (the days on which you finished the list), the counts of the last two weeks behind "Your week" on the home screen (Quran pages, dhikr, tasbihat, memorization days) and, during the three blessed months, a day-by-day record of these counts from the start of Rajab to the end of Eid al-Fitr (stored until the next Rajab): kept only on your device; never sent to our servers and not synced between your devices. These records and the surahs you read last are not deleted when you sign out but kept on this device linked to your account: they come back when you sign in with the same account and are not shown when someone signs in with another account. They are deleted when you delete your account, remove the device under My devices or uninstall the app
 - The monthly goals you set on the Three Months screen (the practice, the daily or weekly amount, the monthly total and the intention you linked; for a goal of your own, the name you write and the days you mark it done), the month in which each intention in your Garden of Intentions began and its monthly summaries during the three blessed months (on how many days and how much you did that month), and the Hajah prayers you mark (the day and the number of rak'ahs): kept only on this device, separately on each device. Monthly goals are kept for the three blessed months of the current and the previous Hijri year, the records of an intention for as long as it stays in your garden, and the Hajah prayer records for the last 400 days. These records stay on this device linked to your account when you sign out: they come back when you sign in with the same account and are not shown when someone signs in with another account. They are deleted when you delete your account, remove the device under My devices or uninstall the app
 - The "Note to self" notes you write on days in the Three Months calendar: kept only on this device, in the app's own folder. If your phone's own backup (iCloud or Google backup) is on, your notes are included in it and move to your new phone with that backup. They stay on this device when you sign out, and are deleted when you delete your account, remove the device under My devices or uninstall the app
+- What you keep on the "Namaza Başlıyorum" path, our forty-day companion for starting to pray, currently available in Turkish (the path you chose and the day you started, your prayer rug, where you placed the flowers on your panel, your answers to its questions, the notes you write to yourself, the days you paused and the prayers you added to your missed-prayer count): kept only on this device. If your iPhone's own backup (iCloud) is on, it is included in that backup. When you pause the path, the prayer intention in your garden rests too; that pause is backed up like the other pauses in your garden (section 2.1). The rug, panel or film you share is prepared on your device and goes where you choose to send it. This record stays on this device when you sign out, and is deleted when you delete your account, remove the device under My devices or uninstall the app
+- What you write in My calendar (the text, its day, its prayer time or hour, how it repeats and its reminder; including your earlier "My day" notes), the prayer time, hour and reminder you give here to one of your tasks in the app, the days you mark as done and the sentences you write on days: kept only on this device, separately on each device. Past items and marks are deleted automatically after 120 days; repeating items, items without a day and your sentences stay until you delete them. Reminders are set on this device, and the notification shows the text of the item. They stay on this device when you sign out, except the reminders you set for your tasks, which are removed; everything is deleted when you delete your account, remove the device under My devices or uninstall the app
 - Recitation files you download (offline listening) and temporary copies of recently played verses. Under the provider's terms they are kept for at most 6 days and refreshed whenever you are online; you can delete downloads in the app
 - Landscape videos you download for the listening scene: they are downloaded from Manevi Halka's file server (Supabase, section 4) only when you choose to, without your account details being sent. These files are the same for everyone and contain no personal data; they stay in a cache folder on your device that is not backed up and are shown only inside the app, behind the verses. You can delete them in the app, and the operating system may also remove them when space runs low
 

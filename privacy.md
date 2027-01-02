@@ -8,7 +8,7 @@ lang: tr
 # Gizlilik Politikası
 
 **Yürürlük tarihi:** 3 Mayıs 2026<br>
-**Son güncelleme:** 28 Aralık 2026
+**Son güncelleme:** 2 Ocak 2027
 
 Manevi Halka ("Uygulama", "biz", "bize") gizliliğine önem verir. Bu politika,
 Uygulamayı kullanırken hangi bilgileri topladığımızı, nasıl kullandığımızı ve
@@ -39,7 +39,10 @@ haklarının neler olduğunu açıklar.
 - **Cihazlar arası yedekleme:** Hesabına bağlı olarak tuttuğun kişisel ibadet
   kayıtları ve okuma tercihlerin, cihaz değiştirdiğinde kaybolmasın diye
   sunucularımızda yedeklenir. Bu yedek şunları içerir: **namaz ve nafile takibi
-  kayıtların**, namaz takibi tercihlerin, **Niyet Bahçen** (diktiğin niyetler; her
+  kayıtların** (hangi vakitleri kıldığın, vaktinden sonra kıldığını
+  işaretlediklerin ve Namazlarım'da verdiğin araların başlangıcı ile bitişi;
+  aranın sebebi sorulmaz), namaz takibi tercihlerin, **Niyet Bahçen** (diktiğin
+  niyetler; her
   birinin ritmi, asgari adımı, bitkisi ve bağlı olduğu amel; verdiğin aralar; ve
   yalnızca bahçene bağladığın ameller için gün gün miktarlar: uygulamada okuduğun
   Kuran sayfası, çektiğin zikir, tamamladığın vird, ezber çalıştığın gün, Kitaplık'ta
@@ -55,8 +58,9 @@ haklarının neler olduğunu açıklar.
   kapattığında bu ayarlar yedekten silinir ve her cihazda o anki hâliyle kalır.
   Aynı hesabı birden fazla cihazda kullanıyorsan bu
   kayıtlar cihazların arasında eşitlenir; bildirim ve hatırlatma ayarları bu yedeğe
-  girmez, her cihazda ayrı tutulur. Niyet Bahçende niyetine yazdığın cümle ve
-  kendi verdiğin niyet adları bu yedeğe **yalnızca sen açarsan** girer: bahçe
+  girmez, her cihazda ayrı tutulur. Niyet Bahçende niyetine yazdığın cümle,
+  kendi verdiğin niyet adları ve seçtiğin gün yeniden okumak için kendine
+  bıraktığın notlar bu yedeğe **yalnızca sen açarsan** girer: bahçe
   ekranındaki "Niyet yazıların" satırından. Bu seçenek başlangıçta kapalıdır ve
   misafir kullanımda (hesap güvenceye alınmadan önce) görünmez. Seçimin de yedekte
   tutulur ki hesabının diğer cihazları ona uysun; kapattığında bu yazılar yedekten
@@ -231,6 +235,10 @@ haklarının neler olduğunu açıklar.
   arşivin okunmaz), Android'de izin gerekmez. Kaydettiğin ya da paylaştığın kopya
   uygulamanın dışına çıkar; ona kaydettiğin uygulamanın ya da paylaştığın
   hizmetin kendi kuralları uygulanır
+- **Hikâye kartlarını paylaşma:** Bazı hikâyelerde hazırladığımız kartları paylaşabilir ya da telefonuna kaydedebilirsin. Bu
+  yalnızca sen düğmeye dokununca olur. Kartlarda adın, cevapların ya da niyetin bulunmaz. iPhone'da kaydederken yalnızca fotoğraf
+  **ekleme** izni istenir, Android'de izin gerekmez. "Instagram hikâyene ekle" düğmesi kartı telefonundaki Instagram uygulamasına
+  verir (iPhone'da bunun için kart en çok 5 dakika panoda kalır). Paylaştığın kopyaya, paylaştığın hizmetin kuralları uygulanır.
 - **Uygulaması olmayan misafir üyeler:** Halka yöneticisi, uygulamayı kullanmayan
   bir yakınını halkaya misafir üye olarak ekleyebilir. Bunun için yalnızca
   yöneticinin girdiği ad saklanır (soyadı gerekmez); misafirin telefon numarası,
@@ -302,7 +310,12 @@ haklarının neler olduğunu açıklar.
   edilmediği (yazdığın ad değil), davet koduyla katılma ekranının sonucu ve
   isteğe bağlı tek soruluk ankete verdiğin cevap. Bu olaylar bu kuruluma özel rastgele
   bir numarayla gönderilir; hesap kimliğin, e-postan, konumun ve bildirim tokenin
-  eklenmez, konum çıkarımı kapalıdır. **İbadetinin içeriği** (hangi sure, dua ya da zikir)
+  eklenmez, konum çıkarımı kapalıdır. Ayda bir kez de uygulamada hangi
+  tasarımların seçili olduğu sayılır: renk teması, zemin, namaz dairesi, Namaz
+  ekranı, Ana Sayfa kartları, widget'lar ve canlı vakit, Kur'an sayfası ve
+  dinleme sahnesi, zikir sayacı ve tesbih, kıble pusulası. Bu sayıma kuruluma
+  özel numara da eklenmez, her sayım tek kullanımlık bir numarayla gider.
+  **İbadetinin içeriği** (hangi sure, dua ya da zikir)
   ve **miktarı** (sayfa, sayı) gönderilmez; namaz işaretlemeleri hiç gönderilmez.
   Analitiği kapattığında bu olaylar da durur ve rastgele numara cihazından silinir.
 
@@ -577,6 +590,8 @@ yerel veriler cihazında saklanır:
 - Zikir serin, "Her gün çekiyorum" dediğin zikir listelerinin tesbih ipi (listenin hangi günlerde bittiği), Ana Sayfa'daki "Bu haftan" özetinin son iki haftalık sayımları (Kur'an sayfası, zikir, tesbihat, ezber günü) ve üç aylarda bu sayımların Recep'in başından Ramazan Bayramı'nın sonuna kadar gün gün kaydı (bir sonraki Recep'e kadar saklanır): yalnızca cihazında tutulur; sunucularımıza gönderilmez ve cihazlarının arasında eşitlenmez. Bu kayıtlar ve son okuduğun sureler hesabından çıktığında silinmez, bu cihazda hesabına bağlı olarak saklanır: aynı hesapla girdiğinde geri gelir, başka bir hesapla girildiğinde görünmez. Hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
 - Üç Aylar ekranında kurduğun ay hedefleri (amel, günlük ya da haftalık miktar, ay toplamı ve bağladığın niyet; kendi hedefinde yazdığın ad ve onu yaptığını işaretlediğin günler), Niyet Bahçendeki niyetlerinin hangi ayda başladığı ve üç aylardaki ay özetleri (o ay kaç gün ve ne kadar yaptığın), ve işaretlediğin hâcet namazları (gün ve rekât sayısı): yalnızca bu cihazında tutulur, her cihazda ayrıdır. Ay hedefleri içinde bulunduğun ve bir önceki hicri yılın üç ayları için, niyetlerine ait kayıtlar niyet bahçende durduğu sürece, hâcet namazı kayıtları son 400 gün için saklanır. Bu kayıtlar hesabından çıktığında da bu cihazda hesabına bağlı olarak saklanır: aynı hesapla girdiğinde geri gelir, başka bir hesapla girildiğinde görünmez. Hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
 - Üç Aylar takviminde günlere yazdığın "Kendime not" notları: yalnızca bu cihazında, uygulamanın kendi klasöründe tutulur. Telefonunun kendi yedeği (iCloud ya da Google yedeği) açıksa notların o yedeğe girer ve yeni telefonuna yedekle geçer. Hesabından çıktığında bu cihazda kalır; hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
+- "Namaza Başlıyorum" yolunda tuttukların (seçtiğin yol ve başladığın gün, seccaden, levhana koyduğun çiçeklerin yerleri, sorulara verdiğin cevaplar, kendine yazdığın notlar, ara verdiğin günler ve kaza sayına eklediğin vakitler): yalnızca bu cihazında tutulur. iPhone'unun kendi yedeği (iCloud) açıksa o yedeğe girer. Yolda ara verdiğinde bahçendeki namaz niyeti de dinlenir; bu ara, bahçendeki öteki aralar gibi yedeklenir (bölüm 2.1). Paylaştığın seccade, levha ve film cihazında hazırlanır, senin seçtiğin yere gider. Hesabından çıktığında bu kayıt bu cihazda kalır; hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
+- Takvimim'e yazdığın işler (yazısı, günü, vakti ya da saati, tekrarı ve hatırlatması; önceki "Bugünüm" notların dahil), uygulamadaki bir görevine burada verdiğin vakit, saat ve hatırlatma, yaptığını işaretlediğin günler ve günlere yazdığın cümleler: yalnızca bu cihazında tutulur, her cihazda ayrıdır. Günü geçmiş işler ve işaretler 120 gün sonra kendiliğinden silinir; tekrar eden ve günü belli olmayan işlerin ile cümlelerin sen silene kadar durur. Hatırlatmalar bu cihazda kurulur ve bildirimde işin yazısı görünür. Hesabından çıktığında bu cihazda kalır, yalnız görevlerine kurduğun hatırlatmalar silinir; hesabını sildiğinde, cihazı Cihazlarım'dan çıkardığında ya da uygulamayı kaldırdığında silinir
 - İndirdiğin tilavet dosyaları (çevrimdışı dinleme) ve son dinlenen ayetlerin geçici kopyaları. Kaynağın şartları gereği en fazla 6 gün saklanır ve internete bağlandıkça yenilenir; indirmeleri uygulama içinden silebilirsin
 - Dinleme sahnesi için indirdiğin manzara videoları: yalnızca sen indirmeyi seçtiğinde, Manevi Halka'nın dosya sunucusundan (Supabase, bölüm 4) hesap bilgin gönderilmeden iner. Herkes için aynı olan bu dosyalar kişisel veri taşımaz; cihazında yedeğe girmeyen önbellek klasöründe durur ve yalnızca uygulamanın içinde, ayetlerin arkasında gösterilir. Uygulama içinden silebilirsin, yer daraldığında işletim sistemi de silebilir
 

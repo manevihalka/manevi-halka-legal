@@ -8,7 +8,7 @@ lang: de
 # Datenschutzerklärung
 
 **Gültig ab:** 3. Mai 2026<br>
-**Zuletzt aktualisiert:** 28. Dezember 2026
+**Zuletzt aktualisiert:** 2. Januar 2027
 
 Manevi Halka („die App", „wir", „uns") schätzt deine Privatsphäre. Diese
 Erklärung beschreibt, welche Informationen wir bei der Nutzung der App
@@ -40,8 +40,11 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
 - **Geräteübergreifende Sicherung:** Die persönlichen Andachtsaufzeichnungen und
   Leseeinstellungen, die du in deinem Konto führst, werden auf unseren Servern
   gesichert, damit sie bei einem Gerätewechsel nicht verloren gehen. Diese Sicherung
-  umfasst: **deine Aufzeichnungen zum Gebets- und Nafl-Tracking**, deine Einstellungen
-  für die Gebetsverfolgung, **deinen Garten der Absichten** (die Absichten, die du
+  umfasst: **deine Aufzeichnungen zum Gebets- und Nafl-Tracking** (welche Gebete
+  du verrichtet hast, welche du als nach der Zeit gebetet markiert hast, sowie
+  Beginn und Ende der Pausen, die du unter „Meine Gebete“ einlegst; nach dem
+  Grund einer Pause wird nicht gefragt), deine Einstellungen für die
+  Gebetsverfolgung, **deinen Garten der Absichten** (die Absichten, die du
   pflanzt; für jede ihr Rhythmus, ihr Mindestschritt, ihre Pflanze und die Tat, mit
   der sie verbunden ist; die Pausen, die du einlegst; und, nur für die Taten, die du
   mit deinem Garten verbindest, Mengen Tag für Tag: in der App gelesene Koranseiten,
@@ -62,8 +65,10 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   dasselbe Konto auf mehreren
   Geräten, werden diese Aufzeichnungen zwischen ihnen abgeglichen; Benachrichtigungs- und
   Erinnerungseinstellungen gehören nicht zu dieser Sicherung und gelten für jedes Gerät
-  einzeln. In deinem Garten der Absichten kommen der Satz, den du zu einer Absicht
-  schreibst, und die Namen, die du deinen Absichten gibst, **nur dann** in diese
+  einzeln. In deinem Garten der Absichten kommen der Satz, den du zu einer
+  Absicht schreibst, die Namen, die du deinen Absichten gibst, und die Notizen,
+  die du dir hinterlässt, um sie an einem selbst gewählten Tag wieder zu lesen,
+  **nur dann** in diese
   Sicherung, **wenn du es einschaltest**: mit der Zeile „Deine geschriebenen
   Absichten“ auf dem Gartenbildschirm. Die Option ist zunächst ausgeschaltet und
   erscheint bei der Nutzung als Gast (bevor das Konto gesichert ist) nicht. Auch deine
@@ -278,6 +283,11 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   Android ist keine Berechtigung nötig. Eine gesicherte oder geteilte Kopie verlässt
   die App; für sie gelten die Regeln der App, in der du sie sicherst, oder des
   Dienstes, mit dem du sie teilst
+- **Karten aus Geschichten teilen:** In manchen Geschichten kannst du von uns vorbereitete Karten teilen oder auf deinem Telefon
+  sichern. Das geschieht nur, wenn du auf die Schaltfläche tippst. Die Karten enthalten weder deinen Namen noch deine Antworten oder
+  deine Absicht. Auf dem iPhone wird beim Sichern nur die Erlaubnis zum **Hinzufügen** von Fotos abgefragt, unter Android ist keine
+  Erlaubnis nötig. „In deine Instagram-Story“ übergibt die Karte an die Instagram-App auf deinem Telefon (auf dem iPhone liegt sie
+  dafür höchstens 5 Minuten in der Zwischenablage). Für die geteilte Kopie gelten die Regeln des jeweiligen Dienstes.
 - **Gastmitglieder ohne die App:** Die Leitung eines Kreises kann jemanden aus
   ihrem Umfeld, der die App nicht nutzt, als Gastmitglied in den Kreis aufnehmen.
   Dafür wird nur der Name gespeichert, den die Leitung eingibt (ein Nachname ist
@@ -364,7 +374,13 @@ erheben, wie wir sie verwenden und welche Rechte dir zustehen.
   beitreten" und deine Antwort auf die freiwillige Umfrage mit einer Frage. Diese Ereignisse
   werden mit einer zufälligen, nur für diese Installation geltenden Nummer gesendet; deine
   Konto-ID, E-Mail, dein Standort und dein Benachrichtigungs-Token werden nicht mitgesendet,
-  die Standortermittlung ist ausgeschaltet. **Der Inhalt deines Gebets** (welche Sure, welches
+  die Standortermittlung ist ausgeschaltet. Einmal im Monat wird außerdem
+  gezählt, welche Designs in der App ausgewählt sind: Farbthema, Hintergrund,
+  Gebetskreis, Gebetsbildschirm, Karten der Startseite, Widgets und
+  Live-Gebetszeit, Koranseite und Hörszene, Dhikr-Zähler und Tasbih,
+  Qibla-Kompass. Auch die Installationsnummer ist dabei nicht enthalten; jede
+  Zählung wird mit einer einmalig verwendeten Nummer gesendet. **Der Inhalt
+  deines Gebets** (welche Sure, welches
   Bittgebet oder welcher Dhikr) und **seine Menge** (Seiten, Zahlen) werden nicht gesendet;
   Gebetsmarkierungen werden nie gesendet. Wenn du die Analyse ausschaltest, enden auch diese
   Ereignisse und die zufällige Nummer wird von deinem Gerät gelöscht.
@@ -678,6 +694,8 @@ Gerät gespeichert:
 - Deine Dhikr-Serie, die Gebetskette der Dhikr-Listen, die du mit „Ich spreche das jeden Tag“ markiert hast (an welchen Tagen du die Liste beendet hast), die Zählungen der letzten zwei Wochen hinter „Deine Woche“ auf dem Startbildschirm (Koranseiten, Dhikr, Tasbihat, Tage mit Auswendiglernen) und in den drei gesegneten Monaten eine tägliche Aufzeichnung dieser Zählungen vom Beginn des Radschab bis zum Ende des Ramadanfests (aufbewahrt bis zum nächsten Radschab): nur auf deinem Gerät gespeichert; nicht an unsere Server gesendet und nicht zwischen deinen Geräten abgeglichen. Diese Einträge und die zuletzt gelesenen Suren werden beim Abmelden nicht gelöscht, sondern auf diesem Gerät mit deinem Konto verknüpft aufbewahrt: Meldest du dich mit demselben Konto wieder an, sind sie wieder da; bei einer Anmeldung mit einem anderen Konto werden sie nicht angezeigt. Sie werden gelöscht, wenn du dein Konto löschst, das Gerät unter „Meine Geräte“ entfernst oder die App deinstallierst
 - Die Monatsziele, die du auf dem Bildschirm „Die drei Monate“ festlegst (die Handlung, die tägliche oder wöchentliche Menge, die Monatssumme und die verknüpfte Absicht; bei einem eigenen Ziel der Name, den du schreibst, und die Tage, an denen du es als erledigt markierst), der Monat, in dem jede Absicht in deinem Garten der Absichten begonnen hat, und ihre Monatsübersichten in den drei gesegneten Monaten (an wie vielen Tagen und wie viel du in dem Monat getan hast), und die Hadscha-Gebete, die du markierst (Tag und Anzahl der Rak'as): nur auf diesem Gerät gespeichert, auf jedem Gerät getrennt. Monatsziele werden für die drei gesegneten Monate des laufenden und des vorigen Hidschra-Jahres aufbewahrt, die Einträge einer Absicht, solange sie in deinem Garten steht, und die Einträge zum Hadscha-Gebet für die letzten 400 Tage. Beim Abmelden bleiben diese Einträge auf diesem Gerät mit deinem Konto verknüpft: Meldest du dich mit demselben Konto wieder an, sind sie wieder da; bei einer Anmeldung mit einem anderen Konto werden sie nicht angezeigt. Sie werden gelöscht, wenn du dein Konto löschst, das Gerät unter „Meine Geräte“ entfernst oder die App deinstallierst
 - Die Notizen „Notiz an mich“, die du im Kalender „Die drei Monate“ zu einzelnen Tagen schreibst: nur auf diesem Gerät gespeichert, im eigenen Ordner der App. Ist die eigene Sicherung deines Telefons (iCloud- oder Google-Sicherung) eingeschaltet, sind deine Notizen darin enthalten und kommen mit dieser Sicherung auf dein neues Telefon. Beim Abmelden bleiben sie auf diesem Gerät; sie werden gelöscht, wenn du dein Konto löschst, das Gerät unter „Meine Geräte“ entfernst oder die App deinstallierst
+- Was du auf dem Weg „Namaza Başlıyorum“ festhältst, unserer vierzigtägigen Begleitung für den Beginn mit dem Gebet, derzeit auf Türkisch verfügbar (der gewählte Weg und der Tag, an dem du begonnen hast, dein Gebetsteppich, die Plätze der Blumen auf deiner Tafel, deine Antworten auf die Fragen, die Notizen an dich selbst, die Tage deiner Pause und die Gebete, die du deiner Nachholzahl hinzugefügt hast): nur auf diesem Gerät gespeichert. Ist die eigene Sicherung deines iPhones (iCloud) eingeschaltet, ist es darin enthalten. Wenn du auf dem Weg pausierst, ruht auch die Gebetsabsicht in deinem Garten; diese Pause wird wie die anderen Pausen in deinem Garten gesichert (Abschnitt 2.1). Der Teppich, die Tafel oder der Film, den du teilst, entsteht auf deinem Gerät und geht dorthin, wohin du ihn schickst. Beim Abmelden bleibt dieser Eintrag auf diesem Gerät; er wird gelöscht, wenn du dein Konto löschst, das Gerät unter „Meine Geräte“ entfernst oder die App deinstallierst
+- Was du in „Mein Kalender“ einträgst (der Text, sein Tag, seine Gebetszeit oder Uhrzeit, die Wiederholung und die Erinnerung; auch deine früheren Notizen aus „Mein Tag“), die Gebetszeit, Uhrzeit und Erinnerung, die du hier einer deiner Aufgaben in der App gibst, die Tage, an denen du etwas als erledigt markierst, und die Sätze, die du zu Tagen schreibst: nur auf diesem Gerät gespeichert, auf jedem Gerät getrennt. Vergangene Einträge und Markierungen werden nach 120 Tagen automatisch gelöscht; wiederkehrende Einträge, Einträge ohne festen Tag und deine Sätze bleiben, bis du sie löschst. Erinnerungen werden auf diesem Gerät eingerichtet, und die Mitteilung zeigt den Text des Eintrags. Beim Abmelden bleibt alles auf diesem Gerät, nur die Erinnerungen zu deinen Aufgaben werden entfernt; es wird gelöscht, wenn du dein Konto löschst, das Gerät unter „Meine Geräte“ entfernst oder die App deinstallierst
 - Heruntergeladene Rezitationen (Offline hören) und temporäre Kopien zuletzt gehörter Verse. Nach den Bedingungen des Anbieters werden sie höchstens 6 Tage gespeichert und erneuert, sobald du online bist; Downloads kannst du in der App löschen
 - Landschaftsvideos, die du für die Hörszene herunterlädst: Sie werden nur auf deinen Wunsch vom Dateiserver von Manevi Halka (Supabase, Abschnitt 4) geladen, ohne dass deine Kontodaten übermittelt werden. Diese Dateien sind für alle gleich und enthalten keine personenbezogenen Daten; sie liegen in einem Cache-Ordner auf deinem Gerät, der nicht gesichert wird, und werden nur in der App hinter den Versen gezeigt. Du kannst sie in der App löschen, bei Platzmangel kann auch das Betriebssystem sie entfernen
 

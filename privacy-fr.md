@@ -8,7 +8,7 @@ lang: fr
 # Politique de confidentialité
 
 **Date d'entrée en vigueur :** 3 mai 2026<br>
-**Dernière mise à jour :** 28 décembre 2026
+**Dernière mise à jour :** 2 janvier 2027
 
 Manevi Halka (« l'Application », « nous ») accorde une grande importance à ta vie privée. La présente politique explique quelles informations nous collectons lorsque tu utilises l'Application, comment nous les utilisons et quels droits tu as.
 
@@ -38,7 +38,10 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   préférences de lecture que tu conserves dans ton compte sont sauvegardés sur
   nos serveurs afin de ne pas être perdus lors d'un changement d'appareil. Cette
   sauvegarde comprend : **tes enregistrements de suivi des prières et des prières
-  surérogatoires (nafl)**, tes préférences de suivi des prières, **ton Jardin des
+  surérogatoires (nafl)** (les prières que tu as accomplies, celles que tu as
+  marquées comme priées après l'heure, ainsi que le début et la fin des pauses
+  que tu prends dans Mes prières ; la raison d'une pause n'est pas demandée),
+  tes préférences de suivi des prières, **ton Jardin des
   intentions** (les intentions que tu plantes ; pour chacune son rythme, son pas
   minimum, sa plante et l'œuvre à laquelle elle est liée ; les pauses que tu prends ;
   et, uniquement pour les œuvres que tu relies à ton jardin, des quantités jour par
@@ -60,8 +63,9 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   ses réglages actuels. Si tu utilises le même compte sur plusieurs appareils, ces enregistrements
   sont synchronisés entre eux ; les réglages de notification et de rappel ne font pas
   partie de cette sauvegarde et restent propres à chaque appareil. Dans ton Jardin des
-  intentions, la phrase que tu écris pour une intention et les noms que tu donnes à
-  tes intentions n'entrent dans cette sauvegarde **que si tu l'actives**, avec la
+  intentions, la phrase que tu écris pour une intention, les noms que tu donnes
+  à tes intentions et les mots que tu te laisses pour les relire un jour que tu
+  choisis n'entrent dans cette sauvegarde **que si tu l'actives**, avec la
   ligne « Tes intentions écrites » de l'écran du jardin. Cette option est désactivée
   au départ et n'apparaît pas pour l'utilisation en invité (avant que le compte soit
   sécurisé). Ton choix est lui aussi conservé dans la sauvegarde pour que les autres
@@ -264,6 +268,12 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   n'est nécessaire. Une copie enregistrée ou partagée sort de l'application ; les
   règles de l'application où tu l'enregistres ou du service avec lequel tu la
   partages s'y appliquent
+- **Partage des cartes des histoires :** Dans certaines histoires, tu peux partager les cartes que nous avons préparées ou les
+  enregistrer sur ton téléphone. Cela n'a lieu que lorsque tu touches le bouton. Les cartes ne contiennent ni ton nom, ni tes
+  réponses, ni ton intention. Sur iPhone, l'enregistrement demande seulement l'autorisation d'**ajouter** des photos ; sur Android,
+  aucune autorisation n'est nécessaire. « Ajouter à ta story Instagram » transmet la carte à l'application Instagram de ton
+  téléphone (sur iPhone, elle reste pour cela 5 minutes au plus dans le presse-papiers). La copie partagée est soumise aux règles du
+  service choisi.
 - **Membres invités sans l'application :** l'administrateur d'un cercle peut y
   ajouter comme membre invité un proche qui n'utilise pas l'application. Pour cela,
   seul le nom saisi par l'administrateur est conservé (pas besoin de nom de
@@ -324,8 +334,14 @@ Manevi Halka (« l'Application », « nous ») accorde une grande importance à 
   (pas le nom saisi), le résultat de l'écran « Rejoindre avec un code » et ta réponse
   au sondage facultatif d'une seule question. Ces événements sont envoyés avec un numéro
   aléatoire propre à cette installation ; ton identifiant de compte, ton e-mail, ta
-  position et ton jeton de notification ne sont pas inclus, et la localisation est
-  désactivée. **Le contenu de ton adoration** (quelle sourate, quelle invocation ou quel
+  position et ton jeton de notification ne sont pas inclus, et la localisation
+  est désactivée. Une fois par mois, les designs sélectionnés dans l'application
+  sont aussi comptés : thème de couleur, fond, cercle des prières, écran des
+  prières, cartes de l'accueil, widgets et heure de prière en direct, page du
+  Coran et scène d'écoute, compteur de dhikr et tasbih, boussole de la Qibla. Ce
+  comptage n'inclut pas non plus le numéro de l'installation, et chaque comptage
+  est envoyé avec un numéro à usage unique. **Le contenu de ton adoration**
+  (quelle sourate, quelle invocation ou quel
   dhikr) et **sa quantité** (pages, nombres) ne sont pas envoyés ; les prières cochées ne sont
   jamais envoyées. Si tu désactives les analyses, ces événements s'arrêtent aussi et le
   numéro aléatoire est supprimé de ton appareil.
@@ -607,6 +623,8 @@ L'Application est une application mobile et n'utilise pas de cookies web. Toutef
 - Ta série de dhikr, le chapelet des listes de dhikr que tu as marquées « Je le récite chaque jour » (les jours où tu as terminé la liste), les décomptes des deux dernières semaines derrière « Ta semaine » sur l'écran d'accueil (pages du Coran, dhikr, tasbihat, jours de mémorisation) et, pendant les trois mois bénis, un relevé jour par jour de ces décomptes du début de Rajab à la fin de l'Aïd al-Fitr (gardé jusqu'au Rajab suivant) : conservés uniquement sur ton appareil ; jamais envoyés à nos serveurs et non synchronisés entre tes appareils. Ces données et les sourates que tu as lues récemment ne sont pas supprimées lorsque tu te déconnectes mais conservées sur cet appareil, liées à ton compte : elles reviennent quand tu te reconnectes avec le même compte et n'apparaissent pas si quelqu'un se connecte avec un autre compte. Elles sont supprimées lorsque tu supprimes ton compte, retires l'appareil dans « Mes appareils » ou désinstalles l'application
 - Les objectifs mensuels que tu fixes sur l'écran « Les trois mois » (l'œuvre, la quantité quotidienne ou hebdomadaire, le total du mois et l'intention que tu y as reliée ; pour un objectif personnel, le nom que tu écris et les jours où tu le marques comme fait), le mois où chaque intention de ton Jardin des intentions a commencé et ses résumés mensuels pendant les trois mois bénis (combien de jours et combien tu as fait ce mois-là), et les prières de la hâja que tu marques (le jour et le nombre de rak'as) : conservés uniquement sur cet appareil, séparément sur chaque appareil. Les objectifs mensuels sont gardés pour les trois mois bénis de l'année hégirienne en cours et de la précédente, les données d'une intention tant qu'elle reste dans ton jardin, et les données de la prière de la hâja pour les 400 derniers jours. Quand tu te déconnectes, ces données restent sur cet appareil, liées à ton compte : elles reviennent quand tu te reconnectes avec le même compte et n'apparaissent pas si quelqu'un se connecte avec un autre compte. Elles sont supprimées lorsque tu supprimes ton compte, retires l'appareil dans « Mes appareils » ou désinstalles l'application
 - Les notes « Note pour moi » que tu écris sur les jours du calendrier « Les trois mois » : conservées uniquement sur cet appareil, dans le dossier propre à l'application. Si la sauvegarde de ton téléphone (sauvegarde iCloud ou Google) est activée, tes notes y sont incluses et passent sur ton nouveau téléphone avec cette sauvegarde. Elles restent sur cet appareil quand tu te déconnectes, et sont supprimées quand tu supprimes ton compte, retires l'appareil dans « Mes appareils » ou désinstalles l'application
+- Ce que tu gardes sur le chemin « Namaza Başlıyorum », notre accompagnement de quarante jours pour commencer la prière, disponible pour l'instant en turc (le chemin choisi et le jour où tu as commencé, ton tapis de prière, la place des fleurs sur ton tableau, tes réponses aux questions, les notes que tu t'écris, les jours où tu as fait une pause et les prières ajoutées à ton compte de prières à rattraper) : conservé uniquement sur cet appareil. Si la sauvegarde de ton iPhone (iCloud) est activée, il y est inclus. Quand tu fais une pause sur le chemin, l'intention de prière de ton jardin se repose aussi ; cette pause est sauvegardée comme les autres pauses de ton jardin (section 2.1). Le tapis, le tableau ou le film que tu partages est préparé sur ton appareil et va là où tu choisis de l'envoyer. Cet enregistrement reste sur cet appareil quand tu te déconnectes, et il est supprimé quand tu supprimes ton compte, retires l'appareil dans « Mes appareils » ou désinstalles l'application
+- Ce que tu écris dans « Mon calendrier » (le texte, son jour, son heure de prière ou son heure précise, sa répétition et son rappel ; y compris tes anciennes notes de « Ma journée »), l'heure de prière, l'heure précise et le rappel que tu donnes ici à l'une de tes tâches de l'application, les jours où tu marques une tâche comme faite et les phrases que tu écris sur les jours : conservés uniquement sur cet appareil, séparément sur chaque appareil. Les tâches passées et leurs marques sont supprimées automatiquement après 120 jours ; les tâches répétées, les tâches sans jour précis et tes phrases restent jusqu'à ce que tu les supprimes. Les rappels sont programmés sur cet appareil et la notification affiche le texte de la tâche. Tout reste sur cet appareil quand tu te déconnectes, sauf les rappels de tes tâches, qui sont retirés ; tout est supprimé quand tu supprimes ton compte, retires l'appareil dans « Mes appareils » ou désinstalles l'application
 - Récitations téléchargées (écoute hors ligne) et copies temporaires des versets écoutés récemment. Selon les conditions du fournisseur, elles sont conservées au plus 6 jours et renouvelées dès que tu es en ligne ; tu peux supprimer les téléchargements dans l'application
 - Vidéos de paysage que tu télécharges pour la scène d'écoute : elles sont téléchargées depuis le serveur de fichiers de Manevi Halka (Supabase, section 4) uniquement si tu le choisis, sans que les informations de ton compte soient transmises. Ces fichiers sont identiques pour tout le monde et ne contiennent aucune donnée personnelle ; ils restent dans un dossier de cache de ton appareil qui n'est pas sauvegardé et ne s'affichent que dans l'application, derrière les versets. Tu peux les supprimer dans l'application, et le système peut aussi les supprimer quand l'espace manque
 
